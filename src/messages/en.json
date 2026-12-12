@@ -1,0 +1,929 @@
+{
+  "Metadata": {
+    "siteName": "One in Christ",
+    "titleTemplate": "%s · One in Christ",
+    "defaultTitle": "One in Christ — One Gospel. One Community. One Mission.",
+    "defaultDescription": "One in Christ is a global Christian community created to help people discover the Gospel, grow through God’s Word, connect with believers, and share the hope of Jesus Christ.",
+    "ogImageAlt": "One in Christ — One Gospel. One Community. One Mission.",
+    "pages": {
+      "home": {
+        "title": "One in Christ — Discover Jesus. Grow in Faith. Share His Love.",
+        "description": "A global Christian community helping people discover the Gospel, grow through God’s Word, connect with believers, and share the hope of Jesus Christ."
+      },
+      "discoverJesus": {
+        "title": "Discover Who Jesus Is",
+        "description": "A clear, welcoming introduction to Jesus Christ, the Gospel, and what it means to follow Him — written for anyone with questions about faith."
+      },
+      "about": {
+        "title": "About",
+        "description": "What One in Christ is, why it exists, who it serves, and its commitment to Scripture and Christian community."
+      },
+      "mission": {
+        "title": "Our Mission",
+        "description": "One in Christ exists for evangelism, discipleship, Christian fellowship, and service — making the Gospel accessible across cultures and generations."
+      },
+      "statementOfFaith": {
+        "title": "Statement of Faith",
+        "description": "The core Christian beliefs that shape One in Christ: Scripture, the Trinity, Jesus Christ, salvation by grace through faith, the Church, and Christ’s return."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Get in touch with One in Christ about general questions, church and ministry partnerships, or technical support."
+      },
+      "join": {
+        "title": "Join One in Christ",
+        "description": "Accounts and community features are in development. Learn what is coming and how to stay connected."
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "description": "How One in Christ handles personal information. Draft pending legal review."
+      },
+      "terms": {
+        "title": "Terms of Service",
+        "description": "The terms that govern use of One in Christ. Draft pending legal review."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "description": "The page you are looking for could not be found."
+      }
+    }
+  },
+  "Common": {
+    "skipToContent": "Skip to main content",
+    "tagline": "One Gospel. One Community. One Mission.",
+    "comingSoon": "Coming soon",
+    "inDevelopment": "In development",
+    "draft": "Draft",
+    "learnMore": "Learn more",
+    "readMore": "Read more",
+    "backToTop": "Back to top",
+    "scriptureAttribution": "Scripture quotations are taken from the World English Bible (WEB), which is in the public domain.",
+    "translationAbbr": "WEB",
+    "photoBy": "Photo: {name} / Unsplash"
+  },
+  "Navigation": {
+    "mainLabel": "Main navigation",
+    "home": "Home",
+    "discoverJesus": "Discover Jesus",
+    "community": "Community",
+    "bible": "Bible",
+    "grow": "Grow",
+    "about": "About",
+    "aboutMenu": {
+      "trigger": "About",
+      "about": "About One in Christ",
+      "aboutDescription": "Who we are and why we exist",
+      "mission": "Our Mission",
+      "missionDescription": "Evangelism, discipleship, fellowship, service",
+      "statementOfFaith": "Statement of Faith",
+      "statementOfFaithDescription": "What we believe",
+      "contact": "Contact",
+      "contactDescription": "Questions and partnerships"
+    },
+    "signIn": "Sign in",
+    "join": "Join One in Christ",
+    "joinShort": "Join",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menuTitle": "Menu",
+    "homeLink": "One in Christ — home"
+  },
+  "LanguageSwitcher": {
+    "label": "Language",
+    "change": "Change language. Current language: {language}",
+    "available": "Available now",
+    "planned": "Coming soon",
+    "note": "More languages are being prepared with careful, complete translations."
+  },
+  "Footer": {
+    "mission": "Helping people discover Jesus Christ, grow in their relationship with God, connect with other believers, and share the Gospel with the world.",
+    "explore": "Explore",
+    "organization": "Organization",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "social": "Follow along",
+    "socialNote": "Official social channels will be announced here. Please be cautious of accounts claiming to represent One in Christ before then.",
+    "copyright": "© {year} One in Christ. All rights reserved.",
+    "photoCredits": "Photo credits",
+    "builtWith": "Phase 1 · Public preview"
+  },
+  "Images": {
+    "hero": "Four friends laughing together outdoors in warm evening light",
+    "prayerBible": "Hands folded in prayer over an open Bible",
+    "mission": "A group of people standing together with their arms around one another",
+    "discover": "Three people sitting on a cliff edge looking out over fog, in conversation",
+    "bibleCoffee": "An open Bible beside a cup of coffee on a sunlit wooden table",
+    "bibleHand": "A hand turning the page of a Bible",
+    "community": "Friends talking and smiling together around a café table",
+    "share": "Four friends laughing and high-fiving over coffee",
+    "churches": "A diverse crowd of people gathered together indoors",
+    "cross": "Silhouette of a cross against an orange evening sky",
+    "group": "A group of young adults sitting together on a bench outdoors",
+    "study": "People gathered around a wooden table with Bibles and notebooks",
+    "serve": "Four women standing close together, heads bowed"
+  },
+  "Scripture": {
+    "john3_16": {
+      "reference": "John 3:16",
+      "text": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life."
+    },
+    "romans3_23": {
+      "reference": "Romans 3:23",
+      "text": "For all have sinned, and fall short of the glory of God."
+    },
+    "romans6_23": {
+      "reference": "Romans 6:23",
+      "text": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."
+    },
+    "romans5_8": {
+      "reference": "Romans 5:8",
+      "text": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us."
+    },
+    "ephesians2_8_9": {
+      "reference": "Ephesians 2:8–9",
+      "text": "For by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast."
+    },
+    "john14_6": {
+      "reference": "John 14:6",
+      "text": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.”"
+    },
+    "matthew11_28": {
+      "reference": "Matthew 11:28",
+      "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.”"
+    },
+    "corinthians15_3_4": {
+      "reference": "1 Corinthians 15:3–4",
+      "text": "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures."
+    },
+    "romans10_9": {
+      "reference": "Romans 10:9",
+      "text": "That if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved."
+    },
+    "galatians3_28": {
+      "reference": "Galatians 3:28",
+      "text": "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus."
+    },
+    "psalm119_105": {
+      "reference": "Psalm 119:105",
+      "text": "Your word is a lamp to my feet, and a light for my path."
+    },
+    "hebrews10_24_25": {
+      "reference": "Hebrews 10:24–25",
+      "text": "Let us consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another; and so much the more, as you see the Day approaching."
+    },
+    "luke19_10": {
+      "reference": "Luke 19:10",
+      "text": "For the Son of Man came to seek and to save that which was lost."
+    },
+    "john1_9": {
+      "reference": "1 John 1:9",
+      "text": "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
+    },
+    "corinthians5_17": {
+      "reference": "2 Corinthians 5:17",
+      "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new."
+    }
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "A global Christian community",
+      "title": "Discover Jesus. Grow in Faith. Share His Love.",
+      "description": "One in Christ is a global Christian community created to help people discover the Gospel, grow through God’s Word, connect with believers, and share the hope of Jesus Christ.",
+      "primaryCta": "Discover Jesus",
+      "secondaryCta": "Explore One in Christ",
+      "pillarsLabel": "Connect · Grow · Reach · Serve",
+      "scriptureLabel": "From God’s Word"
+    },
+    "mission": {
+      "eyebrow": "Our mission",
+      "title": "More Than a Platform. A Mission.",
+      "lead": "One in Christ exists for one reason: so that more people would know Jesus Christ and follow Him together.",
+      "body": "We are building a home on the internet where the Gospel is clear and accessible, where faith can grow through the steady reading of God’s Word, and where Christians from every culture, language, and generation can find one another. Technology is the tool. The mission is people.",
+      "points": {
+        "access": {
+          "title": "Make the Gospel accessible",
+          "description": "Clear, honest answers for anyone asking who Jesus is — no background required."
+        },
+        "grow": {
+          "title": "Help people grow in faith",
+          "description": "Scripture-centered resources for every stage, from first questions to lifelong discipleship."
+        },
+        "connect": {
+          "title": "Connect believers everywhere",
+          "description": "Fellowship that crosses borders, cultures, languages, and generations."
+        }
+      },
+      "cta": "Read our mission"
+    },
+    "pillars": {
+      "eyebrow": "Four pillars",
+      "title": "Built around how faith is actually lived.",
+      "description": "Everything One in Christ offers will grow from four simple commitments.",
+      "connect": {
+        "name": "Connect",
+        "title": "A place to belong.",
+        "description": "Christian fellowship, meaningful conversations, and encouragement from believers who share your faith."
+      },
+      "grow": {
+        "name": "Grow",
+        "title": "A place to grow in God’s Word.",
+        "description": "Bible reading, devotionals, studies, and discipleship journeys that help faith take root."
+      },
+      "reach": {
+        "name": "Reach",
+        "title": "A place to share the Gospel.",
+        "description": "Testimonies, evangelism resources, and simple ways to share the good news of Jesus."
+      },
+      "serve": {
+        "name": "Serve",
+        "title": "A place to make a difference.",
+        "description": "Connections with churches, ministries, missions, and opportunities to volunteer."
+      }
+    },
+    "discover": {
+      "eyebrow": "Discover Jesus",
+      "title": "Everyone Has a Beginning.",
+      "description": "Whether you are exploring Christianity, asking questions about faith, or simply curious about who Jesus is, you are welcome here.",
+      "note": "No experience with church or the Bible is needed. Start with whichever question matters most to you.",
+      "questions": {
+        "who": {
+          "question": "Who is Jesus?",
+          "answer": "A real person in history — and, Christians believe, God come near."
+        },
+        "why": {
+          "question": "Why did Jesus come?",
+          "answer": "To bring people back to God and show what His love looks like."
+        },
+        "gospel": {
+          "question": "What is the Gospel?",
+          "answer": "The good news of what God has done for us through Jesus."
+        },
+        "salvation": {
+          "question": "What does salvation mean?",
+          "answer": "Being forgiven, set free, and brought into a new life with God."
+        },
+        "begin": {
+          "question": "How can I begin following Jesus?",
+          "answer": "Simple, honest first steps — at your own pace."
+        }
+      },
+      "cta": "Discover Jesus"
+    },
+    "grow": {
+      "eyebrow": "Grow in faith",
+      "title": "Faith Is a Journey. Grow Every Day.",
+      "description": "We are building a spiritual growth center for every stage of faith — rooted in Scripture, practical for everyday life, and designed to help you keep going.",
+      "status": "In development",
+      "features": {
+        "bible": {
+          "title": "Bible Reading",
+          "description": "Reading plans that make it easier to read the whole story of Scripture, one day at a time."
+        },
+        "devotionals": {
+          "title": "Daily Devotionals",
+          "description": "Short, Scripture-centered reflections to begin or end each day with God."
+        },
+        "studies": {
+          "title": "Bible Studies",
+          "description": "Book-by-book and topical studies for individuals, friends, and small groups."
+        },
+        "discipleship": {
+          "title": "Discipleship Journeys",
+          "description": "Guided paths for new believers and growing Christians to follow Jesus more closely."
+        }
+      }
+    },
+    "community": {
+      "eyebrow": "A community of faith",
+      "title": "Faith Was Never Meant to Be Lived Alone.",
+      "description": "One in Christ is preparing a Christian social space built for encouragement rather than outrage — a place to talk honestly, pray for one another, and grow together.",
+      "features": {
+        "conversations": "Christian conversations",
+        "testimonies": "Testimonies",
+        "encouragement": "Encouragement",
+        "groups": "Christian groups",
+        "prayer": "Prayer communities"
+      },
+      "preview": {
+        "label": "Product preview",
+        "disclaimer": "Illustrative design preview of features in development. No real posts or people are shown.",
+        "feed": "Community",
+        "prayer": "Prayer",
+        "testimony": "Testimony",
+        "encouragement": "Encouragement",
+        "group": "Group",
+        "groupName": "Small group",
+        "prayingCount": "Praying together",
+        "replies": "Replies",
+        "join": "Join"
+      }
+    },
+    "share": {
+      "eyebrow": "Share the Gospel",
+      "title": "Hope Is Meant to Be Shared.",
+      "description": "The good news of Jesus was always meant to travel — from one person to another, across streets and across the world. One in Christ will make it simple to share what matters with the people you love.",
+      "items": {
+        "verses": "Bible verses",
+        "testimonies": "Testimonies",
+        "gospel": "Gospel explanations",
+        "resources": "Christian resources",
+        "invitations": "Invitations to Bible studies"
+      },
+      "cta": "Explore the Mission"
+    },
+    "churches": {
+      "eyebrow": "Churches & ministries",
+      "title": "Together, We Can Reach More People.",
+      "description": "We are planning a network that helps local churches, ministries, Christian organizations, and missionaries become easier to find, easier to support, and better connected to one another.",
+      "points": {
+        "churches": "Local churches",
+        "ministries": "Ministries",
+        "organizations": "Christian organizations",
+        "missionaries": "Missionaries"
+      },
+      "note": "The network is in the planning stage. We will only list partners once relationships are formally established.",
+      "cta": "Learn About Our Vision"
+    },
+    "finalCta": {
+      "title": "Your Journey Starts Here.",
+      "description": "Discover the hope of Jesus Christ. Grow in God’s Word. Become part of a community built around faith, love, and the Gospel.",
+      "primaryCta": "Discover Jesus",
+      "secondaryCta": "Learn About Us"
+    }
+  },
+  "Discover": {
+    "hero": {
+      "eyebrow": "Discover Jesus",
+      "title": "Discover Who Jesus Is.",
+      "description": "Maybe you have questions about God, faith, life, or your purpose. Maybe you have heard about Jesus but never really understood who He is. You are welcome to explore.",
+      "readingTime": "About 15 minutes to read",
+      "start": "Start reading"
+    },
+    "toc": {
+      "label": "On this page",
+      "reflection": "A moment to reflect",
+      "prayer": "A prayer to begin",
+      "nextSteps": "Your next steps"
+    },
+    "intro": {
+      "title": "Before you begin",
+      "body": "You do not need to believe anything to read this page. It is written for people who are curious, skeptical, hurting, or simply wondering. Take your time. Ask honest questions. The Bible references are included so you can read the original passages for yourself."
+    },
+    "readThePassage": "Read for yourself:",
+    "sections": {
+      "who": {
+        "title": "Who Is Jesus?",
+        "paragraphs": [
+          "Jesus of Nazareth was a real person who lived in the first century in the land of Israel. Historians — Christian and non-Christian alike — agree that He lived, taught, gathered followers, and was put to death by crucifixion under the Roman governor Pontius Pilate.",
+          "But the Bible makes a much bigger claim about Him. It says that Jesus is the Son of God: fully God and fully human. In Jesus, the God who made everything stepped into His own world, lived among us, and showed us what He is truly like.",
+          "Jesus taught with unusual authority, welcomed people others ignored, healed the sick, forgave sins, and called people to follow Him. The people who knew Him best came to believe He was exactly who He said He was."
+        ],
+        "references": "John 1:1–14 · Colossians 1:15–20 · Mark 2:1–12"
+      },
+      "why": {
+        "title": "Why Did Jesus Come?",
+        "paragraphs": [
+          "The Bible teaches that God created people to know Him, to be loved by Him, and to reflect His goodness in the world. But something went deeply wrong. Humanity turned away from God, and that broken relationship affects everything — our hearts, our relationships, and the world around us.",
+          "Jesus did not come to give people a list of rules or a new religion to perform. He came on a rescue mission: to seek out people who were far from God and bring them home."
+        ],
+        "references": "Luke 19:10 · Mark 10:45 · John 10:10",
+        "scripture": "luke19_10"
+      },
+      "sin": {
+        "title": "What Is Sin?",
+        "paragraphs": [
+          "“Sin” is a word many people find uncomfortable, but its meaning is simple and honest. Sin is anything we think, say, or do — or fail to do — that goes against God’s good and loving ways. At its root, sin is choosing to live without God at the center.",
+          "Sin is not only about obvious wrongdoing. It includes pride, selfishness, unkindness, and the quiet ways we put ourselves before God and others. The Bible is clear that this is true of every person, not just some.",
+          "Sin matters because it separates us from God, who is perfectly good. We cannot fix that separation by trying harder. That is why we need help from outside ourselves."
+        ],
+        "references": "Romans 3:23 · Isaiah 59:2 · Romans 6:23",
+        "scripture": "romans3_23"
+      },
+      "salvation": {
+        "title": "What Is Salvation?",
+        "paragraphs": [
+          "Salvation means being rescued. In the Bible, it describes what God does for people who trust in Jesus: He forgives their sin, restores their relationship with Him, gives them new life, and promises them eternal life with Him.",
+          "Salvation is not something we earn by being good enough or religious enough. It is a gift of God’s grace — His undeserved kindness — received through faith, which means trusting Jesus rather than ourselves."
+        ],
+        "references": "Ephesians 2:8–9 · Titus 3:4–7 · John 3:16–17",
+        "scripture": "ephesians2_8_9"
+      },
+      "death": {
+        "title": "Why Did Jesus Die?",
+        "paragraphs": [
+          "Jesus’ death on the cross was not an accident or a tragic mistake. The Bible says Jesus willingly gave His life to deal with sin once and for all. He took on Himself the consequences that our sin deserved, so that we could be forgiven and brought back to God.",
+          "The cross shows two things at once: how serious sin is, and how great God’s love is. God did not wait for us to become good before He loved us. He loved us first."
+        ],
+        "references": "Romans 5:8 · Isaiah 53:4–6 · 1 Peter 3:18",
+        "scripture": "romans5_8"
+      },
+      "resurrection": {
+        "title": "Why Does the Resurrection Matter?",
+        "paragraphs": [
+          "Christianity stands or falls on one event: the resurrection of Jesus. The Bible records that three days after He was crucified and buried, Jesus rose from the dead and appeared to many people — including, on one occasion, more than five hundred at once.",
+          "The resurrection matters because it shows that Jesus is who He claimed to be, that His death really did deal with sin, and that death does not have the final word. Because Jesus lives, those who trust Him share in His new life — now, and forever."
+        ],
+        "references": "1 Corinthians 15:3–8 · 1 Corinthians 15:17–22 · John 11:25–26",
+        "scripture": "corinthians15_3_4"
+      },
+      "follow": {
+        "title": "What Does It Mean to Follow Jesus?",
+        "paragraphs": [
+          "Following Jesus is more than agreeing with ideas about Him. It is a relationship — trusting Him with your life and learning, day by day, to live His way.",
+          "It means turning away from sin and toward God (the Bible calls this repentance), trusting Jesus for forgiveness, and learning from Him through the Bible, prayer, and life together with other Christians in a local church.",
+          "Following Jesus does not mean you will suddenly become perfect. It means you are no longer alone. God promises to be with you, to change you from the inside out over time, and to never let you go."
+        ],
+        "references": "Matthew 11:28–30 · John 14:6 · 2 Corinthians 5:17",
+        "scripture": "matthew11_28"
+      },
+      "begin": {
+        "title": "How Can I Begin My Journey?",
+        "paragraphs": [
+          "Becoming a Christian is not about saying the right words or joining an organization. It is about responding to Jesus with honest faith. The Bible describes it simply: believe that Jesus is Lord and that God raised Him from the dead, and put your trust in Him.",
+          "If you are ready, you can talk to God right now, in your own words. If you are not ready yet, that is okay too. Keep asking questions, keep reading, and keep exploring. God is patient, and you are welcome here."
+        ],
+        "references": "Romans 10:9–10 · John 1:12 · 1 John 1:9",
+        "scripture": "romans10_9"
+      }
+    },
+    "steps": {
+      "title": "The Gospel in four movements",
+      "description": "A simple way to remember the heart of the Christian message.",
+      "items": {
+        "created": {
+          "title": "Created",
+          "description": "God made us to know Him and be loved by Him."
+        },
+        "separated": {
+          "title": "Separated",
+          "description": "Sin has broken our relationship with God."
+        },
+        "rescued": {
+          "title": "Rescued",
+          "description": "Jesus died and rose again to bring us back."
+        },
+        "restored": {
+          "title": "Restored",
+          "description": "Through faith in Him, we receive new life."
+        }
+      }
+    },
+    "reflection": {
+      "eyebrow": "A moment to reflect",
+      "title": "Take a quiet moment.",
+      "description": "These questions are not a test. They are simply an invitation to be honest with yourself and with God.",
+      "questions": [
+        "What do you believe about Jesus right now?",
+        "What questions or doubts are still on your mind?",
+        "Is there anything holding you back from trusting Him?",
+        "What would it look like to take one small step toward God today?"
+      ]
+    },
+    "prayer": {
+      "eyebrow": "A prayer to begin",
+      "title": "If you want to begin following Jesus",
+      "description": "There are no magic words. God looks at the heart. But if it helps, you could pray something like this, in your own words:",
+      "text": [
+        "God, thank You that You love me and that You know me completely.",
+        "I admit that I have sinned and that I have lived my own way instead of Yours. I am sorry.",
+        "Thank You for sending Jesus to die for my sins and for raising Him from the dead.",
+        "I put my trust in Jesus. Please forgive me, make me new, and help me follow You from today on.",
+        "Amen."
+      ],
+      "note": "If you prayed this sincerely, the Bible promises that God hears you and forgives you. This is the beginning of a lifelong journey — and you do not have to walk it alone."
+    },
+    "nextSteps": {
+      "eyebrow": "Your next steps",
+      "title": "Take Your First Step",
+      "description": "Whether you have just begun following Jesus or you are still exploring, here are practical ways to keep going.",
+      "items": {
+        "read": {
+          "title": "Read the Gospel of John",
+          "description": "Start with the Gospel of John in the Bible. Read a chapter a day and ask: what does this show me about Jesus?"
+        },
+        "pray": {
+          "title": "Talk to God every day",
+          "description": "Prayer is simply talking with God. Be honest. Thank Him, ask Him questions, and bring Him your needs."
+        },
+        "church": {
+          "title": "Find a local church",
+          "description": "Look for a nearby church that teaches the Bible clearly and welcomes newcomers. Visiting with a friend can make it easier."
+        },
+        "tell": {
+          "title": "Tell someone you trust",
+          "description": "Share your questions or your decision with a Christian friend who can encourage you and pray with you."
+        }
+      },
+      "contactTitle": "Have questions? We would love to hear from you.",
+      "contactDescription": "Our contact system is launching soon. In the meantime you can learn more about who we are and what we believe.",
+      "contactCta": "Contact us",
+      "faithCta": "What we believe"
+    },
+    "start": "Take Your First Step"
+  },
+  "About": {
+    "hero": {
+      "eyebrow": "About One in Christ",
+      "title": "A global community, centered on Jesus.",
+      "description": "One in Christ is a new Christian digital platform being built to help people discover the Gospel, grow in faith, and connect with believers around the world."
+    },
+    "what": {
+      "title": "What is One in Christ?",
+      "paragraphs": [
+        "One in Christ is a Christian digital ecosystem in its first stage of development. Over time it will bring together Christian community, Bible reading and spiritual growth, evangelism resources, and connections to churches and ministries — in one welcoming place.",
+        "Our name comes from the Bible’s description of the Church: people from every background, made one through faith in Jesus Christ."
+      ]
+    },
+    "why": {
+      "title": "Why does it exist?",
+      "paragraphs": [
+        "Millions of people search online every day for meaning, hope, and answers about God. At the same time, many Christians feel isolated, and many churches and ministries struggle to reach people beyond their walls.",
+        "One in Christ exists to meet both needs: to make the Gospel clear and accessible for anyone who is searching, and to help Christians grow, connect, and serve together across cultures and generations."
+      ]
+    },
+    "missionTitle": "Our mission",
+    "mission": "To help people discover Jesus Christ, grow in their relationship with God, connect with other believers, and share the Gospel with the world.",
+    "visionTitle": "Our vision",
+    "vision": "To build a global digital Christian community where anyone can discover the Gospel, experience meaningful Christian fellowship, and grow in faith.",
+    "pillarsTitle": "Four pillars",
+    "pillarsDescription": "Connect, Grow, Reach, and Serve describe the shape of everything we are building.",
+    "serves": {
+      "title": "Who we serve",
+      "description": "One in Christ is for everyone — wherever they are on their journey.",
+      "groups": {
+        "seekers": "People who do not yet know Jesus",
+        "exploring": "People exploring Christianity",
+        "new": "New Christians",
+        "established": "Established believers",
+        "youth": "Christian youth",
+        "leaders": "Pastors and church leaders",
+        "creators": "Christian content creators",
+        "churches": "Churches and ministries",
+        "missionaries": "Missionaries and evangelists"
+      }
+    },
+    "commitment": {
+      "title": "Our commitment",
+      "scripture": {
+        "title": "Committed to Scripture",
+        "description": "We believe the Bible is God’s Word. It shapes what we teach, how we build, and the content we share."
+      },
+      "community": {
+        "title": "Committed to community",
+        "description": "Online connection should lead people toward real fellowship — including faithful local churches — never replace it."
+      },
+      "integrity": {
+        "title": "Committed to integrity",
+        "description": "No manipulation, no exaggerated claims, no invented stories. We will be honest about what exists and what is still being built."
+      }
+    },
+    "status": {
+      "title": "Where we are today",
+      "description": "This website is Phase 1: the public foundation of One in Christ. Accounts, community features, Bible reading tools, and the church network are in development and will launch in later phases."
+    },
+    "credits": {
+      "title": "Photo credits",
+      "description": "Photography on this site is used under the Unsplash License. With thanks to:"
+    }
+  },
+  "Mission": {
+    "hero": {
+      "eyebrow": "Our mission",
+      "title": "One Gospel. One Community. One Mission.",
+      "description": "Four purposes shape everything One in Christ is building — each one rooted in the life and teaching of Jesus."
+    },
+    "statement": "To help people discover Jesus Christ, grow in their relationship with God, connect with other believers, and share the Gospel with the world.",
+    "purposes": {
+      "evangelism": {
+        "number": "01",
+        "title": "Evangelism",
+        "subtitle": "Making the Gospel clear and accessible",
+        "paragraphs": [
+          "Jesus told His followers to go and make disciples of all nations. In a world where so many people search for answers online, we want the good news of Jesus to be easy to find, easy to understand, and free of manipulation or pressure.",
+          "We will create clear introductions to the Christian faith for people with no church background, and equip believers with resources to share their faith with gentleness and respect."
+        ],
+        "references": "Matthew 28:18–20 · Romans 1:16 · 1 Peter 3:15"
+      },
+      "discipleship": {
+        "number": "02",
+        "title": "Discipleship",
+        "subtitle": "Helping people grow in God’s Word",
+        "paragraphs": [
+          "Coming to faith is a beginning, not an end. Discipleship is the lifelong journey of learning to follow Jesus — knowing Him through Scripture, talking with Him in prayer, and being shaped by His Spirit.",
+          "We will build Bible reading plans, devotionals, studies, and guided journeys that help new and established believers grow steadily and deeply."
+        ],
+        "references": "Colossians 2:6–7 · 2 Timothy 3:16–17 · Psalm 119:105"
+      },
+      "fellowship": {
+        "number": "03",
+        "title": "Christian Fellowship",
+        "subtitle": "Connecting believers across cultures",
+        "paragraphs": [
+          "The early Church devoted itself to teaching, fellowship, the breaking of bread, and prayer. Christians were never meant to follow Jesus alone.",
+          "We will create healthy spaces for encouragement, prayer, honest conversation, and friendship — spaces that point people toward faithful local churches rather than replacing them."
+        ],
+        "references": "Acts 2:42–47 · Hebrews 10:24–25 · John 13:34–35"
+      },
+      "service": {
+        "number": "04",
+        "title": "Service & Ministry",
+        "subtitle": "Strengthening the wider Church",
+        "paragraphs": [
+          "Jesus came not to be served but to serve. His people are called to love their neighbors in practical ways — locally and around the world.",
+          "We will help churches, ministries, and missionaries share their work and connect with people who want to pray, give, volunteer, and serve alongside them."
+        ],
+        "references": "Mark 10:45 · Galatians 6:9–10 · Ephesians 4:11–16"
+      }
+    },
+    "principles": {
+      "title": "How we will pursue it",
+      "items": {
+        "scripture": {
+          "title": "Scripture first",
+          "description": "The Bible is our foundation and our final authority for faith and life."
+        },
+        "people": {
+          "title": "People over metrics",
+          "description": "We will not design for addiction or outrage. Healthy faith matters more than time-on-site."
+        },
+        "unity": {
+          "title": "Unity in essentials",
+          "description": "We center on the historic core of the Christian faith and show charity where faithful Christians differ."
+        },
+        "honesty": {
+          "title": "Honest by design",
+          "description": "No fabricated stories, no invented partnerships, no unverified claims."
+        }
+      }
+    },
+    "cta": {
+      "title": "Start with the most important question.",
+      "description": "Everything we do begins with Jesus. Discover who He is.",
+      "primary": "Discover Jesus",
+      "secondary": "Read our Statement of Faith"
+    }
+  },
+  "Faith": {
+    "hero": {
+      "eyebrow": "Statement of Faith",
+      "title": "What we believe.",
+      "description": "The core convictions of historic, biblical Christianity that shape One in Christ."
+    },
+    "draftNotice": {
+      "title": "Draft for review",
+      "body": "This statement is a working draft prepared for Protestant audiences. It is subject to review by qualified theological leaders before official adoption, and may change. It focuses on beliefs widely shared across Protestant traditions and intentionally does not settle questions on which faithful Christians differ."
+    },
+    "intro": "We gladly affirm the historic Christian faith summarized in the Apostles’ Creed and the Nicene Creed. The statements below express the essentials we hold together.",
+    "articles": {
+      "bible": {
+        "title": "The authority of the Bible",
+        "body": "We believe the Bible, consisting of the Old and New Testaments, is the inspired Word of God. It is fully trustworthy and is the supreme and final authority for Christian faith and life.",
+        "references": "2 Timothy 3:16–17 · 2 Peter 1:20–21 · Psalm 119:105"
+      },
+      "trinity": {
+        "title": "The Trinity",
+        "body": "We believe in one God, eternally existing in three persons — the Father, the Son, and the Holy Spirit — equal in power and glory, one in being.",
+        "references": "Deuteronomy 6:4 · Matthew 28:19 · 2 Corinthians 13:14"
+      },
+      "father": {
+        "title": "God the Father",
+        "body": "We believe in God the Father, Creator of heaven and earth, who is holy, loving, and sovereign, and who sent His Son for the salvation of the world.",
+        "references": "Genesis 1:1 · Psalm 103:13 · John 3:16"
+      },
+      "jesus": {
+        "title": "Jesus Christ",
+        "body": "We believe in Jesus Christ, the eternal Son of God, fully God and fully man, the only Mediator between God and humanity.",
+        "references": "John 1:1–14 · Colossians 1:15–20 · 1 Timothy 2:5"
+      },
+      "work": {
+        "title": "His incarnation, death, and resurrection",
+        "body": "We believe Jesus was conceived by the Holy Spirit and born of the virgin Mary. He lived a sinless life, died on the cross as a sacrifice for sin, was buried, and rose bodily from the dead on the third day. He ascended into heaven and now intercedes for His people.",
+        "references": "Luke 1:30–35 · 1 Corinthians 15:3–4 · Hebrews 7:25"
+      },
+      "salvation": {
+        "title": "Salvation by grace through faith",
+        "body": "We believe all people have sinned and need salvation. Salvation is the free gift of God’s grace, received through faith in Jesus Christ alone, and not earned by human works.",
+        "references": "Romans 3:23–24 · Ephesians 2:8–9 · Titus 3:5"
+      },
+      "spirit": {
+        "title": "The Holy Spirit",
+        "body": "We believe in the Holy Spirit, who convicts the world of sin, gives new life to those who believe, lives within every Christian, and empowers believers to follow Christ and serve others.",
+        "references": "John 16:7–13 · Romans 8:9–11 · Galatians 5:22–23"
+      },
+      "church": {
+        "title": "The Church",
+        "body": "We believe the Church is the body of Christ, made up of all who trust in Him from every nation, language, and generation. Believers are called to gather in local churches for worship, teaching, fellowship, prayer, and mission.",
+        "references": "Ephesians 4:4–6 · Acts 2:42 · Revelation 7:9"
+      },
+      "living": {
+        "title": "Christian living",
+        "body": "We believe Christians are called to love God with all their heart, soul, mind, and strength, and to love their neighbors as themselves — living lives of holiness, humility, generosity, and witness by the power of the Holy Spirit.",
+        "references": "Matthew 22:37–39 · Romans 12:1–2 · Micah 6:8"
+      },
+      "return": {
+        "title": "The return of Jesus Christ",
+        "body": "We believe Jesus Christ will return personally and visibly in glory. He will raise the dead, judge the world in righteousness, and make all things new, and His people will live with Him forever.",
+        "references": "Acts 1:11 · John 5:28–29 · Revelation 21:1–5"
+      }
+    },
+    "differences": {
+      "title": "Where Christians differ",
+      "body": "Faithful Protestant Christians hold different convictions on some matters — for example, the mode and timing of baptism, church government, spiritual gifts, and details of the end times. One in Christ will seek to treat these differences with humility and charity, and to encourage every believer to be committed to a local church."
+    },
+    "cta": {
+      "title": "New to these ideas?",
+      "description": "Our Discover Jesus guide explains the heart of the Christian faith in plain language.",
+      "button": "Discover Jesus"
+    }
+  },
+  "Contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "We would love to hear from you.",
+      "description": "Questions about faith, ideas for partnership, or feedback on the platform — every message matters to us."
+    },
+    "topics": {
+      "title": "How can we help?",
+      "general": {
+        "title": "General inquiries",
+        "description": "Questions about One in Christ or the Christian faith."
+      },
+      "church": {
+        "title": "Church partnerships",
+        "description": "For pastors and church leaders interested in the future network."
+      },
+      "ministry": {
+        "title": "Ministry partnerships",
+        "description": "For ministries, missions, and Christian organizations."
+      },
+      "support": {
+        "title": "Technical support",
+        "description": "Report a problem or share feedback about the website."
+      },
+      "other": {
+        "title": "Other inquiries",
+        "description": "Anything else you would like to tell us."
+      }
+    },
+    "form": {
+      "title": "Send a message",
+      "previewBanner": "Preview: the contact form is not connected yet, so messages cannot be sent. You can still fill it in to see how it will work.",
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "email": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "topic": "Inquiry type",
+      "topicPlaceholder": "Choose a topic",
+      "organization": "Church or organization",
+      "organizationOptional": "Optional",
+      "organizationPlaceholder": "Name of your church or ministry",
+      "message": "Message",
+      "messagePlaceholder": "How can we help?",
+      "messageHint": "At least {min} characters.",
+      "consent": "I understand my message will be used only to respond to this inquiry.",
+      "submit": "Check message",
+      "required": "Required",
+      "errorsSummary": "Please correct the highlighted fields.",
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "emailRequired": "Please enter your email address.",
+        "emailInvalid": "Please enter a valid email address, like name@example.com.",
+        "topicRequired": "Please choose an inquiry type.",
+        "messageTooShort": "Please write at least {min} characters.",
+        "messageTooLong": "Please keep your message under {max} characters.",
+        "consentRequired": "Please confirm before continuing."
+      },
+      "notSent": {
+        "title": "Your message has not been sent",
+        "body": "Everything looks complete, but the contact system is still being set up, so this message was not delivered. Please check back soon — nothing you typed has been stored or shared.",
+        "reset": "Clear the form"
+      }
+    },
+    "aside": {
+      "title": "Before you write",
+      "faithTitle": "Exploring faith?",
+      "faithDescription": "Our Discover Jesus guide answers many common questions.",
+      "faithCta": "Discover Jesus",
+      "partnerTitle": "About partnerships",
+      "partnerDescription": "The church and ministry network is in the planning stage. We are not yet listing or endorsing partners.",
+      "responseTitle": "Response times",
+      "responseDescription": "Once the contact system launches, we will aim to reply as soon as we can."
+    }
+  },
+  "Join": {
+    "hero": {
+      "eyebrow": "Coming soon",
+      "title": "Accounts are on the way.",
+      "description": "Sign-in, profiles, and community features are being built for a future release. There is nothing to sign up for yet — and we will never ask for payment or personal details on this page."
+    },
+    "signInNote": "Looking to sign in? Accounts do not exist yet, so there is nothing to sign in to. When they launch, this is where you will find them.",
+    "whatsComing": {
+      "title": "What membership will include",
+      "items": {
+        "profile": {
+          "title": "A personal space",
+          "description": "Save reading plans, track your growth, and keep your notes in one place."
+        },
+        "community": {
+          "title": "Community and groups",
+          "description": "Join conversations, prayer communities, and small groups."
+        },
+        "share": {
+          "title": "Sharing tools",
+          "description": "Share verses, testimonies, and invitations with friends and family."
+        },
+        "churches": {
+          "title": "Church connections",
+          "description": "Find and follow churches and ministries near you and around the world."
+        }
+      }
+    },
+    "meanwhile": {
+      "title": "In the meantime",
+      "discover": "Discover Jesus",
+      "mission": "Read our mission",
+      "faith": "Statement of Faith"
+    }
+  },
+  "Legal": {
+    "draftTitle": "Draft — not yet in effect",
+    "draftBody": "This document is a draft placeholder prepared for Phase 1. It has not been reviewed by a lawyer and must be legally reviewed and finalized before One in Christ launches publicly. It does not create any legal obligations in its current form.",
+    "lastUpdated": "Draft prepared: {date}",
+    "privacy": {
+      "eyebrow": "Legal",
+      "title": "Privacy Policy",
+      "sections": [
+        {
+          "title": "1. Who we are",
+          "body": "One in Christ is a Christian digital platform in development. The legal entity responsible for this website, and its contact details, will be named here before public launch."
+        },
+        {
+          "title": "2. Information we collect today",
+          "body": "This Phase 1 website does not offer accounts, does not store messages from the contact form, and does not use advertising or analytics cookies. Like most websites, our hosting provider may process technical data such as IP addresses and browser information to deliver pages securely."
+        },
+        {
+          "title": "3. Images and third-party services",
+          "body": "Some photographs are delivered from Unsplash’s image servers. When your browser loads these images, Unsplash may receive standard technical information such as your IP address. Please refer to Unsplash’s own privacy policy for details."
+        },
+        {
+          "title": "4. Future features",
+          "body": "When accounts, community features, and the contact form launch, this policy will be updated to explain exactly what personal information is collected, why, how long it is kept, who it is shared with, and how you can access, correct, or delete it."
+        },
+        {
+          "title": "5. Your rights",
+          "body": "Depending on where you live, you may have rights under data protection laws such as the GDPR. The final policy will describe these rights and how to exercise them."
+        },
+        {
+          "title": "6. Children",
+          "body": "This section will set out how the platform protects children and young people, including any minimum age requirements, once these are decided with legal guidance."
+        },
+        {
+          "title": "7. Contact",
+          "body": "Contact details for privacy questions will be provided here before public launch."
+        }
+      ]
+    },
+    "terms": {
+      "eyebrow": "Legal",
+      "title": "Terms of Service",
+      "sections": [
+        {
+          "title": "1. About these terms",
+          "body": "These draft terms describe the intended rules for using One in Christ. They will be finalized with legal counsel before public launch."
+        },
+        {
+          "title": "2. Using this website",
+          "body": "You may browse this website for personal, non-commercial purposes. Please do not attempt to disrupt, misuse, or gain unauthorized access to the site or its systems."
+        },
+        {
+          "title": "3. Content and Scripture",
+          "body": "Original text on this site belongs to One in Christ unless stated otherwise. Scripture quotations are from the World English Bible, which is in the public domain. Photographs are used under the Unsplash License and remain the work of their photographers."
+        },
+        {
+          "title": "4. Community standards",
+          "body": "When community features launch, they will be governed by community standards that promote respect, honesty, and safety. These standards will be published here."
+        },
+        {
+          "title": "5. No professional advice",
+          "body": "Content on One in Christ is offered for spiritual encouragement and education. It is not a substitute for professional medical, psychological, legal, or financial advice. If you are in crisis, please contact local emergency services."
+        },
+        {
+          "title": "6. Changes and availability",
+          "body": "The website is in active development. Features may change, and the site may occasionally be unavailable."
+        },
+        {
+          "title": "7. Liability and governing law",
+          "body": "Limitations of liability, the governing law, and dispute resolution will be defined in the final terms after legal review."
+        }
+      ]
+    }
+  },
+  "NotFound": {
+    "eyebrow": "404",
+    "title": "This page could not be found.",
+    "description": "The link may be broken, or the page may have moved. Let us help you find your way.",
+    "home": "Go to the homepage",
+    "discover": "Discover Jesus"
+  }
+}

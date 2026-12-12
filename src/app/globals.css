@@ -1,0 +1,157 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ------------------------------------------------------------------ */
+/* One in Christ — design tokens                                       */
+/* ------------------------------------------------------------------ */
+@theme inline {
+  /* Brand palette */
+  --color-navy: #172b4d;
+  --color-navy-deep: #101d35;
+  --color-blue: #294c78;
+  --color-gold: #d5b36a;
+  --color-gold-soft: #efe3c4;
+  --color-canvas: #f7f9fc;
+  --color-ink: #182230;
+  --color-slate: #64748b;
+  --color-line: #e5eaf1;
+  --color-success: #24845d;
+
+  /* shadcn semantic mapping */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Typography */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+
+  /* Radii */
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.4);
+
+  /* Elevation */
+  --shadow-soft: 0 1px 2px rgb(16 29 53 / 0.04), 0 8px 24px -12px rgb(16 29 53 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(16 29 53 / 0.04), 0 24px 48px -20px rgb(16 29 53 / 0.22);
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: #f7f9fc;
+  --foreground: #182230;
+  --card: #ffffff;
+  --card-foreground: #182230;
+  --popover: #ffffff;
+  --popover-foreground: #182230;
+  --primary: #172b4d;
+  --primary-foreground: #ffffff;
+  --secondary: #eef2f8;
+  --secondary-foreground: #172b4d;
+  --muted: #eef2f8;
+  --muted-foreground: #64748b;
+  --accent: #eef2f8;
+  --accent-foreground: #172b4d;
+  --destructive: #b42318;
+  --border: #e5eaf1;
+  --input: #d5dce7;
+  --ring: #294c78;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans scroll-smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading text-balance;
+    letter-spacing: -0.02em;
+  }
+  p {
+    @apply text-pretty;
+  }
+  ::selection {
+    background: rgb(213 179 106 / 0.35);
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-blue;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer components {
+  /* Long-form reading text (legal drafts, statement of faith). */
+  .prose-oic {
+    @apply max-w-none text-[1.0625rem] leading-8 text-ink/85;
+  }
+  .prose-oic h2 {
+    @apply mt-14 mb-4 text-2xl font-bold text-navy sm:text-3xl;
+  }
+  .prose-oic h3 {
+    @apply mt-10 mb-3 text-xl font-semibold text-navy;
+  }
+  .prose-oic p {
+    @apply my-5;
+  }
+  .prose-oic ul {
+    @apply my-5 list-disc space-y-2 pl-6 marker:text-gold;
+  }
+  .prose-oic a {
+    @apply font-medium text-blue underline decoration-gold/60 underline-offset-4 hover:decoration-blue;
+  }
+}
+
+@utility text-eyebrow {
+  @apply font-heading text-xs font-semibold tracking-[0.18em] uppercase;
+}
+
+@utility bg-grain {
+  background-image: radial-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
