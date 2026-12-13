@@ -5,6 +5,7 @@ import {
   Circle,
   Lock,
   PencilLine,
+  PenSquare,
   ShieldCheck,
   Sprout,
   UserRound,
@@ -22,7 +23,7 @@ import type { AppLocale } from "@/i18n/routing";
 import { requireAccount, type Account } from "@/lib/auth/session";
 import { buildPrivatePageMetadata } from "@/lib/metadata";
 import { avatarUrl } from "@/lib/supabase/env";
-import { accountRoutes, memberProfilePath, routes } from "@/lib/site";
+import { accountRoutes, memberProfilePath, routes, socialRoutes } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/dashboard">): Promise<Metadata> {
@@ -54,6 +55,8 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/
   const memberSince = format.dateTime(new Date(profile.created_at), { year: "numeric", month: "long", day: "numeric" });
 
   const quickLinks = [
+    { href: socialRoutes.feed, label: t("dashboard.quick.community"), icon: UsersRound },
+    { href: socialRoutes.create, label: t("dashboard.quick.newPost"), icon: PenSquare },
     profile.username
       ? { href: memberProfilePath(profile.username), label: t("dashboard.quick.viewProfile"), icon: UserRound }
       : { href: accountRoutes.profile, label: t("dashboard.quick.viewProfile"), icon: UserRound },
@@ -63,7 +66,6 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/
   ];
 
   const upcoming = [
-    { key: "community", href: routes.community, icon: UsersRound },
     { key: "bible", href: routes.bible, icon: BookOpen },
     { key: "grow", href: routes.grow, icon: Sprout },
   ] as const;
@@ -201,7 +203,7 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/
       <section className="mt-12">
         <h2 className="text-2xl font-extrabold text-navy">{t("dashboard.upcoming.title")}</h2>
         <p className="mt-2 leading-7 text-slate">{t("dashboard.upcoming.description")}</p>
-        <ul className="mt-6 grid gap-4 md:grid-cols-3">
+        <ul className="mt-6 grid gap-4 md:grid-cols-2">
           {upcoming.map(({ key, href, icon: Icon }) => (
             <li key={key} className="flex flex-col rounded-2xl border border-dashed border-navy/20 bg-white/60 p-6">
               <div className="flex items-center justify-between gap-3">

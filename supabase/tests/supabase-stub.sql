@@ -3,6 +3,9 @@
 -- Mirrors Supabase's roles, auth.uid(), default privileges and storage helpers.
 -- Used by tests only — never apply this to a real Supabase project.
 
+-- Supabase installs extensions such as pg_trgm into the `extensions` schema.
+create schema extensions;
+
 create role anon nologin;
 create role authenticated nologin;
 create role service_role nologin bypassrls;
@@ -25,6 +28,7 @@ as $$
 $$;
 
 grant usage on schema auth to anon, authenticated, service_role;
+grant usage on schema extensions to anon, authenticated, service_role;
 grant usage on schema public to anon, authenticated, service_role;
 
 -- Supabase grants broad default privileges on new objects in `public`;

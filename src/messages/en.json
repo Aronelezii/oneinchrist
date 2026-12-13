@@ -44,7 +44,7 @@
       },
       "community": {
         "title": "Community",
-        "description": "A preview of the planned One in Christ community: Christian posts, testimonies, groups, prayer communities, videos, discussions, and global connections."
+        "description": "The One in Christ community: Christian testimonies, Bible verses, encouragement and discussion. Share, follow other believers and grow together in Christ."
       },
       "bible": {
         "title": "Bible",
@@ -121,6 +121,66 @@
       "memberProfile": {
         "title": "Member profile",
         "description": "A member of One in Christ."
+      },
+      "settingsSafety": {
+        "title": "Safety settings",
+        "description": "Manage blocked and muted members, and moderation decisions."
+      },
+      "feed": {
+        "title": "Latest posts",
+        "description": "The newest posts in the One in Christ community."
+      },
+      "following": {
+        "title": "Following",
+        "description": "Posts from people you follow."
+      },
+      "create": {
+        "title": "Create a post",
+        "description": "Share a testimony, Bible verse or encouragement."
+      },
+      "explore": {
+        "title": "Explore the community",
+        "description": "Find testimonies, Bible verses, encouragement, discussions and members to follow."
+      },
+      "bookmarks": {
+        "title": "Bookmarks",
+        "description": "Posts you saved."
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Your One in Christ notifications."
+      },
+      "moderation": {
+        "title": "Moderation",
+        "description": "Review reports and appeals."
+      },
+      "post": {
+        "title": "Post",
+        "description": "A post in the One in Christ community."
+      },
+      "editPost": {
+        "title": "Edit post",
+        "description": "Edit your post."
+      },
+      "hashtag": {
+        "title": "Hashtag",
+        "description": "Posts with a hashtag in the One in Christ community."
+      },
+      "followers": {
+        "title": "Followers",
+        "description": "Members following this member."
+      },
+      "followingList": {
+        "title": "Following",
+        "description": "Members this member follows."
+      },
+      "search": {
+        "title": "Search",
+        "description": "Search the One in Christ community."
+      },
+      "guidelines": {
+        "title": "Community guidelines",
+        "description": "What we welcome, what isn’t allowed, and how moderation and appeals work in the One in Christ community."
       }
     }
   },
@@ -172,6 +232,7 @@
       "signedInAs": "Signed in as",
       "dashboard": "Dashboard",
       "profile": "My profile",
+      "notifications": "Notifications",
       "settings": "Settings",
       "logout": "Log out"
     }
@@ -395,7 +456,7 @@
     "community": {
       "eyebrow": "A community of faith",
       "title": "Faith Was Never Meant to Be Lived Alone.",
-      "description": "One in Christ is preparing a Christian social space built for encouragement rather than outrage — a place to talk honestly, pray for one another, and grow together.",
+      "description": "One in Christ is a Christian social space built for encouragement rather than outrage — a place to share testimonies, talk honestly, encourage one another and grow together.",
       "features": {
         "conversations": "Christian conversations",
         "testimonies": "Testimonies",
@@ -416,7 +477,7 @@
         "replies": "Replies",
         "join": "Join"
       },
-      "cta": "See the community preview"
+      "cta": "Visit the community"
     },
     "share": {
       "eyebrow": "Share the Gospel",
@@ -680,7 +741,7 @@
     },
     "status": {
       "title": "Where we are today",
-      "description": "This website is Phase 1: the public foundation of One in Christ. Accounts, community features, Bible reading tools, and the church network are in development and will launch in later phases."
+      "description": "The public website, member accounts and the community (posts, comments, follows, notifications, reporting and moderation) are live. Bible reading tools, groups, prayer communities and the church network are in development and will launch in later phases."
     },
     "credits": {
       "title": "Photo credits",
@@ -764,7 +825,7 @@
           "We will create healthy spaces for encouragement, prayer, honest conversation, and friendship — spaces that point people toward faithful local churches rather than replacing them."
         ],
         "references": "Acts 2:42–47 · Hebrews 10:24–25 · John 13:34–35",
-        "link": "Explore the community preview"
+        "link": "Visit the community"
       },
       "grow": {
         "number": "02",
@@ -1021,7 +1082,7 @@
         },
         {
           "title": "5. Community standards",
-          "body": "When community features launch, they will be governed by community standards that promote respect, honesty, and safety. These standards will be published here."
+          "body": "The community is governed by our community guidelines, which promote respect, honesty and safety, explain what is not allowed, and describe how moderation decisions and appeals work. You can read them on the Community guidelines page."
         },
         {
           "title": "6. No professional advice",
@@ -1686,6 +1747,8 @@
       },
       "quick": {
         "title": "Quick links",
+        "community": "Community feed",
+        "newPost": "Create a post",
         "viewProfile": "View my profile",
         "editProfile": "Edit profile",
         "privacy": "Privacy settings",
@@ -1704,11 +1767,6 @@
         "title": "Coming to One in Christ",
         "description": "These features are being built and will appear here when they launch.",
         "badge": "Future phase",
-        "community": {
-          "title": "Community",
-          "description": "Testimonies, groups, prayer communities and discussions with believers worldwide.",
-          "link": "Preview the community"
-        },
         "bible": {
           "title": "Bible",
           "description": "A calm Bible reader with search, reading plans and daily verses.",
@@ -1733,7 +1791,7 @@
       "location": "Location",
       "joined": "Joined",
       "futureTitle": "Activity",
-      "futureBody": "When community features launch, your posts, testimonies and groups will appear here."
+      "futureBody": "Choose a username to start posting in the community. Your posts will appear on your public profile."
     },
     "memberProfile": {
       "joined": "Member since {date}",
@@ -1745,7 +1803,8 @@
         "body": "This profile doesn’t exist, or its owner hasn’t chosen to share it with you.",
         "signInHint": "Some profiles are visible only to signed-in members.",
         "login": "Log in",
-        "home": "Go to the homepage"
+        "home": "Go to the homepage",
+        "community": "Go to the community"
       }
     },
     "settings": {
@@ -1760,7 +1819,8 @@
         "language": "Language",
         "notifications": "Notifications",
         "security": "Security",
-        "account": "Delete account"
+        "account": "Delete account",
+        "safety": "Safety"
       },
       "overview": {
         "profile": "Your photo, name, username, bio and location.",
@@ -1768,7 +1828,8 @@
         "language": "The language you’d like to use.",
         "notifications": "How One in Christ may contact you.",
         "security": "Your password and signed-in devices.",
-        "account": "Permanently delete your account."
+        "account": "Permanently delete your account.",
+        "safety": "Blocked and muted members, and moderation decisions."
       },
       "profile": {
         "title": "Profile",
@@ -1845,7 +1906,632 @@
         "confirmation": "Type {word} to confirm",
         "submit": "Permanently delete my account",
         "submitting": "Deleting your account…"
+      },
+      "safety": {
+        "title": "Safety",
+        "description": "Manage who you’ve blocked or muted, and review moderation decisions about your content."
       }
+    }
+  },
+  "Social": {
+    "common": {
+      "close": "Close",
+      "cancel": "Cancel"
+    },
+    "nav": {
+      "label": "Community",
+      "feed": "Home feed",
+      "explore": "Explore",
+      "following": "Following",
+      "create": "Create post",
+      "notifications": "Notifications",
+      "bookmarks": "Bookmarks",
+      "profile": "My profile",
+      "settings": "Settings",
+      "moderation": "Moderation",
+      "guidelines": "Community guidelines",
+      "newPost": "New post",
+      "unread": "{count, plural, one {# unread notification} other {# unread notifications}}",
+      "joinTitle": "Join the community",
+      "joinText": "Create a free account to share encouragement, follow other believers and join the conversation.",
+      "joinCta": "Create account",
+      "loginCta": "Log in",
+      "bottomLabel": "Community shortcuts",
+      "home": "Home",
+      "post": "New post",
+      "alerts": "Alerts",
+      "me": "Profile",
+      "login": "Log in"
+    },
+    "tabs": {
+      "label": "Feeds",
+      "for_you": "For you",
+      "following": "Following",
+      "latest": "Latest",
+      "for_youHint": "Your posts, people you follow, and public posts on the topics you chose. Newest first.",
+      "followingHint": "Posts from people you follow, newest first.",
+      "latestHint": "Every post you can see, newest first."
+    },
+    "feed": {
+      "title": "Community",
+      "description": "Share what God is doing, encourage one another and grow together in Christ.",
+      "createCta": "New post",
+      "listLabel": "Posts",
+      "loadMore": "Load more posts",
+      "loading": "Loading…",
+      "loadMoreError": "We couldn’t load more posts. Please try again.",
+      "end": "You’re all caught up.",
+      "emptyTitle": "No posts here yet",
+      "emptyText": "When members share testimonies, Bible verses and encouragement, they’ll appear here.",
+      "emptyCta": "Write the first post",
+      "emptyFollowingTitle": "Your following feed is empty",
+      "emptyFollowingText": "Follow members to see their posts here. Explore the community to find people to follow.",
+      "exploreCta": "Explore the community",
+      "joinCta": "Create a free account",
+      "loginCta": "Log in",
+      "visitorTitle": "Welcome to the One in Christ community",
+      "visitorText": "You’re reading public posts. Create a free account to share your own, follow other believers, comment and save posts.",
+      "errorTitle": "We couldn’t load posts",
+      "errorText": "Please try again in a moment.",
+      "unavailableTitle": "The community isn’t available yet",
+      "unavailableText": "Posts are stored in our database, which hasn’t been connected on this site yet. Please check back soon.",
+      "removed": {
+        "deleted": "Your post was deleted.",
+        "muted": "Muted. You won’t see their posts in your feeds.",
+        "blocked": "Blocked. You won’t see each other’s posts."
+      }
+    },
+    "categories": {
+      "faith": "Faith",
+      "testimonies": "Testimonies",
+      "bible_verses": "Bible Verses",
+      "encouragement": "Encouragement",
+      "prayer_encouragement": "Prayer & Encouragement",
+      "bible_study": "Bible Study",
+      "worship": "Worship",
+      "christian_living": "Christian Living",
+      "evangelism": "Evangelism",
+      "questions": "Questions & Discussions"
+    },
+    "kinds": {
+      "text": "Post",
+      "image": "Photo",
+      "bible_verse": "Bible verse",
+      "testimony": "Testimony"
+    },
+    "visibility": {
+      "public": "Public",
+      "followers": "Followers",
+      "private": "Only me",
+      "publicHint": "Anyone who can see your profile. If your profile is public, visitors without an account can read it too.",
+      "followersHint": "Only people who follow you.",
+      "privateHint": "Only you. Useful as a personal journal."
+    },
+    "post": {
+      "formerMember": "Former member",
+      "edited": "Edited",
+      "visibleTo": "Visible to: {visibility}",
+      "like": "Like",
+      "unlike": "Remove like",
+      "likes": "{count, plural, =0 {No likes} one {# like} other {# likes}}",
+      "comments": "{count, plural, =0 {No comments} one {# comment} other {# comments}}",
+      "share": "Share",
+      "shareTitle": "A post by {name} on One in Christ",
+      "copied": "Link copied.",
+      "copyFailed": "We couldn’t copy the link.",
+      "save": "Save to bookmarks",
+      "unsave": "Remove from bookmarks",
+      "savedMessage": "Saved to your bookmarks.",
+      "unsavedMessage": "Removed from your bookmarks.",
+      "moreActions": "More actions",
+      "edit": "Edit post",
+      "delete": "Delete post",
+      "deleteTitle": "Delete this post?",
+      "deleteText": "The post, its photos, comments and likes will be deleted. This can’t be undone.",
+      "report": "Report post",
+      "mute": "Mute {name}",
+      "block": "Block {name}",
+      "mutedMessage": "You muted {name}.",
+      "readMore": "Read more",
+      "openImage": "Open image {index} of {total} in full size",
+      "status": {
+        "published": "Published",
+        "pending_review": "Waiting for review.",
+        "hidden": "Hidden by a moderator.",
+        "removed": "Removed by a moderator."
+      },
+      "statusHint": "Only you can see this post. You can read the reason and appeal in <link>Safety settings</link>."
+    },
+    "postPage": {
+      "title": "Post",
+      "documentTitle": "{name}: “{excerpt}” · One in Christ",
+      "backToFeed": "Back to the feed",
+      "notFoundTitle": "This post isn’t available",
+      "notFoundText": "It may have been deleted, or it may be shared only with certain members.",
+      "login": "Log in"
+    },
+    "composer": {
+      "title": "Create a post",
+      "description": "Share a testimony, a Bible verse, encouragement or a question for discussion.",
+      "editTitle": "Edit post",
+      "modeLabel": "Write or preview",
+      "write": "Write",
+      "preview": "Preview",
+      "kindLabel": "What would you like to share?",
+      "kinds": {
+        "text": "Post",
+        "testimony": "Testimony",
+        "bible_verse": "Bible verse"
+      },
+      "contentLabel": {
+        "text": "Your post",
+        "testimony": "Your testimony",
+        "bible_verse": "The verse and your thoughts (optional)"
+      },
+      "contentPlaceholder": {
+        "text": "Share encouragement, a reflection or a question…",
+        "testimony": "Tell what God has done in your life…",
+        "bible_verse": "Type the verse, and what it means to you…"
+      },
+      "contentHint": "Add #hashtags to help others find your post. Links are shown as plain links.",
+      "remaining": "{count, plural, one {# character left} other {# characters left}}",
+      "verseLabel": "Bible reference",
+      "versePlaceholder": "e.g. John 3:16 (NIV)",
+      "verseHint": "Book, chapter and verse, and the translation if you like.",
+      "imagesLabel": "Photos",
+      "optional": "(optional)",
+      "imagesHint": "Up to {max} photos: JPEG, PNG or WebP. They’re resized in your browser, and location data is removed.",
+      "addImages": "Add photos",
+      "processing": "Preparing photos…",
+      "removeImage": "Remove photo {index}",
+      "altLabel": "Describe photo {index} for people who can’t see it",
+      "altPlaceholder": "e.g. Our church choir singing at Easter",
+      "editImagesHint": "You can remove photos or edit their descriptions. To add photos, create a new post.",
+      "categoryLabel": "Category",
+      "visibilityLabel": "Who can see this?",
+      "previewTitle": "Preview",
+      "previewEmpty": "Nothing written yet.",
+      "previewImages": "{count, plural, one {# photo attached} other {# photos attached}}",
+      "previewVisibility": "Visible to: {visibility}",
+      "guidelines": "Please follow our <link>community guidelines</link>.",
+      "publish": "Publish",
+      "publishing": "Saving…",
+      "save": "Save changes",
+      "cancel": "Cancel",
+      "backToFeed": "Back to the feed",
+      "cannotEditTitle": "You can’t edit this post",
+      "cannotEditText": "Only the author can edit a post, and posts hidden by moderators can’t be edited.",
+      "needUsernameTitle": "Choose a username first",
+      "needUsernameText": "Your username is your address in the community, and is shown next to your posts.",
+      "needUsernameCta": "Choose a username",
+      "restrictedTitle": "Posting is paused for your account",
+      "restrictedText": "An administrator has paused posting and commenting on your account until {date, date, long}. You can read the reason and appeal in Safety settings."
+    },
+    "comments": {
+      "heading": "{count, plural, =0 {Comments} one {# comment} other {# comments}}",
+      "empty": "No comments yet. Be the first to encourage.",
+      "addLabel": "Write a comment",
+      "replyLabel": "Reply to {name}",
+      "submit": "Comment",
+      "reply": "Reply",
+      "cancel": "Cancel",
+      "save": "Save",
+      "edit": "Edit comment",
+      "editLabel": "Edit your comment",
+      "edited": "edited",
+      "delete": "Delete comment",
+      "deleteTitle": "Delete this comment?",
+      "deleteText": "The comment and its replies will be deleted. This can’t be undone.",
+      "report": "Report comment",
+      "moreActions": "Comment actions",
+      "remaining": "{count, plural, one {# character left} other {# characters left}}",
+      "moreReplies": "{count, plural, one {Show # more reply} other {Show # more replies}}",
+      "loadMore": "Load more comments",
+      "loading": "Loading…",
+      "loadError": "We couldn’t load more comments. Please try again.",
+      "signIn": "<link>Log in</link> to join the conversation.",
+      "restricted": "Commenting is paused for your account. See Safety settings for details.",
+      "moderated": "A moderator hid this comment. Only you can see it. <link>See why</link>",
+      "formerMember": "Former member"
+    },
+    "people": {
+      "follow": "Follow",
+      "following": "Following",
+      "followName": "Follow {name}",
+      "unfollowName": "Unfollow {name}"
+    },
+    "profile": {
+      "posts": "{count, plural, one {post} other {posts}}",
+      "followers": "{count, plural, one {follower} other {followers}}",
+      "followingCount": "following",
+      "followsYou": "Follows you",
+      "newPost": "New post",
+      "yourPosts": "Your posts",
+      "postsBy": "Posts by {name}",
+      "noPostsTitle": "No posts yet",
+      "noPostsText": "When this member shares posts you can see, they’ll appear here.",
+      "noOwnPostsTitle": "You haven’t posted yet",
+      "noOwnPostsText": "Share a testimony, a Bible verse or a word of encouragement.",
+      "blockedTitle": "You blocked this member",
+      "blockedText": "You don’t see each other’s posts, and neither of you can follow or comment on the other.",
+      "followersTitle": "People following {name}",
+      "followingTitle": "People {name} follows",
+      "followersHint": "Members with private profiles aren’t listed.",
+      "followingHint": "Members with private profiles aren’t listed.",
+      "followersEmpty": "No followers to show.",
+      "followingEmpty": "Not following anyone yet.",
+      "listsLabel": "Followers and following",
+      "backToProfile": "Back to {name}",
+      "older": "Show more",
+      "removeFollower": "Remove {name} from your followers",
+      "followerRemoved": "{name} no longer follows you."
+    },
+    "explore": {
+      "title": "Explore",
+      "description": "Find testimonies, Bible verses, encouragement, discussions and members to follow.",
+      "tabsLabel": "Explore by",
+      "tabs": {
+        "popular": "Most liked this week",
+        "recent": "Newest",
+        "testimonies": "Testimonies",
+        "bible_verses": "Bible verses",
+        "encouragement": "Encouragement",
+        "questions": "Discussions"
+      },
+      "tabHints": {
+        "popular": "Public posts from the last 7 days, ordered by number of likes.",
+        "recent": "Public posts, newest first.",
+        "testimonies": "Public testimonies, newest first.",
+        "bible_verses": "Public Bible verse posts, newest first.",
+        "encouragement": "Public posts of encouragement, newest first.",
+        "questions": "Public questions and discussions, newest first."
+      },
+      "categoryHint": "Public posts in {category}, newest first.",
+      "allCategories": "Browse all categories",
+      "postsHeading": "Posts",
+      "tagsTitle": "Hashtags this week",
+      "tagsHint": "Used most in public posts over the last 7 days.",
+      "peopleTitle": "Members to discover",
+      "peopleHint": "Members you don’t follow yet, with the most followers first.",
+      "emptyTitle": "Nothing here yet",
+      "emptyText": "No public posts in this section yet.",
+      "emptyPopular": "No public posts have been liked in the last 7 days.",
+      "searchTypesLabel": "Search results",
+      "searchTypes": {
+        "all": "All",
+        "posts": "Posts",
+        "people": "People",
+        "tags": "Hashtags"
+      },
+      "resultsFor": "Results for “{query}”",
+      "peopleResults": "People",
+      "tagResults": "Hashtags",
+      "postResults": "Posts",
+      "tagPosts": "{count, plural, one {# post} other {# posts}}",
+      "tooShort": "Type at least 2 characters to search for people.",
+      "noPeople": "No members found. Private profiles never appear in search.",
+      "noTags": "No hashtags found.",
+      "noPostsTitle": "No posts found",
+      "noPostsText": "Try other words, or fewer of them."
+    },
+    "search": {
+      "label": "Search the community",
+      "placeholder": "Search people, posts, #hashtags"
+    },
+    "discovery": {
+      "tagsTitle": "Hashtags this week",
+      "tagsHint": "Used most in public posts over the last 7 days.",
+      "posts": "{count, plural, one {# post} other {# posts}}",
+      "peopleTitle": "Members to discover",
+      "peopleHint": "Members you don’t follow yet, with the most followers first.",
+      "guidelinesTitle": "Community guidelines",
+      "guidelinesText": "How we keep this a safe, encouraging place."
+    },
+    "hashtag": {
+      "eyebrow": "Hashtag",
+      "documentTitle": "#{tag} · One in Christ",
+      "description": "Posts with this hashtag that you can see, newest first.",
+      "emptyTitle": "No posts with this hashtag yet",
+      "emptyText": "Use it in a post to start the conversation.",
+      "invalidTitle": "That isn’t a valid hashtag",
+      "invalidText": "Hashtags use letters, numbers and underscores, up to 50 characters."
+    },
+    "bookmarks": {
+      "title": "Bookmarks",
+      "description": "Posts you saved. Only you can see your bookmarks.",
+      "emptyTitle": "No bookmarks yet",
+      "emptyText": "Tap the bookmark icon on any post to save it here."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "Likes, comments, replies, new followers and moderation decisions. Choose what you receive in <link>notification settings</link>.",
+      "markAll": "Mark all as read",
+      "allRead": "All notifications marked as read.",
+      "error": "Something went wrong. Please try again.",
+      "unread": "Unread",
+      "unreadCount": "{count, plural, =0 {No unread notifications} one {# unread} other {# unread}}",
+      "someone": "Someone",
+      "generic": "Notification",
+      "loadMore": "Show older notifications",
+      "emptyTitle": "No notifications yet",
+      "emptyText": "When someone follows you, likes your post or replies to you, you’ll see it here.",
+      "reason": "Reason: {reason}",
+      "types": {
+        "post_like": "{name} liked your post",
+        "new_follower": "{name} started following you",
+        "post_comment": "{name} commented on your post",
+        "comment_reply": "{name} replied to your comment",
+        "moderation_action": "A moderator took action on your content: {action}",
+        "appeal_upheld": "Your appeal was reviewed. The decision stands.",
+        "appeal_reversed": "Your appeal was accepted. The decision was reversed."
+      }
+    },
+    "report": {
+      "title": {
+        "post": "Report this post",
+        "comment": "Report this comment",
+        "profile": "Report this member"
+      },
+      "description": "Tell us what’s wrong. A moderator will review your report.",
+      "reasonLabel": "Reason",
+      "reasons": {
+        "harassment": {
+          "label": "Harassment or bullying",
+          "hint": "Insults, intimidation or targeting someone."
+        },
+        "hate": {
+          "label": "Hate or threats",
+          "hint": "Threats of violence, or hatred against a group, including religious hatred."
+        },
+        "spam": {
+          "label": "Spam",
+          "hint": "Repeated, misleading or unwanted promotion."
+        },
+        "impersonation": {
+          "label": "Impersonation",
+          "hint": "Pretending to be another person, church or ministry."
+        },
+        "sexual": {
+          "label": "Sexual or inappropriate content",
+          "hint": "Sexual content, nudity or exploitation."
+        },
+        "misinformation": {
+          "label": "Dangerous misinformation",
+          "hint": "False claims that could cause real harm, such as to health or safety."
+        },
+        "scam": {
+          "label": "Scam or fraud",
+          "hint": "Requests for money, fake fundraising or phishing."
+        },
+        "other": {
+          "label": "Something else",
+          "hint": "Please describe it below."
+        }
+      },
+      "detailsLabel": "Details",
+      "optional": "(optional)",
+      "privacy": "The member won’t see who reported them. Respectful theological disagreement isn’t a reason to report. See our <link>community guidelines</link>.",
+      "submit": "Send report",
+      "sending": "Sending…",
+      "cancel": "Cancel",
+      "close": "Close",
+      "doneTitle": "Thank you for your report",
+      "doneText": "A moderator will review it. If the content breaks our guidelines, we’ll take action."
+    },
+    "safety": {
+      "menuLabel": "More options for {name}",
+      "report": "Report",
+      "mute": "Mute",
+      "unmute": "Unmute",
+      "block": "Block",
+      "unblock": "Unblock",
+      "unblockName": "Unblock {name}",
+      "muted": "You muted {name}.",
+      "unmuted": "You unmuted {name}.",
+      "blocked": "You blocked {name}.",
+      "unblocked": "You unblocked {name}.",
+      "blockTitle": "Block {name}?",
+      "blockText": "You won’t see each other’s posts or comments, you’ll stop following each other, and neither of you can follow, like or comment on the other’s posts. They aren’t told that you blocked them.",
+      "since": "Since {date}",
+      "blockedTitle": "Blocked members",
+      "blockedHint": "Blocked members can’t see your posts or interact with you, and you don’t see theirs.",
+      "blockedEmpty": "You haven’t blocked anyone.",
+      "mutedTitle": "Muted members",
+      "mutedHint": "Muted members’ posts are hidden from your feeds. They aren’t told.",
+      "mutedEmpty": "You haven’t muted anyone.",
+      "decisionsTitle": "Moderation decisions",
+      "decisionsHint": "Decisions about your posts, comments or account. You can ask for one review of each decision. See our <link>community guidelines</link>.",
+      "restrictedTitle": "Posting is paused",
+      "restrictedText": "You can’t publish posts or comments until {date, date, long}. You can still read, follow and save posts."
+    },
+    "appeals": {
+      "none": "No moderation decisions about your content.",
+      "reason": "Reason given: {reason}",
+      "viewContent": "View content",
+      "appeal": "Ask for a review",
+      "label": "Why should this decision be reviewed?",
+      "hint": "A different moderator or an administrator will review it.",
+      "submit": "Send appeal",
+      "cancel": "Cancel",
+      "sent": "Your appeal was sent. You’ll get a notification when it has been reviewed.",
+      "status": {
+        "open": "Appeal waiting for review",
+        "upheld": "Appeal reviewed: decision upheld",
+        "reversed": "Appeal accepted: decision reversed"
+      }
+    },
+    "moderation": {
+      "eyebrow": "Staff",
+      "title": "Moderation",
+      "description": "Review reports and appeals. Every action needs a reason, is recorded and is explained to the member.",
+      "statusLabel": "Report status",
+      "forbiddenTitle": "You don’t have access to moderation",
+      "forbiddenText": "This page is only for moderators and administrators.",
+      "reportsTitle": "Reports",
+      "noReports": "No reports here.",
+      "appealsTitle": "Appeals",
+      "noAppeals": "No open appeals.",
+      "historyTitle": "Recent actions",
+      "noHistory": "No actions yet.",
+      "history": {
+        "when": "When",
+        "action": "Action",
+        "member": "Member",
+        "moderator": "Moderator",
+        "reason": "Reason"
+      },
+      "targets": {
+        "post": "Post",
+        "comment": "Comment",
+        "profile": "Profile"
+      },
+      "reportStatus": {
+        "open": "Open",
+        "actioned": "Actioned",
+        "dismissed": "Dismissed"
+      },
+      "contentStatus": {
+        "published": "Published",
+        "pending_review": "Pending review",
+        "hidden": "Hidden",
+        "removed": "Removed"
+      },
+      "reportedAt": "Reported {date}",
+      "reporter": "Reported by @{name}",
+      "deletedAccount": "deleted account",
+      "openReports": "{count} open reports",
+      "details": "Reporter’s details:",
+      "reportedMember": "Reported member:",
+      "contentGone": "The content no longer exists.",
+      "openImage": "Open image",
+      "viewInContext": "View in context",
+      "resolution": "Resolution note: {note}",
+      "reasonLabel": "Reason for your decision",
+      "reasonHint": "Required for every action except dismissing. The member sees this reason.",
+      "restrictDays": "Restriction length",
+      "days": "{count, plural, one {# day} other {# days}}",
+      "buttons": {
+        "dismiss_report": "Dismiss report",
+        "hide_post": "Hide post",
+        "remove_post": "Remove post",
+        "restore_post": "Restore post",
+        "hide_comment": "Hide comment",
+        "remove_comment": "Remove comment",
+        "restore_comment": "Restore comment",
+        "restrict_account": "Restrict account",
+        "lift_restriction": "Lift restriction"
+      },
+      "done": {
+        "dismiss_report": "Report dismissed.",
+        "hide_post": "Post hidden.",
+        "remove_post": "Post removed.",
+        "restore_post": "Post restored.",
+        "hide_comment": "Comment hidden.",
+        "remove_comment": "Comment removed.",
+        "restore_comment": "Comment restored.",
+        "restrict_account": "Account restricted.",
+        "lift_restriction": "Restriction lifted."
+      },
+      "actions": {
+        "dismiss_report": "Report dismissed",
+        "hide_post": "Post hidden",
+        "remove_post": "Post removed",
+        "restore_post": "Post restored",
+        "hide_comment": "Comment hidden",
+        "remove_comment": "Comment removed",
+        "restore_comment": "Comment restored",
+        "restrict_account": "Posting and commenting paused",
+        "lift_restriction": "Restriction lifted"
+      },
+      "appealFrom": "Appeal from @{name}",
+      "decidedBy": "Original decision by @{name}",
+      "originalReason": "Original reason: {reason}",
+      "noteLabel": "Note to the member (optional)",
+      "reverse": "Reverse decision",
+      "uphold": "Uphold decision",
+      "appealReversed": "Decision reversed. The member was notified.",
+      "appealUpheld": "Decision upheld. The member was notified."
+    },
+    "guidelines": {
+      "eyebrow": "Community",
+      "title": "Community guidelines",
+      "intro": "One in Christ is a place to encourage one another and grow in faith. These guidelines explain what we welcome, what isn’t allowed, and how moderation works.",
+      "welcome": {
+        "title": "What we welcome",
+        "text": "Testimonies, Bible verses, encouragement, honest questions, discussion and prayerful support. Speak the truth in love (Ephesians 4:15).",
+        "items": [
+          "Share your own experiences and words, and credit others’ work.",
+          "Ask questions, including hard ones, in good faith.",
+          "Encourage and build up others."
+        ]
+      },
+      "prohibited": {
+        "title": "What isn’t allowed",
+        "text": "To keep everyone safe, we remove content and may restrict accounts for:",
+        "items": [
+          "Harassment, bullying or threats against anyone",
+          "Hatred or incitement to violence, including targeted religious hatred",
+          "Scams, fraud, fake fundraising and phishing",
+          "Impersonating a person, church or ministry",
+          "Spam and repeated unwanted promotion",
+          "Exploitation of anyone, and any sexual content involving minors",
+          "Sexual or pornographic content",
+          "Dangerous misinformation that could cause real harm"
+        ]
+      },
+      "disagreement": {
+        "title": "Respectful disagreement is welcome",
+        "text": "Christians hold different views on many questions. Respectful theological disagreement is not abuse, and isn’t a reason to report someone. Disagree with ideas, not with people’s dignity."
+      },
+      "reporting": {
+        "title": "Reporting",
+        "text": "Use “Report” on any post, comment or profile. The member isn’t told who reported them. Moderators review every report; repeated identical reports don’t change the outcome."
+      },
+      "decisions": {
+        "title": "Moderation decisions and appeals",
+        "text": "Moderators can hide or remove content, and administrators can temporarily pause posting on an account. Every decision includes a reason that you’ll see in your notifications and in Safety settings, where you can ask for a review. A different moderator or an administrator reviews appeals."
+      },
+      "controls": {
+        "title": "Your controls",
+        "text": "Choose who sees each post (public, followers or only you), make your profile private, and mute or block anyone. Blocking stops all interaction both ways; muting quietly hides someone’s posts from your feeds."
+      },
+      "updated": "These guidelines may be updated as the community grows."
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "notConfigured": "The community isn’t available on this site yet.",
+      "signInRequired": "Please log in first.",
+      "profileRequired": "Choose a username in your profile settings first.",
+      "rateLimited": "You’re doing that too often. Please wait a few minutes and try again.",
+      "duplicatePost": "You already posted this recently.",
+      "duplicateComment": "You already posted this comment.",
+      "restricted": "Posting and commenting are paused for your account.",
+      "notFound": "This content isn’t available.",
+      "forbidden": "You don’t have permission to do that.",
+      "blocked": "You can’t interact with this member.",
+      "ownContent": "You can’t do that with your own content.",
+      "replyDepth": "You can only reply to top-level comments.",
+      "emptyPost": "Write something or add a photo.",
+      "postTooLong": "Please keep your post to {max} characters or fewer.",
+      "commentEmpty": "Write a comment first.",
+      "commentTooLong": "Please keep your comment to 1,000 characters or fewer.",
+      "verseRequired": "Enter the Bible reference, such as John 3:16.",
+      "verseTooLong": "Please keep the reference to 80 characters or fewer.",
+      "categoryRequired": "Choose a category.",
+      "visibilityInvalid": "Choose who can see this post.",
+      "kindInvalid": "Choose what you’d like to share.",
+      "tooManyImages": "You can add up to 4 photos.",
+      "imageTooLarge": "That photo is too large, even after resizing. Please choose a smaller one.",
+      "imageType": "Please choose JPEG, PNG or WebP photos.",
+      "uploadFailed": "We couldn’t upload your photos. Your post wasn’t published. Please try again.",
+      "altTooLong": "Please keep photo descriptions to 300 characters or fewer.",
+      "reasonRequired": "Please choose a reason.",
+      "detailsTooLong": "Please keep this to 1,000 characters or fewer.",
+      "appealEmpty": "Please explain why the decision should be reviewed.",
+      "appealTooLong": "Please keep your appeal to 1,000 characters or fewer.",
+      "alreadyReported": "You’ve already reported this. A moderator will review it.",
+      "alreadyAppealed": "You’ve already appealed this decision.",
+      "independentReview": "Another moderator must review appeals of your own decisions."
     }
   }
 }

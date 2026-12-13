@@ -33,6 +33,7 @@ const clientNamespaces = [
   "Auth",
   "Account",
   "Validation",
+  "Social",
 ] as const;
 
 export function generateStaticParams() {

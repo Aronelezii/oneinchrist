@@ -1,12 +1,25 @@
-import { accountRoutes, authRoutes } from "@/lib/site";
+import { accountRoutes, authRoutes, socialRoutes } from "@/lib/site";
 
-/** Routes that need a signed-in user. */
+/** Routes (and everything below them) that need a signed-in user. */
 export const protectedPrefixes = [
   accountRoutes.dashboard,
-  accountRoutes.profile,
   accountRoutes.settings,
   accountRoutes.onboarding,
+  socialRoutes.create,
+  socialRoutes.bookmarks,
+  socialRoutes.following,
+  socialRoutes.notifications,
+  "/admin",
 ] as const;
+
+/**
+ * Routes that need a signed-in user only at exactly this path. `/profile`
+ * is your own profile; `/profile/<username>` is public.
+ */
+export const protectedExactPaths = [accountRoutes.profile] as const;
+
+/** Editing a post: /community/post/<id>/edit */
+const editPostPattern = /^\/community\/post\/[^/]+\/edit\/?$/;
 
 /** Routes that only make sense for signed-out visitors. */
 export const guestOnlyPaths = [authRoutes.login, authRoutes.register, authRoutes.forgotPassword] as const;
@@ -14,7 +27,10 @@ export const guestOnlyPaths = [authRoutes.login, authRoutes.register, authRoutes
 const matches = (pathname: string, prefix: string) =>
   pathname === prefix || pathname.startsWith(`${prefix}/`);
 
-export const isProtectedPath = (pathname: string) => protectedPrefixes.some((p) => matches(pathname, p));
+export const isProtectedPath = (pathname: string) =>
+  protectedPrefixes.some((p) => matches(pathname, p)) ||
+  protectedExactPaths.some((p) => pathname === p || pathname === `${p}/`) ||
+  editPostPattern.test(pathname);
 export const isGuestOnlyPath = (pathname: string) => guestOnlyPaths.some((p) => matches(pathname, p));
 
 /**

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { absoluteUrl } from "@/lib/metadata";
-import { routes } from "@/lib/site";
+import { routes, socialRoutes } from "@/lib/site";
 
 const priorities: Partial<Record<string, number>> = {
   [routes.home]: 1,
@@ -16,7 +16,8 @@ const priorities: Partial<Record<string, number>> = {
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return Object.values(routes).flatMap((href) =>
+  const pages = [...Object.values(routes), socialRoutes.explore, socialRoutes.guidelines];
+  return pages.flatMap((href) =>
     routing.locales.map((locale) => ({
       url: absoluteUrl(locale, href),
       changeFrequency: "monthly" as const,

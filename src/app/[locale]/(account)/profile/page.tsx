@@ -1,6 +1,7 @@
 import { Eye, Globe2, Lock, PencilLine, UsersRound } from "lucide-react";
 import type { Metadata } from "next";
 import { getFormatter, getLocale, getTranslations } from "next-intl/server";
+import { redirect } from "@/i18n/navigation";
 import { Suspense } from "react";
 import { AccountPage, Panel, PanelSkeleton } from "@/components/account/account-ui";
 import { ProfileView } from "@/components/account/profile-view";
@@ -26,6 +27,8 @@ async function MyProfile() {
     getFormatter(),
     getLocale(),
   ]);
+  // With a username, "My profile" is the member profile page with posts.
+  if (profile.username) redirect({ href: memberProfilePath(profile.username), locale });
   const VisibilityIcon = visibilityIcons[settings.profile_visibility];
   const location = [profile.city, countryName(profile.country, locale)].filter(Boolean).join(", ") || null;
 

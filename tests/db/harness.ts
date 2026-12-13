@@ -1,12 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { PGlite } from "@electric-sql/pglite";
+import { pg_trgm } from "@electric-sql/pglite/contrib/pg_trgm";
 
 const root = path.resolve(__dirname, "../..");
 
 /** A fresh in-process Postgres with the Supabase stub and all migrations applied. */
 export async function createDatabase() {
-  const db = new PGlite();
+  const db = new PGlite({ extensions: { pg_trgm } });
   await db.exec(fs.readFileSync(path.join(root, "supabase/tests/supabase-stub.sql"), "utf8"));
   const dir = path.join(root, "supabase/migrations");
   for (const file of fs.readdirSync(dir).sort()) {

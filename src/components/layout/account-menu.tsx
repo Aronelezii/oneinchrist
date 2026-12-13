@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronDown, LayoutDashboard, LogOut, Settings, UserRound } from "lucide-react";
+import { Bell, ChevronDown, LayoutDashboard, LogOut, Settings, UserRound } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { UserAvatar } from "@/components/account/user-avatar";
 import {
@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Link } from "@/i18n/navigation";
 import { signOutAction } from "@/lib/auth/actions";
-import { accountRoutes } from "@/lib/site";
+import { accountRoutes, socialRoutes } from "@/lib/site";
 
 export type HeaderAccount = {
   name: string;
@@ -27,6 +27,7 @@ export function AccountMenu({ account }: { account: HeaderAccount }) {
   const items = [
     { href: accountRoutes.dashboard, label: t("dashboard"), icon: LayoutDashboard },
     { href: accountRoutes.profile, label: t("profile"), icon: UserRound },
+    { href: socialRoutes.notifications, label: t("notifications"), icon: Bell },
     { href: accountRoutes.settings, label: t("settings"), icon: Settings },
   ];
 

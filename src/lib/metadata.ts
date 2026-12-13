@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { getPathname } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
-import { siteConfig, type AppRoute } from "@/lib/site";
+import { siteConfig, type AppRoute, type socialRoutes } from "@/lib/site";
+
+type SocialRoute = (typeof socialRoutes)[keyof typeof socialRoutes];
 
 export type PageKey =
   | "home"
@@ -19,7 +21,7 @@ export type PageKey =
   | "terms";
 
 /** Absolute URL for a route in a given locale. */
-export function absoluteUrl(locale: AppLocale, href: AppRoute) {
+export function absoluteUrl(locale: AppLocale, href: AppRoute | SocialRoute) {
   const path = getPathname({ locale, href });
   return `${siteConfig.url}${path === "/" ? "" : path}` || siteConfig.url;
 }
@@ -101,7 +103,22 @@ export type PrivatePageKey =
   | "settingsNotifications"
   | "settingsSecurity"
   | "settingsAccount"
-  | "memberProfile";
+  | "memberProfile"
+  | "settingsSafety"
+  | "feed"
+  | "following"
+  | "create"
+  | "explore"
+  | "bookmarks"
+  | "notifications"
+  | "moderation"
+  | "post"
+  | "editPost"
+  | "hashtag"
+  | "followers"
+  | "followingList"
+  | "search"
+  | "guidelines";
 
 export async function buildPrivatePageMetadata({
   locale,

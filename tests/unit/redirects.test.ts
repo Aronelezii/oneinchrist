@@ -45,6 +45,33 @@ describe("route classification", () => {
     }
   });
 
+  it("protects private community pages", () => {
+    for (const path of [
+      "/community/create",
+      "/community/bookmarks",
+      "/community/following",
+      "/notifications",
+      "/admin/moderation",
+      "/community/post/123/edit",
+    ]) {
+      expect(isProtectedPath(path)).toBe(true);
+    }
+  });
+
+  it("keeps public community pages and member profiles open", () => {
+    for (const path of [
+      "/community",
+      "/community/explore",
+      "/community/hashtag/faith",
+      "/community/post/123",
+      "/community/guidelines",
+      "/profile/maria",
+      "/profile/maria/followers",
+    ]) {
+      expect(isProtectedPath(path)).toBe(false);
+    }
+  });
+
   it("leaves public pages and look-alike prefixes open", () => {
     for (const path of ["/", "/about", "/u/maria", "/profiles", "/settings-guide", "/login"]) {
       expect(isProtectedPath(path)).toBe(false);

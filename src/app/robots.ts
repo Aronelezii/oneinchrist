@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { accountRoutes, authConfirmPath, siteConfig } from "@/lib/site";
+import { accountRoutes, authConfirmPath, siteConfig, socialRoutes } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -9,10 +9,17 @@ export default function robots(): MetadataRoute.Robots {
       // Signed-in pages are never useful in search results.
       disallow: [
         accountRoutes.dashboard,
-        accountRoutes.profile,
+        // "$" hides the private /profile page but keeps /profile/<username> crawlable.
+        `${accountRoutes.profile}$`,
         accountRoutes.settings,
         accountRoutes.onboarding,
         authConfirmPath,
+        socialRoutes.create,
+        socialRoutes.bookmarks,
+        socialRoutes.following,
+        socialRoutes.notifications,
+        "/admin",
+        "/community/post/*/edit",
       ],
     },
     sitemap: `${siteConfig.url}/sitemap.xml`,

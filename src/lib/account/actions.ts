@@ -10,6 +10,7 @@ import { authErrorKey } from "@/lib/auth/errors";
 import { errorState, type FormState } from "@/lib/auth/form-state";
 import { rateLimit } from "@/lib/auth/rate-limit";
 import { requireAccount, requireUser } from "@/lib/auth/session";
+import { POST_MEDIA_BUCKET } from "@/lib/social/queries";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { avatarUrl, getSupabaseEnv, SESSION_MODE_COOKIE } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
@@ -362,6 +363,16 @@ export async function deleteAccountAction(_prev: FormState<DeleteField>, formDat
   const { data: files } = await supabase.storage.from(AVATAR_BUCKET).list(userId, { limit: 100 });
   const paths = (files ?? []).map((f) => `${userId}/${f.name}`);
   if (paths.length) await supabase.storage.from(AVATAR_BUCKET).remove(paths);
+
+  // 1b. Remove community post photos, stored as <user>/<post>/<file>. The
+  //     posts themselves are removed with the account by ON DELETE CASCADE.
+  const media = admin.storage.from(POST_MEDIA_BUCKET);
+  const { data: folders } = await media.list(userId, { limit: 1000 });
+  for (const folder of folders ?? []) {
+    const { data: postFiles } = await media.list(`${userId}/${folder.name}`, { limit: 100 });
+    const postPaths = (postFiles ?? []).map((f) => `${userId}/${folder.name}/${f.name}`);
+    if (postPaths.length) await media.remove(postPaths);
+  }
 
   // 2. Delete the auth account. Database rows (profile, settings, roles,
   //    notifications) are removed by ON DELETE CASCADE.

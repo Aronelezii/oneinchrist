@@ -26,9 +26,17 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   experimental: {
-    // Profile photos are resized in the browser first; this leaves headroom
-    // for the 2 MB limit enforced by the Server Action and Storage.
-    serverActions: { bodySizeLimit: "3mb" },
+    // Photos are resized in the browser first. A post may carry up to four
+    // images of at most 3 MB each (checked again by the Server Action and by
+    // Storage); profile photos are limited to 2 MB.
+    serverActions: { bodySizeLimit: "13mb" },
+  },
+  // Phase 3 profile addresses moved to /profile/<username>.
+  async redirects() {
+    return [
+      { source: "/u/:username", destination: "/profile/:username", permanent: true },
+      { source: "/:locale(en)/u/:username", destination: "/profile/:username", permanent: true },
+    ];
   },
   turbopack: {
     rules: {

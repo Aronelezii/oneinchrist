@@ -13,6 +13,7 @@ export function ProfileView({
   emptyBio,
   badges,
   actions,
+  stats,
   headingLevel = 1,
 }: {
   name: string;
@@ -25,6 +26,8 @@ export function ProfileView({
   emptyBio?: React.ReactNode;
   badges?: React.ReactNode;
   actions?: React.ReactNode;
+  /** Follower, following and post counts. */
+  stats?: React.ReactNode;
   headingLevel?: 1 | 2;
 }) {
   const Heading = `h${headingLevel}` as const;
@@ -68,6 +71,7 @@ export function ProfileView({
             {joined}
           </li>
         </ul>
+        {stats && <div className="mt-6 border-t border-line pt-5">{stats}</div>}
       </div>
     </article>
   );

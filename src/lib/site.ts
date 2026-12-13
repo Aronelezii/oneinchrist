@@ -51,10 +51,29 @@ export const accountRoutes = {
   settingsNotifications: "/settings/notifications",
   settingsSecurity: "/settings/security",
   settingsAccount: "/settings/account",
+  settingsSafety: "/settings/safety",
 } as const;
 
+/** Christian social network. */
+export const socialRoutes = {
+  feed: "/community",
+  following: "/community/following",
+  create: "/community/create",
+  explore: "/community/explore",
+  bookmarks: "/community/bookmarks",
+  guidelines: "/community/guidelines",
+  notifications: "/notifications",
+  moderation: "/admin/moderation",
+} as const;
+
+export const postPath = (id: string) => `/community/post/${id}`;
+export const editPostPath = (id: string) => `/community/post/${id}/edit`;
+export const hashtagPath = (tag: string) => `/community/hashtag/${encodeURIComponent(tag)}`;
+export const followListPath = (username: string, kind: "followers" | "following") =>
+  `/profile/${encodeURIComponent(username)}/${kind}`;
+
 /** Public member profile URL. */
-export const memberProfilePath = (username: string) => `/u/${encodeURIComponent(username)}`;
+export const memberProfilePath = (username: string) => `/profile/${encodeURIComponent(username)}`;
 
 /** Route handler that verifies links sent by email. Outside the locale segment. */
 export const authConfirmPath = "/auth/confirm";

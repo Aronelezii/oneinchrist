@@ -155,3 +155,10 @@
   background-image: radial-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px);
   background-size: 22px 22px;
 }
+
+/* Keep the footer clear of the fixed community bar on small screens. */
+@media (width < 64rem) {
+  body:has([data-bottom-nav]) footer {
+    padding-bottom: 5rem;
+  }
+}

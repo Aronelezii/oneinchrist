@@ -1,6 +1,6 @@
 "use client";
 
-import { LayoutDashboard, LogOut, Menu, Settings, UserRound } from "lucide-react";
+import { Bell, LayoutDashboard, LogOut, Menu, Settings, UserRound } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { UserAvatar } from "@/components/account/user-avatar";
@@ -16,7 +16,7 @@ import {
 import { Link } from "@/i18n/navigation";
 import { aboutNav, primaryNav } from "@/lib/navigation-items";
 import { signOutAction } from "@/lib/auth/actions";
-import { accountRoutes, authRoutes, routes } from "@/lib/site";
+import { accountRoutes, authRoutes, routes, socialRoutes } from "@/lib/site";
 import type { HeaderAccount } from "./account-menu";
 import { cn } from "@/lib/utils";
 import { NavLink } from "./nav-link";
@@ -83,6 +83,7 @@ export function MobileNav({ account }: { account?: HeaderAccount | null }) {
                 {[
                   { href: accountRoutes.dashboard, label: t("accountMenu.dashboard"), icon: LayoutDashboard },
                   { href: accountRoutes.profile, label: t("accountMenu.profile"), icon: UserRound },
+                  { href: socialRoutes.notifications, label: t("accountMenu.notifications"), icon: Bell },
                   { href: accountRoutes.settings, label: t("accountMenu.settings"), icon: Settings },
                 ].map(({ href, label, icon: Icon }) => (
                   <NavLink key={href} href={href} onClick={close} className={cn(linkClass, "min-h-11 gap-3 text-base font-medium")}>
