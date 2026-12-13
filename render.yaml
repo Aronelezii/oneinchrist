@@ -1,0 +1,36 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# In the Render dashboard choose New → Blueprint and select this repository.
+# Render asks for the values marked `sync: false` when the Blueprint is
+# created; they are never stored in this file.
+services:
+  - type: web
+    name: oneinchrist
+    runtime: node
+    # The free plan sleeps after inactivity and has 512 MB of memory, which
+    # can be tight for `next build`. Use "starter" or higher for production.
+    plan: free
+    buildCommand: npm ci && npm run build
+    # `next start` listens on the PORT that Render provides.
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # Public address of the site, without a trailing slash, for example
+      # https://oneinchrist.onrender.com. Used at build time for canonical
+      # URLs, the sitemap and links in authentication emails.
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
+      # Supabase project URL and publishable key (safe for the browser).
+      # Leave empty to run the site without accounts or the community; those
+      # pages then show a "not connected yet" message.
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      # Supabase secret key. Server only; never prefix it with NEXT_PUBLIC_.
+      - key: SUPABASE_SECRET_KEY
+        sync: false

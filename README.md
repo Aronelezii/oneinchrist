@@ -284,6 +284,8 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 2. `npm ci && npm run build && npm start` (or connect the repository to Vercel).
 3. Allow outbound HTTPS to `images.unsplash.com` and the Supabase project, which the image optimizer and server need, or self-host the photos.
 
+**Render.** `render.yaml` is a Render Blueprint for a Node web service (`npm ci && npm run build`, then `npm start`). In the Render dashboard choose **New → Blueprint**, select the GitHub repository and fill in the environment variables it asks for. Set `NEXT_PUBLIC_SITE_URL` to the service address (for example `https://oneinchrist.onrender.com`). Without Supabase variables the public site works, and account and community pages say they are not connected yet. After adding a custom domain, update `NEXT_PUBLIC_SITE_URL` and the Supabase redirect URLs, then redeploy.
+
 ## Not yet implemented (by design, up to Phase 4)
 
 - Messaging, groups, video, prayer requests and live streams.
