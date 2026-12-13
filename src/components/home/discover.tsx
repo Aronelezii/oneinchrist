@@ -26,12 +26,12 @@ export function DiscoverSection() {
           <Photo
             id="discover"
             sizes="(min-width: 1024px) 38vw, 92vw"
-            className="mt-10 aspect-[16/10] rounded-[1.75rem] shadow-soft"
+            className="mt-10 aspect-[16/10] rounded-2xl shadow-soft"
           />
         </div>
 
         <div className="lg:col-span-7 lg:pt-4">
-          <ol className="divide-y divide-line overflow-hidden rounded-[1.75rem] border border-line bg-canvas/60">
+          <ol className="divide-y divide-line overflow-hidden rounded-2xl border border-line bg-canvas/60">
             {homeQuestions.map(({ key, anchor }, i) => (
               <li key={key}>
                 <Link

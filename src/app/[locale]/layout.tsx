@@ -25,7 +25,15 @@ const lora = Lora({
 });
 
 /** Namespaces needed by client components; everything else stays on the server. */
-const clientNamespaces = ["Navigation", "LanguageSwitcher", "Common", "Contact"] as const;
+const clientNamespaces = [
+  "Navigation",
+  "LanguageSwitcher",
+  "Common",
+  "Contact",
+  "Auth",
+  "Account",
+  "Validation",
+] as const;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));

@@ -16,7 +16,7 @@ export function GospelSteps() {
     <section
       id={discoverAnchors.gospel}
       aria-labelledby="gospel-steps-title"
-      className="scroll-mt-28 rounded-[2rem] bg-navy-deep p-7 text-white sm:p-10"
+      className="scroll-mt-28 rounded-2xl bg-navy-deep p-7 text-white sm:p-10"
     >
       <h2 id="gospel-steps-title" className="text-2xl font-extrabold sm:text-3xl">
         {t("title")}

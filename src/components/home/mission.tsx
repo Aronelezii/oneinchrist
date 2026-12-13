@@ -23,11 +23,11 @@ export function MissionSection() {
           <Photo
             id="mission"
             sizes="(min-width: 1024px) 40vw, 92vw"
-            className="aspect-[4/5] rounded-[2rem] shadow-lift sm:aspect-[16/11] lg:aspect-[4/5]"
+            className="aspect-[4/5] rounded-2xl shadow-lift sm:aspect-[16/11] lg:aspect-[4/5]"
           />
           <div
             aria-hidden="true"
-            className="absolute -bottom-5 -left-5 -z-0 hidden size-28 rounded-3xl border border-gold/40 sm:block"
+            className="absolute -bottom-5 -left-5 -z-0 hidden size-28 rounded-2xl border border-gold/40 sm:block"
           />
         </div>
 

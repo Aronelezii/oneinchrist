@@ -6,6 +6,10 @@ import { routes } from "@/lib/site";
 const priorities: Partial<Record<string, number>> = {
   [routes.home]: 1,
   [routes.discoverJesus]: 0.9,
+  [routes.community]: 0.7,
+  [routes.bible]: 0.7,
+  [routes.grow]: 0.7,
+  [routes.churches]: 0.7,
   [routes.about]: 0.7,
   [routes.mission]: 0.7,
   [routes.statementOfFaith]: 0.6,

@@ -22,7 +22,13 @@ export type PhotoId =
   | "cross"
   | "group"
   | "study"
-  | "serve";
+  | "serve"
+  | "bibleDesk"
+  | "journal"
+  | "churchBuilding"
+  | "worship"
+  | "filming"
+  | "reader";
 
 export type Photo = {
   src: string;
@@ -125,5 +131,41 @@ export const photos: Record<PhotoId, Photo> = {
     photographer: "Rosie Sun",
     profileUrl: "https://unsplash.com/@rosiesun",
     sourceUrl: "https://unsplash.com/photos/four-women-looking-down-rTwhmFSoXC8",
+  },
+  bibleDesk: {
+    src: unsplash("1587517495424-978e0364ae20"),
+    photographer: "Nicolas Lobos",
+    profileUrl: "https://unsplash.com/@lobosnico",
+    sourceUrl: "https://unsplash.com/photos/black-smartphone-on-white-notebook-rHwMkuJD6GM",
+  },
+  journal: {
+    src: unsplash("1579017308347-e53e0d2fc5e9"),
+    photographer: "Marcos Paulo Prado",
+    profileUrl: "https://unsplash.com/@marcospradobr",
+    sourceUrl: "https://unsplash.com/photos/woman-writing-in-notebook-with-pen-tcyW6Im5Uug",
+  },
+  churchBuilding: {
+    src: unsplash("1548625149-fc4a29cf7092"),
+    photographer: "Cosmic Timetraveler",
+    profileUrl: "https://unsplash.com/@cosmictimetraveler",
+    sourceUrl: "https://unsplash.com/photos/blue-and-white-wooden-church-during-daytime-_R1cc2IHk70",
+  },
+  worship: {
+    src: unsplash("1641337261712-3cb3f398331f"),
+    photographer: "Nate Steele",
+    profileUrl: "https://unsplash.com/@n8steele",
+    sourceUrl: "https://unsplash.com/photos/a-group-of-people-standing-in-a-room-with-their-hands-up-FPdkDrq9X-4",
+  },
+  filming: {
+    src: unsplash("1790342262729-bea03de5531c"),
+    photographer: "Olek Buzunov",
+    profileUrl: "https://unsplash.com/@olek_bznv_photo",
+    sourceUrl: "https://unsplash.com/photos/person-filming-choir-with-smartphone-7vpqZKhMUp8",
+  },
+  reader: {
+    src: unsplash("1604882735634-bcac4a61725a"),
+    photographer: "Priscilla Du Preez",
+    profileUrl: "https://unsplash.com/@priscilladupreez",
+    sourceUrl: "https://unsplash.com/photos/man-in-black-long-sleeve-shirt-writing-on-white-paper-SSh9O_-sTzg",
   },
 };

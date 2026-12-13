@@ -1,4 +1,4 @@
-import { BookOpen, Check, ShieldCheck, Users } from "lucide-react";
+import { BookOpen, Check, Cross, DoorOpen, Globe2, HeartPulse, Layers, ShieldCheck, Users } from "lucide-react";
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { pillars } from "@/components/home/pillars";
@@ -30,6 +30,14 @@ const audiences = [
   "creators",
   "churches",
   "missionaries",
+] as const;
+
+const differentiators = [
+  { key: "jesus", icon: Cross },
+  { key: "seekers", icon: DoorOpen },
+  { key: "whole", icon: Layers },
+  { key: "global", icon: Globe2 },
+  { key: "healthy", icon: HeartPulse },
 ] as const;
 
 const commitments = [
@@ -67,7 +75,7 @@ export default function AboutPage() {
             ))}
           </div>
           <div className="lg:col-span-5">
-            <div className="rounded-[2rem] border border-line bg-canvas p-8 sm:p-10 lg:sticky lg:top-28">
+            <div className="rounded-2xl border border-line bg-canvas p-8 sm:p-10 lg:sticky lg:top-28">
               <ScriptureQuote verse="galatians3_28" size="lg" />
             </div>
           </div>
@@ -77,14 +85,40 @@ export default function AboutPage() {
       <Section tone="navy" spacing="compact" className="overflow-hidden">
         <div aria-hidden="true" className="absolute inset-0 bg-grain opacity-50" />
         <Container className="relative grid gap-6 py-6 md:grid-cols-2">
-          <div id="mission" className="scroll-mt-28 rounded-3xl bg-white/5 p-8 ring-1 ring-white/10 sm:p-10">
+          <div id="mission" className="scroll-mt-28 rounded-2xl bg-white/5 p-8 ring-1 ring-white/10 sm:p-10">
             <h2 className="text-eyebrow text-gold">{t("missionTitle")}</h2>
             <p className="mt-4 font-serif text-xl leading-9 sm:text-2xl sm:leading-10">{t("mission")}</p>
           </div>
-          <div id="vision" className="scroll-mt-28 rounded-3xl bg-white/5 p-8 ring-1 ring-white/10 sm:p-10">
+          <div id="vision" className="scroll-mt-28 rounded-2xl bg-white/5 p-8 ring-1 ring-white/10 sm:p-10">
             <h2 className="text-eyebrow text-gold">{t("visionTitle")}</h2>
             <p className="mt-4 font-serif text-xl leading-9 sm:text-2xl sm:leading-10">{t("vision")}</p>
           </div>
+        </Container>
+      </Section>
+
+      <Section tone="canvas" spacing="compact">
+        <Container className="max-w-4xl py-6 text-center">
+          <h2 className="text-3xl font-extrabold text-navy sm:text-4xl">{t("longTerm.title")}</h2>
+          <div className="mt-6 space-y-5 font-serif text-xl leading-9 text-ink/85">
+            {(t.raw("longTerm.paragraphs") as string[]).map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
+        </Container>
+      </Section>
+
+      <Section tone="white">
+        <Container>
+          <SectionHeading title={t("different.title")} />
+          <ul className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            {differentiators.map(({ key, icon: Icon }) => (
+              <li key={key} className="border-t border-line pt-6">
+                <Icon aria-hidden="true" className="size-6 text-gold" />
+                <h3 className="mt-4 text-lg font-bold text-navy">{t(`different.items.${key}.title`)}</h3>
+                <p className="mt-2 leading-7 text-slate">{t(`different.items.${key}.description`)}</p>
+              </li>
+            ))}
+          </ul>
         </Container>
       </Section>
 
@@ -112,7 +146,7 @@ export default function AboutPage() {
           <Photo
             id="study"
             sizes="(min-width: 1024px) 42vw, 92vw"
-            className="aspect-[4/3] rounded-[2rem] shadow-lift lg:col-span-5"
+            className="aspect-[4/3] rounded-2xl shadow-lift lg:col-span-5"
           />
           <div className="lg:col-span-7">
             <SectionHeading title={t("serves.title")} description={t("serves.description")} />
@@ -133,7 +167,7 @@ export default function AboutPage() {
           <SectionHeading title={t("commitment.title")} />
           <ul className="mt-12 grid gap-5 md:grid-cols-3">
             {commitments.map(({ key, icon: Icon }) => (
-              <li key={key} className="rounded-3xl border border-line bg-white p-8 shadow-soft">
+              <li key={key} className="rounded-2xl border border-line bg-white p-8 shadow-soft">
                 <Icon aria-hidden="true" className="size-7 text-gold" />
                 <h3 className="mt-6 text-xl font-bold text-navy">{t(`commitment.${key}.title`)}</h3>
                 <p className="mt-3 leading-7 text-slate">{t(`commitment.${key}.description`)}</p>

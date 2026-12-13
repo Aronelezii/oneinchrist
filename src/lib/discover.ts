@@ -5,9 +5,9 @@ export const discoverSections = [
   { key: "who", slug: "who-is-jesus" },
   { key: "why", slug: "why-did-jesus-come" },
   { key: "sin", slug: "what-is-sin" },
-  { key: "salvation", slug: "what-is-salvation" },
   { key: "death", slug: "why-did-jesus-die" },
-  { key: "resurrection", slug: "why-the-resurrection-matters" },
+  { key: "resurrection", slug: "what-the-resurrection-means" },
+  { key: "salvation", slug: "what-is-salvation" },
   { key: "follow", slug: "following-jesus" },
   { key: "begin", slug: "how-to-begin" },
 ] as const;

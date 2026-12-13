@@ -39,3 +39,9 @@ export const plannedLocales = localeDefinitions.filter((l) => !l.enabled);
 export function getLocaleDefinition(code: string) {
   return localeDefinitions.find((l) => l.code === code);
 }
+
+/**
+ * Every language a member can choose as their preferred language, including
+ * planned ones. Must match public.supported_languages() in the migrations.
+ */
+export const availableLanguageCodes = localeDefinitions.map((l) => l.code);

@@ -20,12 +20,11 @@ const initialValues: ContactValues = {
   name: "",
   email: "",
   topic: "",
-  organization: "",
+  subject: "",
   message: "",
-  consent: false,
 };
 
-const fieldOrder: (keyof ContactValues)[] = ["name", "email", "topic", "organization", "message", "consent"];
+const fieldOrder: (keyof ContactValues)[] = ["name", "email", "topic", "subject", "message"];
 
 /**
  * Contact form with client-side validation.
@@ -180,19 +179,20 @@ export function ContactForm() {
           {errorText("topic")}
         </div>
         <div>
-          <Label htmlFor={id("organization")} className={labelClass}>
-            {t("form.organization")}{" "}
-            <span className="font-normal text-slate">({t("form.organizationOptional")})</span>
+          <Label htmlFor={id("subject")} className={labelClass}>
+            {t("form.subject")} <span className="text-destructive" aria-hidden="true">*</span>
           </Label>
           <Input
-            {...fieldProps("organization")}
-            name="organization"
-            autoComplete="organization"
-            placeholder={t("form.organizationPlaceholder")}
-            value={values.organization}
-            onChange={(e) => update("organization", e.target.value)}
+            {...fieldProps("subject")}
+            name="subject"
+            required
+            maxLength={contactLimits.subjectMax}
+            placeholder={t("form.subjectPlaceholder")}
+            value={values.subject}
+            onChange={(e) => update("subject", e.target.value)}
             className={cn("mt-2", inputClass)}
           />
+          {errorText("subject")}
         </div>
       </div>
 
@@ -219,21 +219,6 @@ export function ContactForm() {
           </span>
         </p>
         {errorText("message")}
-      </div>
-
-      <div>
-        <label htmlFor={id("consent")} className="flex cursor-pointer items-start gap-3 text-[0.95rem] leading-6 text-ink/80">
-          <input
-            {...fieldProps("consent")}
-            type="checkbox"
-            name="consent"
-            checked={values.consent}
-            onChange={(e) => update("consent", e.target.checked)}
-            className="mt-0.5 size-5 shrink-0 cursor-pointer rounded border-input accent-navy"
-          />
-          {t("form.consent")}
-        </label>
-        {errorText("consent")}
       </div>
 
       <Button type="submit" size="lg" className="w-full sm:w-auto">

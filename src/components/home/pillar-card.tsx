@@ -10,7 +10,7 @@ type PillarCardProps = {
 
 export function PillarCard({ icon: Icon, index, name, title, description }: PillarCardProps) {
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-white p-7 shadow-soft transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-navy/15 hover:shadow-lift">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white p-7 shadow-soft transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-navy/15 hover:shadow-lift">
       <div className="flex items-center justify-between">
         <span className="flex size-12 items-center justify-center rounded-2xl bg-navy text-white transition-colors duration-300 group-hover:bg-blue">
           <Icon aria-hidden="true" className="size-5.5" />

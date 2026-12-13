@@ -20,7 +20,7 @@ export function ChurchesSection() {
   return (
     <Section tone="canvas" aria-labelledby="churches-title">
       <Container>
-        <div className="overflow-hidden rounded-[2.25rem] border border-line bg-white shadow-soft lg:grid lg:grid-cols-2">
+        <div className="overflow-hidden rounded-2xl border border-line bg-white shadow-soft lg:grid lg:grid-cols-2">
           <Photo
             id="churches"
             sizes="(min-width: 1024px) 50vw, 100vw"
@@ -44,9 +44,14 @@ export function ChurchesSection() {
               ))}
             </ul>
             <p className="mt-6 text-sm leading-6 text-slate">{t("note")}</p>
-            <ButtonLink href={`${routes.about}#vision`} variant="outline" arrow className="mt-8">
-              {t("cta")}
-            </ButtonLink>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <ButtonLink href={routes.churches} arrow>
+                {t("cta")}
+              </ButtonLink>
+              <ButtonLink href={`${routes.about}#vision`} variant="outline">
+                {t("secondaryCta")}
+              </ButtonLink>
+            </div>
           </div>
         </div>
       </Container>

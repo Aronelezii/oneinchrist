@@ -11,7 +11,7 @@ export function Reflection() {
     <section
       id={discoverAnchors.reflection}
       aria-labelledby="reflection-title"
-      className="scroll-mt-28 rounded-[2rem] border border-line bg-white p-7 shadow-soft sm:p-10"
+      className="scroll-mt-28 rounded-2xl border border-line bg-white p-7 shadow-soft sm:p-10"
     >
       <Eyebrow>{t("eyebrow")}</Eyebrow>
       <h2 id="reflection-title" className="mt-3 text-3xl font-extrabold text-navy">
@@ -38,7 +38,7 @@ export function Prayer({ startLabel }: { startLabel: string }) {
     <section
       id={discoverAnchors.prayer}
       aria-labelledby="prayer-title"
-      className="relative scroll-mt-28 overflow-hidden rounded-[2rem] bg-gradient-to-br from-navy to-navy-deep p-7 text-white sm:p-12"
+      className="relative scroll-mt-28 overflow-hidden rounded-2xl bg-gradient-to-br from-navy to-navy-deep p-7 text-white sm:p-12"
     >
       <div aria-hidden="true" className="absolute inset-0 bg-grain opacity-50" />
       <div className="relative">

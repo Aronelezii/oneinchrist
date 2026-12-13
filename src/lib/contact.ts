@@ -1,15 +1,14 @@
 export const inquiryTopics = ["general", "church", "ministry", "support", "other"] as const;
 export type InquiryTopic = (typeof inquiryTopics)[number];
 
-export const contactLimits = { messageMin: 20, messageMax: 2000, nameMax: 120 } as const;
+export const contactLimits = { messageMin: 20, messageMax: 2000, nameMax: 120, subjectMax: 150 } as const;
 
 export type ContactValues = {
   name: string;
   email: string;
   topic: InquiryTopic | "";
-  organization: string;
+  subject: string;
   message: string;
-  consent: boolean;
 };
 
 export type ContactErrorKey =
@@ -18,8 +17,8 @@ export type ContactErrorKey =
   | "emailInvalid"
   | "topicRequired"
   | "messageTooShort"
-  | "messageTooLong"
-  | "consentRequired";
+  | "subjectRequired"
+  | "messageTooLong";
 
 export type ContactErrors = Partial<Record<keyof ContactValues, ContactErrorKey>>;
 
@@ -34,9 +33,9 @@ export function validateContact(values: ContactValues): ContactErrors {
   if (!values.email.trim()) errors.email = "emailRequired";
   else if (!EMAIL_PATTERN.test(values.email.trim())) errors.email = "emailInvalid";
   if (!values.topic) errors.topic = "topicRequired";
+  if (!values.subject.trim()) errors.subject = "subjectRequired";
   if (message.length < contactLimits.messageMin) errors.message = "messageTooShort";
   else if (message.length > contactLimits.messageMax) errors.message = "messageTooLong";
-  if (!values.consent) errors.consent = "consentRequired";
 
   return errors;
 }

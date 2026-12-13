@@ -33,7 +33,7 @@ export default function ContactPage() {
       <div className="bg-canvas py-16 sm:py-20 lg:py-24">
         <Container className="grid gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7 xl:col-span-8">
-            <div className="rounded-[2rem] border border-line bg-white p-6 shadow-soft sm:p-10">
+            <div className="rounded-2xl border border-line bg-white p-6 shadow-soft sm:p-10">
               <h2 className="text-2xl font-extrabold text-navy sm:text-3xl">{t("form.title")}</h2>
               <div className="mt-6">
                 <ContactForm />
@@ -42,7 +42,7 @@ export default function ContactPage() {
           </div>
 
           <aside className="space-y-6 lg:col-span-5 xl:col-span-4">
-            <section aria-labelledby="topics-title" className="rounded-[2rem] border border-line bg-white p-7 shadow-soft">
+            <section aria-labelledby="topics-title" className="rounded-2xl border border-line bg-white p-7 shadow-soft">
               <h2 id="topics-title" className="text-xl font-bold text-navy">
                 {t("topics.title")}
               </h2>
@@ -64,7 +64,7 @@ export default function ContactPage() {
               </ul>
             </section>
 
-            <section aria-labelledby="before-title" className="rounded-[2rem] bg-navy-deep p-7 text-white">
+            <section aria-labelledby="before-title" className="rounded-2xl bg-navy-deep p-7 text-white">
               <h2 id="before-title" className="text-eyebrow text-gold">
                 {t("aside.title")}
               </h2>

@@ -2,6 +2,7 @@
 
 import { Check, Globe } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
+import { Suspense } from "react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -19,10 +20,23 @@ import { cn } from "@/lib/utils";
  * Language selector. Enabled locales are links to the same page in that
  * language; planned locales are listed as disabled "coming soon" items.
  */
-export function LanguageSwitcher({ className }: { className?: string }) {
+type LanguageSwitcherProps = { className?: string };
+
+export function LanguageSwitcher(props: LanguageSwitcherProps) {
+  return (
+    <Suspense fallback={<LanguageSwitcherView {...props} pathname="/" />}>
+      <LanguageSwitcherWithPath {...props} />
+    </Suspense>
+  );
+}
+
+function LanguageSwitcherWithPath(props: LanguageSwitcherProps) {
+  return <LanguageSwitcherView {...props} pathname={usePathname()} />;
+}
+
+function LanguageSwitcherView({ className, pathname }: LanguageSwitcherProps & { pathname: string }) {
   const t = useTranslations("LanguageSwitcher");
   const locale = useLocale();
-  const pathname = usePathname();
   const current = getLocaleDefinition(locale);
   const enabled = localeDefinitions.filter((l) => l.enabled);
   const planned = localeDefinitions.filter((l) => !l.enabled);

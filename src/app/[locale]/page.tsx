@@ -26,8 +26,8 @@ export default function HomePage() {
       <DiscoverSection />
       <GrowSection />
       <CommunitySection />
-      <ShareSection />
       <ChurchesSection />
+      <ShareSection />
       <FinalCta />
     </>
   );

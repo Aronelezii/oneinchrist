@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Logo } from "@/components/brand/logo";
 import { Link } from "@/i18n/navigation";
-import { routes, siteConfig } from "@/lib/site";
+import { authRoutes, routes, siteConfig } from "@/lib/site";
 
 export function SiteFooter({ year }: { year: number }) {
   const t = useTranslations("Footer");
@@ -12,10 +12,11 @@ export function SiteFooter({ year }: { year: number }) {
     {
       title: t("explore"),
       links: [
-        { href: routes.home, label: tNav("home") },
         { href: routes.discoverJesus, label: tNav("discoverJesus") },
-        { href: "/#community", label: tNav("community") },
-        { href: "/#grow", label: tNav("grow") },
+        { href: routes.community, label: tNav("community") },
+        { href: routes.bible, label: tNav("bible") },
+        { href: routes.grow, label: tNav("grow") },
+        { href: routes.churches, label: tNav("churches") },
       ],
     },
     {
@@ -25,6 +26,8 @@ export function SiteFooter({ year }: { year: number }) {
         { href: routes.mission, label: tNav("aboutMenu.mission") },
         { href: routes.statementOfFaith, label: tNav("aboutMenu.statementOfFaith") },
         { href: routes.contact, label: tNav("aboutMenu.contact") },
+        { href: authRoutes.register, label: t("register") },
+        { href: authRoutes.login, label: t("login") },
       ],
     },
     {

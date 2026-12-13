@@ -1,9 +1,11 @@
 import { HandHeart, MessagesSquare, Quote, Sparkles, UsersRound } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { ButtonLink } from "@/components/shared/button-link";
 import { Container } from "@/components/shared/container";
 import { Photo } from "@/components/shared/photo";
 import { Section } from "@/components/shared/section";
 import { SectionHeading } from "@/components/shared/section-heading";
+import { routes } from "@/lib/site";
 import { CommunityPreview } from "./community-preview";
 
 const features = [
@@ -40,10 +42,13 @@ export function CommunitySection() {
               </li>
             ))}
           </ul>
+          <ButtonLink href={routes.community} variant="outline" arrow className="mt-8">
+            {t("cta")}
+          </ButtonLink>
           <Photo
             id="community"
             sizes="(min-width: 1024px) 38vw, 92vw"
-            className="mt-9 hidden aspect-[16/9] rounded-[1.75rem] lg:block"
+            className="mt-9 hidden aspect-[16/9] rounded-2xl lg:block"
           />
         </div>
 

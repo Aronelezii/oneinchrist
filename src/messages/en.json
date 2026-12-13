@@ -30,10 +30,6 @@
         "title": "Contact",
         "description": "Get in touch with One in Christ about general questions, church and ministry partnerships, or technical support."
       },
-      "join": {
-        "title": "Join One in Christ",
-        "description": "Accounts and community features are in development. Learn what is coming and how to stay connected."
-      },
       "privacy": {
         "title": "Privacy Policy",
         "description": "How One in Christ handles personal information. Draft pending legal review."
@@ -45,6 +41,86 @@
       "notFound": {
         "title": "Page not found",
         "description": "The page you are looking for could not be found."
+      },
+      "community": {
+        "title": "Community",
+        "description": "A preview of the planned One in Christ community: Christian posts, testimonies, groups, prayer communities, videos, discussions, and global connections."
+      },
+      "bible": {
+        "title": "Bible",
+        "description": "A preview of the planned One in Christ Bible experience: reading, Scripture search, reading plans, daily verses, and study resources."
+      },
+      "grow": {
+        "title": "Grow in Faith",
+        "description": "Planned spiritual growth resources from One in Christ: daily devotionals, Bible study plans, discipleship journeys, and Christian courses."
+      },
+      "churches": {
+        "title": "Churches & Ministries",
+        "description": "The planned One in Christ network for churches, ministries, and missionaries to share their work and connect with believers worldwide."
+      },
+      "login": {
+        "title": "Log in",
+        "description": "Log in to your One in Christ account."
+      },
+      "register": {
+        "title": "Create an account",
+        "description": "Create a free One in Christ account."
+      },
+      "verifyEmail": {
+        "title": "Verify your email",
+        "description": "Verify the email address for your One in Christ account."
+      },
+      "forgotPassword": {
+        "title": "Forgot password",
+        "description": "Request a link to reset your One in Christ password."
+      },
+      "resetPassword": {
+        "title": "Choose a new password",
+        "description": "Set a new password for your One in Christ account."
+      },
+      "onboarding": {
+        "title": "Welcome",
+        "description": "Set up your One in Christ account."
+      },
+      "dashboard": {
+        "title": "Dashboard",
+        "description": "Your One in Christ dashboard."
+      },
+      "profile": {
+        "title": "My profile",
+        "description": "Your One in Christ profile."
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "Manage your One in Christ account."
+      },
+      "settingsProfile": {
+        "title": "Profile settings",
+        "description": "Edit your One in Christ profile."
+      },
+      "settingsPrivacy": {
+        "title": "Privacy settings",
+        "description": "Choose who can see your One in Christ profile."
+      },
+      "settingsLanguage": {
+        "title": "Language settings",
+        "description": "Choose your preferred language."
+      },
+      "settingsNotifications": {
+        "title": "Notification settings",
+        "description": "Choose how One in Christ may contact you."
+      },
+      "settingsSecurity": {
+        "title": "Security settings",
+        "description": "Change your password and manage sessions."
+      },
+      "settingsAccount": {
+        "title": "Delete account",
+        "description": "Permanently delete your One in Christ account."
+      },
+      "memberProfile": {
+        "title": "Member profile",
+        "description": "A member of One in Christ."
       }
     }
   },
@@ -59,7 +135,9 @@
     "backToTop": "Back to top",
     "scriptureAttribution": "Scripture quotations are taken from the World English Bible (WEB), which is in the public domain.",
     "translationAbbr": "WEB",
-    "photoBy": "Photo: {name} / Unsplash"
+    "photoBy": "Photo: {name} / Unsplash",
+    "planned": "Planned",
+    "plannedFeature": "Planned feature"
   },
   "Navigation": {
     "mainLabel": "Main navigation",
@@ -80,13 +158,23 @@
       "contact": "Contact",
       "contactDescription": "Questions and partnerships"
     },
-    "signIn": "Sign in",
-    "join": "Join One in Christ",
-    "joinShort": "Join",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "menuTitle": "Menu",
-    "homeLink": "One in Christ — home"
+    "homeLink": "One in Christ — home",
+    "churches": "Churches",
+    "cta": "Discover Jesus",
+    "login": "Log in",
+    "register": "Create account",
+    "accountSection": "Your account",
+    "accountMenu": {
+      "label": "Account menu",
+      "signedInAs": "Signed in as",
+      "dashboard": "Dashboard",
+      "profile": "My profile",
+      "settings": "Settings",
+      "logout": "Log out"
+    }
   },
   "LanguageSwitcher": {
     "label": "Language",
@@ -106,7 +194,9 @@
     "socialNote": "Official social channels will be announced here. Please be cautious of accounts claiming to represent One in Christ before then.",
     "copyright": "© {year} One in Christ. All rights reserved.",
     "photoCredits": "Photo credits",
-    "builtWith": "Phase 1 · Public preview"
+    "builtWith": "Phase 1 · Public preview",
+    "login": "Log in",
+    "register": "Create an account"
   },
   "Images": {
     "hero": "Four friends laughing together outdoors in warm evening light",
@@ -121,7 +211,13 @@
     "cross": "Silhouette of a cross against an orange evening sky",
     "group": "A group of young adults sitting together on a bench outdoors",
     "study": "People gathered around a wooden table with Bibles and notebooks",
-    "serve": "Four women standing close together, heads bowed"
+    "serve": "Four women standing close together, heads bowed",
+    "bibleDesk": "An open Bible beside a smartphone, notebook, and pen on a desk",
+    "journal": "A person writing notes in a journal at a table",
+    "churchBuilding": "A small blue and white wooden church beneath mountains",
+    "worship": "A group of people standing together with hands raised in worship",
+    "filming": "A person filming a choir with a smartphone",
+    "reader": "A man reading and writing notes at a table"
   },
   "Scripture": {
     "john3_16": {
@@ -191,7 +287,7 @@
       "title": "Discover Jesus. Grow in Faith. Share His Love.",
       "description": "One in Christ is a global Christian community created to help people discover the Gospel, grow through God’s Word, connect with believers, and share the hope of Jesus Christ.",
       "primaryCta": "Discover Jesus",
-      "secondaryCta": "Explore One in Christ",
+      "secondaryCta": "Explore Our Mission",
       "pillarsLabel": "Connect · Grow · Reach · Serve",
       "scriptureLabel": "From God’s Word"
     },
@@ -292,7 +388,9 @@
           "title": "Discipleship Journeys",
           "description": "Guided paths for new believers and growing Christians to follow Jesus more closely."
         }
-      }
+      },
+      "cta": "Explore Grow in Faith",
+      "bibleCta": "Preview the Bible experience"
     },
     "community": {
       "eyebrow": "A community of faith",
@@ -317,7 +415,8 @@
         "prayingCount": "Praying together",
         "replies": "Replies",
         "join": "Join"
-      }
+      },
+      "cta": "See the community preview"
     },
     "share": {
       "eyebrow": "Share the Gospel",
@@ -343,7 +442,8 @@
         "missionaries": "Missionaries"
       },
       "note": "The network is in the planning stage. We will only list partners once relationships are formally established.",
-      "cta": "Learn About Our Vision"
+      "cta": "Explore Churches & Ministries",
+      "secondaryCta": "Learn About Our Vision"
     },
     "finalCta": {
       "title": "Your Journey Starts Here.",
@@ -419,7 +519,7 @@
         "scripture": "romans5_8"
       },
       "resurrection": {
-        "title": "Why Does the Resurrection Matter?",
+        "title": "What Does the Resurrection Mean?",
         "paragraphs": [
           "Christianity stands or falls on one event: the resurrection of Jesus. The Bible records that three days after He was crucified and buried, Jesus rose from the dead and appeared to many people — including, on one occasion, more than five hundred at once.",
           "The resurrection matters because it shows that Jesus is who He claimed to be, that His death really did deal with sin, and that death does not have the final word. Because Jesus lives, those who trust Him share in His new life — now, and forever."
@@ -438,7 +538,7 @@
         "scripture": "matthew11_28"
       },
       "begin": {
-        "title": "How Can I Begin My Journey?",
+        "title": "How Can I Begin a Relationship with Jesus?",
         "paragraphs": [
           "Becoming a Christian is not about saying the right words or joining an organization. It is about responding to Jesus with honest faith. The Bible describes it simply: believe that Jesus is Lord and that God raised Him from the dead, and put your trust in Him.",
           "If you are ready, you can talk to God right now, in your own words. If you are not ready yet, that is okay too. Keep asking questions, keep reading, and keep exploring. God is patient, and you are welcome here."
@@ -585,57 +685,47 @@
     "credits": {
       "title": "Photo credits",
       "description": "Photography on this site is used under the Unsplash License. With thanks to:"
+    },
+    "different": {
+      "title": "What makes it different",
+      "items": {
+        "jesus": {
+          "title": "Centered on Jesus",
+          "description": "Every part of the platform exists to point people to Jesus Christ — not to a personality, a brand, or a single denomination."
+        },
+        "seekers": {
+          "title": "Welcoming to seekers",
+          "description": "Content is written so that someone who has never opened a Bible can understand it, without assuming church vocabulary."
+        },
+        "whole": {
+          "title": "One place for the whole journey",
+          "description": "Discovering Jesus, reading the Bible, growing in faith, finding community, and serving others belong together."
+        },
+        "global": {
+          "title": "Global from day one",
+          "description": "Built to support many languages and cultures, so believers around the world can share one experience."
+        },
+        "healthy": {
+          "title": "Designed for healthy faith",
+          "description": "No outrage-driven feeds or manipulative design. We want people to grow, not just to scroll."
+        }
+      }
+    },
+    "longTerm": {
+      "title": "Our long-term vision",
+      "paragraphs": [
+        "We imagine a day when anyone, anywhere, in their own language, can discover the Gospel clearly, open the Bible and understand it, find encouragement from other believers, and connect with a faithful local church.",
+        "We are building toward that vision one careful phase at a time — and we will be honest at every step about what exists today and what is still to come."
+      ]
     }
   },
   "Mission": {
     "hero": {
       "eyebrow": "Our mission",
       "title": "One Gospel. One Community. One Mission.",
-      "description": "Four purposes shape everything One in Christ is building — each one rooted in the life and teaching of Jesus."
+      "description": "Four pillars — Connect, Grow, Reach, and Serve — shape everything One in Christ is building. Each is rooted in the life and teaching of Jesus."
     },
-    "statement": "To help people discover Jesus Christ, grow in their relationship with God, connect with other believers, and share the Gospel with the world.",
-    "purposes": {
-      "evangelism": {
-        "number": "01",
-        "title": "Evangelism",
-        "subtitle": "Making the Gospel clear and accessible",
-        "paragraphs": [
-          "Jesus told His followers to go and make disciples of all nations. In a world where so many people search for answers online, we want the good news of Jesus to be easy to find, easy to understand, and free of manipulation or pressure.",
-          "We will create clear introductions to the Christian faith for people with no church background, and equip believers with resources to share their faith with gentleness and respect."
-        ],
-        "references": "Matthew 28:18–20 · Romans 1:16 · 1 Peter 3:15"
-      },
-      "discipleship": {
-        "number": "02",
-        "title": "Discipleship",
-        "subtitle": "Helping people grow in God’s Word",
-        "paragraphs": [
-          "Coming to faith is a beginning, not an end. Discipleship is the lifelong journey of learning to follow Jesus — knowing Him through Scripture, talking with Him in prayer, and being shaped by His Spirit.",
-          "We will build Bible reading plans, devotionals, studies, and guided journeys that help new and established believers grow steadily and deeply."
-        ],
-        "references": "Colossians 2:6–7 · 2 Timothy 3:16–17 · Psalm 119:105"
-      },
-      "fellowship": {
-        "number": "03",
-        "title": "Christian Fellowship",
-        "subtitle": "Connecting believers across cultures",
-        "paragraphs": [
-          "The early Church devoted itself to teaching, fellowship, the breaking of bread, and prayer. Christians were never meant to follow Jesus alone.",
-          "We will create healthy spaces for encouragement, prayer, honest conversation, and friendship — spaces that point people toward faithful local churches rather than replacing them."
-        ],
-        "references": "Acts 2:42–47 · Hebrews 10:24–25 · John 13:34–35"
-      },
-      "service": {
-        "number": "04",
-        "title": "Service & Ministry",
-        "subtitle": "Strengthening the wider Church",
-        "paragraphs": [
-          "Jesus came not to be served but to serve. His people are called to love their neighbors in practical ways — locally and around the world.",
-          "We will help churches, ministries, and missionaries share their work and connect with people who want to pray, give, volunteer, and serve alongside them."
-        ],
-        "references": "Mark 10:45 · Galatians 6:9–10 · Ephesians 4:11–16"
-      }
-    },
+    "statement": "To help people discover Jesus Christ, grow in their relationship with God, connect with believers around the world, and share the Gospel.",
     "principles": {
       "title": "How we will pursue it",
       "items": {
@@ -662,6 +752,56 @@
       "description": "Everything we do begins with Jesus. Discover who He is.",
       "primary": "Discover Jesus",
       "secondary": "Read our Statement of Faith"
+    },
+    "pillars": {
+      "connect": {
+        "number": "01",
+        "name": "Connect",
+        "title": "A place to belong",
+        "subtitle": "Christian fellowship across cultures",
+        "paragraphs": [
+          "The early Church devoted itself to teaching, fellowship, the breaking of bread, and prayer. Christians were never meant to follow Jesus alone.",
+          "We will create healthy spaces for encouragement, prayer, honest conversation, and friendship — spaces that point people toward faithful local churches rather than replacing them."
+        ],
+        "references": "Acts 2:42–47 · Hebrews 10:24–25 · John 13:34–35",
+        "link": "Explore the community preview"
+      },
+      "grow": {
+        "number": "02",
+        "name": "Grow",
+        "title": "A place to grow in God’s Word",
+        "subtitle": "Discipleship for every stage of faith",
+        "paragraphs": [
+          "Coming to faith is a beginning, not an end. Discipleship is the lifelong journey of learning to follow Jesus — knowing Him through Scripture, talking with Him in prayer, and being shaped by His Spirit.",
+          "We will build Bible reading plans, devotionals, studies, and guided journeys that help new and established believers grow steadily and deeply."
+        ],
+        "references": "Colossians 2:6–7 · 2 Timothy 3:16–17 · Psalm 119:105",
+        "link": "Explore Grow in Faith"
+      },
+      "reach": {
+        "number": "03",
+        "name": "Reach",
+        "title": "A place to share the Gospel",
+        "subtitle": "Making the good news clear and accessible",
+        "paragraphs": [
+          "Jesus told His followers to go and make disciples of all nations. In a world where so many people search for answers online, we want the good news of Jesus to be easy to find, easy to understand, and free of manipulation or pressure.",
+          "We will create clear introductions to the Christian faith for people with no church background, and equip believers with resources to share their faith with gentleness and respect."
+        ],
+        "references": "Matthew 28:18–20 · Romans 1:16 · 1 Peter 3:15",
+        "link": "Discover Jesus"
+      },
+      "serve": {
+        "number": "04",
+        "name": "Serve",
+        "title": "A place to make a difference",
+        "subtitle": "Strengthening churches and ministries",
+        "paragraphs": [
+          "Jesus came not to be served but to serve. His people are called to love their neighbors in practical ways — locally and around the world.",
+          "We will help churches, ministries, and missionaries share their work and connect with people who want to pray, give, volunteer, and serve alongside them."
+        ],
+        "references": "Mark 10:45 · Galatians 6:9–10 · Ephesians 4:11–16",
+        "link": "Explore Churches & Ministries"
+      }
     }
   },
   "Faith": {
@@ -677,29 +817,29 @@
     "intro": "We gladly affirm the historic Christian faith summarized in the Apostles’ Creed and the Nicene Creed. The statements below express the essentials we hold together.",
     "articles": {
       "bible": {
-        "title": "The authority of the Bible",
+        "title": "The authority of Scripture",
         "body": "We believe the Bible, consisting of the Old and New Testaments, is the inspired Word of God. It is fully trustworthy and is the supreme and final authority for Christian faith and life.",
         "references": "2 Timothy 3:16–17 · 2 Peter 1:20–21 · Psalm 119:105"
       },
       "trinity": {
-        "title": "The Trinity",
-        "body": "We believe in one God, eternally existing in three persons — the Father, the Son, and the Holy Spirit — equal in power and glory, one in being.",
-        "references": "Deuteronomy 6:4 · Matthew 28:19 · 2 Corinthians 13:14"
-      },
-      "father": {
-        "title": "God the Father",
-        "body": "We believe in God the Father, Creator of heaven and earth, who is holy, loving, and sovereign, and who sent His Son for the salvation of the world.",
-        "references": "Genesis 1:1 · Psalm 103:13 · John 3:16"
+        "title": "One God: Father, Son, and Holy Spirit",
+        "body": "We believe in one God, eternally existing in three persons — the Father, the Son, and the Holy Spirit — equal in power and glory, one in being. God the Father is the Creator of heaven and earth, holy and loving, who sent His Son for the salvation of the world.",
+        "references": "Deuteronomy 6:4 · Matthew 28:19 · Genesis 1:1 · 2 Corinthians 13:14"
       },
       "jesus": {
-        "title": "Jesus Christ",
-        "body": "We believe in Jesus Christ, the eternal Son of God, fully God and fully man, the only Mediator between God and humanity.",
-        "references": "John 1:1–14 · Colossians 1:15–20 · 1 Timothy 2:5"
+        "title": "Jesus Christ, Lord and Savior",
+        "body": "We believe Jesus Christ is the eternal Son of God, fully God and fully man. He is Lord of all, and the only Savior and Mediator between God and humanity.",
+        "references": "John 1:1–3 · Acts 4:12 · Philippians 2:9–11 · 1 Timothy 2:5"
       },
-      "work": {
-        "title": "His incarnation, death, and resurrection",
-        "body": "We believe Jesus was conceived by the Holy Spirit and born of the virgin Mary. He lived a sinless life, died on the cross as a sacrifice for sin, was buried, and rose bodily from the dead on the third day. He ascended into heaven and now intercedes for His people.",
-        "references": "Luke 1:30–35 · 1 Corinthians 15:3–4 · Hebrews 7:25"
+      "incarnation": {
+        "title": "The incarnation",
+        "body": "We believe the eternal Son of God became truly human. He was conceived by the Holy Spirit, born of the virgin Mary, and lived a sinless life, fully revealing the Father.",
+        "references": "John 1:14 · Luke 1:30–35 · Hebrews 4:15"
+      },
+      "cross": {
+        "title": "The death and resurrection of Jesus",
+        "body": "We believe Jesus died on the cross as a sacrifice for sin, was buried, and rose bodily from the dead on the third day. He ascended into heaven, where He now intercedes for His people.",
+        "references": "1 Corinthians 15:3–4 · 1 Peter 2:24 · Hebrews 7:25"
       },
       "salvation": {
         "title": "Salvation by grace through faith",
@@ -707,7 +847,7 @@
         "references": "Romans 3:23–24 · Ephesians 2:8–9 · Titus 3:5"
       },
       "spirit": {
-        "title": "The Holy Spirit",
+        "title": "The work of the Holy Spirit",
         "body": "We believe in the Holy Spirit, who convicts the world of sin, gives new life to those who believe, lives within every Christian, and empowers believers to follow Christ and serve others.",
         "references": "John 16:7–13 · Romans 8:9–11 · Galatians 5:22–23"
       },
@@ -716,10 +856,10 @@
         "body": "We believe the Church is the body of Christ, made up of all who trust in Him from every nation, language, and generation. Believers are called to gather in local churches for worship, teaching, fellowship, prayer, and mission.",
         "references": "Ephesians 4:4–6 · Acts 2:42 · Revelation 7:9"
       },
-      "living": {
-        "title": "Christian living",
-        "body": "We believe Christians are called to love God with all their heart, soul, mind, and strength, and to love their neighbors as themselves — living lives of holiness, humility, generosity, and witness by the power of the Holy Spirit.",
-        "references": "Matthew 22:37–39 · Romans 12:1–2 · Micah 6:8"
+      "discipleship": {
+        "title": "Christian discipleship",
+        "body": "We believe every Christian is called to follow Jesus as a disciple — loving God with all their heart, soul, mind, and strength, and loving their neighbor as themselves; growing through Scripture, prayer, and fellowship; and making disciples of all nations by the power of the Holy Spirit.",
+        "references": "Matthew 22:37–39 · Matthew 28:19–20 · Romans 12:1–2"
       },
       "return": {
         "title": "The return of Jesus Christ",
@@ -768,21 +908,17 @@
     },
     "form": {
       "title": "Send a message",
-      "previewBanner": "Preview: the contact form is not connected yet, so messages cannot be sent. You can still fill it in to see how it will work.",
+      "previewBanner": "Message submission is not available yet. You can fill in the form to see how it will work, but nothing will be sent or stored.",
       "name": "Full name",
       "namePlaceholder": "Your name",
       "email": "Email address",
       "emailPlaceholder": "you@example.com",
       "topic": "Inquiry type",
       "topicPlaceholder": "Choose a topic",
-      "organization": "Church or organization",
-      "organizationOptional": "Optional",
-      "organizationPlaceholder": "Name of your church or ministry",
       "message": "Message",
       "messagePlaceholder": "How can we help?",
       "messageHint": "At least {min} characters.",
-      "consent": "I understand my message will be used only to respond to this inquiry.",
-      "submit": "Check message",
+      "submit": "Submit message",
       "required": "Required",
       "errorsSummary": "Please correct the highlighted fields.",
       "errors": {
@@ -792,13 +928,15 @@
         "topicRequired": "Please choose an inquiry type.",
         "messageTooShort": "Please write at least {min} characters.",
         "messageTooLong": "Please keep your message under {max} characters.",
-        "consentRequired": "Please confirm before continuing."
+        "subjectRequired": "Please enter a subject."
       },
       "notSent": {
         "title": "Your message has not been sent",
         "body": "Everything looks complete, but the contact system is still being set up, so this message was not delivered. Please check back soon — nothing you typed has been stored or shared.",
         "reset": "Clear the form"
-      }
+      },
+      "subject": "Subject",
+      "subjectPlaceholder": "What is your message about?"
     },
     "aside": {
       "title": "Before you write",
@@ -811,41 +949,6 @@
       "responseDescription": "Once the contact system launches, we will aim to reply as soon as we can."
     }
   },
-  "Join": {
-    "hero": {
-      "eyebrow": "Coming soon",
-      "title": "Accounts are on the way.",
-      "description": "Sign-in, profiles, and community features are being built for a future release. There is nothing to sign up for yet — and we will never ask for payment or personal details on this page."
-    },
-    "signInNote": "Looking to sign in? Accounts do not exist yet, so there is nothing to sign in to. When they launch, this is where you will find them.",
-    "whatsComing": {
-      "title": "What membership will include",
-      "items": {
-        "profile": {
-          "title": "A personal space",
-          "description": "Save reading plans, track your growth, and keep your notes in one place."
-        },
-        "community": {
-          "title": "Community and groups",
-          "description": "Join conversations, prayer communities, and small groups."
-        },
-        "share": {
-          "title": "Sharing tools",
-          "description": "Share verses, testimonies, and invitations with friends and family."
-        },
-        "churches": {
-          "title": "Church connections",
-          "description": "Find and follow churches and ministries near you and around the world."
-        }
-      }
-    },
-    "meanwhile": {
-      "title": "In the meantime",
-      "discover": "Discover Jesus",
-      "mission": "Read our mission",
-      "faith": "Statement of Faith"
-    }
-  },
   "Legal": {
     "draftTitle": "Draft — not yet in effect",
     "draftBody": "This document is a draft placeholder prepared for Phase 1. It has not been reviewed by a lawyer and must be legally reviewed and finalized before One in Christ launches publicly. It does not create any legal obligations in its current form.",
@@ -856,30 +959,42 @@
       "sections": [
         {
           "title": "1. Who we are",
-          "body": "One in Christ is a Christian digital platform in development. The legal entity responsible for this website, and its contact details, will be named here before public launch."
+          "body": "One in Christ is a Christian digital platform in development. The legal entity responsible for this website and your account, and its contact details, will be named here before public launch."
         },
         {
-          "title": "2. Information we collect today",
-          "body": "This Phase 1 website does not offer accounts, does not store messages from the contact form, and does not use advertising or analytics cookies. Like most websites, our hosting provider may process technical data such as IP addresses and browser information to deliver pages securely."
+          "title": "2. Information you give us",
+          "body": "When you create an account we collect your name, email address and password (stored only as a secure hash by our authentication provider). You may choose to add a username, profile photo, short biography, country, city, preferred language and interests. Interests are optional content preferences; they are not a statement of religious belief and are never shown publicly."
         },
         {
-          "title": "3. Images and third-party services",
-          "body": "Some photographs are delivered from Unsplash’s image servers. When your browser loads these images, Unsplash may receive standard technical information such as your IP address. Please refer to Unsplash’s own privacy policy for details."
+          "title": "3. How we use it",
+          "body": "We use your information to create and secure your account, show your profile according to your privacy settings, remember your preferences, and send essential account emails such as verification and password reset messages. We do not sell personal information and we do not use advertising or analytics tools."
         },
         {
-          "title": "4. Future features",
-          "body": "When accounts, community features, and the contact form launch, this policy will be updated to explain exactly what personal information is collected, why, how long it is kept, who it is shared with, and how you can access, correct, or delete it."
+          "title": "4. Who can see your profile",
+          "body": "You choose whether your profile is public, visible to signed-in members only, or private, and whether your bio and location are shown. Your email address is never shown on your profile. New profiles are visible to members only by default and are not listed in search engines unless you choose to allow it."
         },
         {
-          "title": "5. Your rights",
-          "body": "Depending on where you live, you may have rights under data protection laws such as the GDPR. The final policy will describe these rights and how to exercise them."
+          "title": "5. Service providers",
+          "body": "Accounts, data and profile photos are stored with Supabase, our database and authentication provider. Some website photographs are delivered from Unsplash’s image servers. These providers process data on our behalf or receive standard technical information, such as IP addresses, when serving content."
         },
         {
-          "title": "6. Children",
+          "title": "6. Cookies",
+          "body": "We use strictly necessary cookies only: one to remember your language (NEXT_LOCALE), secure session cookies that keep you signed in, a cookie that records whether you chose to stay signed in, and a short-lived cookie that remembers which address a verification email was sent to. None are used for tracking or advertising."
+        },
+        {
+          "title": "7. Retention and deletion",
+          "body": "You can delete your account at any time in Settings. This permanently deletes your profile, photo, settings and roles. Security logs kept by our authentication provider and rolling database backups may retain some information for a limited period, and we may keep information we are legally required to keep. The final policy will state these periods."
+        },
+        {
+          "title": "8. Your rights",
+          "body": "Depending on where you live, you may have rights under data protection laws such as the GDPR, including access, correction, deletion and objection. You can view and correct your profile in Settings. The final policy will explain how to exercise every right."
+        },
+        {
+          "title": "9. Children",
           "body": "This section will set out how the platform protects children and young people, including any minimum age requirements, once these are decided with legal guidance."
         },
         {
-          "title": "7. Contact",
+          "title": "10. Contact",
           "body": "Contact details for privacy questions will be provided here before public launch."
         }
       ]
@@ -897,23 +1012,27 @@
           "body": "You may browse this website for personal, non-commercial purposes. Please do not attempt to disrupt, misuse, or gain unauthorized access to the site or its systems."
         },
         {
-          "title": "3. Content and Scripture",
+          "title": "3. Your account",
+          "body": "You must provide accurate information when you create an account and keep your password confidential. You are responsible for activity on your account. Please do not create accounts for others without permission, impersonate anyone, or use a username that is offensive or misleading. You may delete your account at any time in Settings. We may suspend accounts that put others at risk or break these terms; the final terms will describe this process."
+        },
+        {
+          "title": "4. Content and Scripture",
           "body": "Original text on this site belongs to One in Christ unless stated otherwise. Scripture quotations are from the World English Bible, which is in the public domain. Photographs are used under the Unsplash License and remain the work of their photographers."
         },
         {
-          "title": "4. Community standards",
+          "title": "5. Community standards",
           "body": "When community features launch, they will be governed by community standards that promote respect, honesty, and safety. These standards will be published here."
         },
         {
-          "title": "5. No professional advice",
+          "title": "6. No professional advice",
           "body": "Content on One in Christ is offered for spiritual encouragement and education. It is not a substitute for professional medical, psychological, legal, or financial advice. If you are in crisis, please contact local emergency services."
         },
         {
-          "title": "6. Changes and availability",
+          "title": "7. Changes and availability",
           "body": "The website is in active development. Features may change, and the site may occasionally be unavailable."
         },
         {
-          "title": "7. Liability and governing law",
+          "title": "8. Liability and governing law",
           "body": "Limitations of liability, the governing law, and dispute resolution will be defined in the final terms after legal review."
         }
       ]
@@ -925,5 +1044,808 @@
     "description": "The link may be broken, or the page may have moved. Let us help you find your way.",
     "home": "Go to the homepage",
     "discover": "Discover Jesus"
+  },
+  "CommunityPage": {
+    "hero": {
+      "eyebrow": "Community",
+      "title": "A home for Christian fellowship, online.",
+      "description": "We are designing a Christian social space built for encouragement, honest conversation, and prayer — a place that helps believers grow together and points them toward local churches."
+    },
+    "status": {
+      "title": "Planned feature — not yet available",
+      "body": "The community is in design. There are no accounts, posts, or groups yet. Everything on this page describes what we intend to build."
+    },
+    "intro": {
+      "title": "Why a Christian community?",
+      "paragraphs": [
+        "Many Christians feel isolated, and many people exploring faith have no one to ask. Social media often rewards outrage and distraction rather than encouragement and truth.",
+        "The One in Christ community will be designed differently: centered on Jesus, shaped by Scripture, and built to strengthen real relationships — online and in local churches."
+      ]
+    },
+    "features": {
+      "title": "Planned features",
+      "description": "What the community is being designed to include.",
+      "items": {
+        "posts": {
+          "title": "Christian posts",
+          "description": "Share encouragement, reflections, and Scripture with people who share your faith."
+        },
+        "testimonies": {
+          "title": "Testimonies",
+          "description": "Tell the story of what God has done in your life, and be encouraged by the stories of others."
+        },
+        "groups": {
+          "title": "Christian groups",
+          "description": "Gather around a church, a Bible study, a city, a language, or a shared calling."
+        },
+        "prayer": {
+          "title": "Prayer communities",
+          "description": "Share prayer requests with trusted communities and commit to praying for one another."
+        },
+        "videos": {
+          "title": "Christian videos",
+          "description": "Short teachings, worship, and testimonies from Christian creators and ministries."
+        },
+        "discussions": {
+          "title": "Discussions",
+          "description": "Thoughtful conversations about faith, the Bible, and everyday Christian life."
+        },
+        "global": {
+          "title": "Global connections",
+          "description": "Meet believers from other countries, cultures, and languages, and pray for the worldwide Church."
+        }
+      }
+    },
+    "principles": {
+      "title": "Designed with care",
+      "items": {
+        "healthy": {
+          "title": "Encouragement over outrage",
+          "description": "Features will be designed to build people up, not to maximize time spent scrolling."
+        },
+        "safe": {
+          "title": "Safety and moderation",
+          "description": "Clear community standards, reporting tools, and protections for young people will be in place before launch."
+        },
+        "church": {
+          "title": "Connected to the local church",
+          "description": "Online fellowship should support participation in a local church, not replace it."
+        },
+        "privacy": {
+          "title": "Respect for privacy",
+          "description": "Prayer requests and personal stories deserve care. Privacy controls are a core requirement."
+        }
+      }
+    },
+    "cta": {
+      "title": "Start with the most important step.",
+      "description": "While the community is being built, you can explore who Jesus is today.",
+      "primary": "Discover Jesus",
+      "secondary": "Read our mission"
+    }
+  },
+  "BiblePage": {
+    "hero": {
+      "eyebrow": "Bible",
+      "title": "God’s Word, beautifully accessible.",
+      "description": "We are designing a calm, focused Bible reading experience — for someone opening the Bible for the first time and for someone who has read it for decades."
+    },
+    "status": {
+      "title": "Planned feature — not yet available",
+      "body": "The Bible reader is in development. Reading, search, and reading plans are not available yet. The passage in the preview below is from the public-domain World English Bible."
+    },
+    "intro": {
+      "title": "Why the Bible matters",
+      "paragraphs": [
+        "The Bible is the story of God and His people — from creation, through the life, death, and resurrection of Jesus, to the promise that all things will be made new. Christians believe it is God’s Word, given so that we can know Him.",
+        "Our goal is simple: to make the Bible easy to read, easier to understand, and easy to return to every day."
+      ]
+    },
+    "features": {
+      "title": "Planned features",
+      "description": "What the Bible experience is being designed to include.",
+      "items": {
+        "reading": {
+          "title": "Bible reading",
+          "description": "A distraction-free reader with comfortable typography, chapter navigation, and adjustable text size."
+        },
+        "search": {
+          "title": "Search Scripture",
+          "description": "Find passages by reference, word, or topic."
+        },
+        "plans": {
+          "title": "Reading plans",
+          "description": "Guided plans to read through a book, a theme, or the whole Bible at your own pace."
+        },
+        "daily": {
+          "title": "Daily verses",
+          "description": "A verse each day to read, reflect on, and share."
+        },
+        "study": {
+          "title": "Study resources",
+          "description": "Book introductions, background notes, and cross-references to help you understand what you read."
+        },
+        "translations": {
+          "title": "More translations in future",
+          "description": "Additional translations and languages, added only with the appropriate permissions."
+        }
+      }
+    },
+    "preview": {
+      "label": "Design preview",
+      "read": "Read",
+      "search": "Search",
+      "plans": "Plans",
+      "book": "John 3",
+      "verseNumber": "16",
+      "caption": "Illustrative design preview. Passage: John 3:16, World English Bible (public domain)."
+    },
+    "translations": {
+      "title": "About Bible translations",
+      "body": "Many modern Bible translations are protected by copyright. One in Christ will begin with public-domain translations, such as the World English Bible, and will add other translations only with permission from their publishers."
+    },
+    "cta": {
+      "title": "Begin with the story of Jesus.",
+      "description": "Our Discover Jesus guide introduces the heart of the Bible’s message in plain language.",
+      "primary": "Discover Jesus",
+      "secondary": "Grow in Faith"
+    }
+  },
+  "GrowPage": {
+    "hero": {
+      "eyebrow": "Grow in Faith",
+      "title": "Grow a little every day.",
+      "description": "We are preparing resources that help Christians at every stage take their next step in following Jesus — rooted in Scripture and practical for everyday life."
+    },
+    "status": {
+      "title": "Planned feature — not yet available",
+      "body": "These resources are in development and not yet available. This page describes what we plan to offer."
+    },
+    "intro": {
+      "title": "Faith is a journey",
+      "paragraphs": [
+        "Following Jesus is not a single moment but a lifelong walk with Him. Like any relationship, it grows through time spent together — reading God’s Word, praying, and learning alongside other believers.",
+        "Grow in Faith will offer simple daily rhythms, and deeper study for those ready to go further."
+      ]
+    },
+    "features": {
+      "title": "Planned resources",
+      "description": "What Grow in Faith is being designed to include.",
+      "items": {
+        "devotionals": {
+          "title": "Daily devotionals",
+          "description": "Short, Scripture-centered reflections for each day."
+        },
+        "plans": {
+          "title": "Bible study plans",
+          "description": "Structured studies through books of the Bible and key themes of the Christian faith."
+        },
+        "journeys": {
+          "title": "Discipleship journeys",
+          "description": "Guided paths for new believers and growing Christians, one step at a time."
+        },
+        "courses": {
+          "title": "Christian courses",
+          "description": "Deeper learning on topics such as prayer, the story of the Bible, and Christian living."
+        },
+        "resources": {
+          "title": "Spiritual growth resources",
+          "description": "Practical guides for prayer, Scripture memory, serving others, and sharing your faith."
+        }
+      }
+    },
+    "journey": {
+      "label": "Design preview",
+      "title": "Example: a first-steps journey",
+      "caption": "Illustrative outline of a planned journey. Not yet available.",
+      "steps": [
+        "Who Jesus is",
+        "Reading the Bible",
+        "Learning to pray",
+        "Life in a church family",
+        "Sharing your faith"
+      ]
+    },
+    "stages": {
+      "title": "For every stage of faith",
+      "items": {
+        "exploring": {
+          "title": "Exploring",
+          "description": "Clear answers to honest questions about God and Jesus."
+        },
+        "new": {
+          "title": "New believers",
+          "description": "Foundations for the first weeks and months of following Jesus."
+        },
+        "growing": {
+          "title": "Growing Christians",
+          "description": "Deeper study and practices for a maturing faith."
+        },
+        "leading": {
+          "title": "Leaders",
+          "description": "Resources for those who teach, mentor, and disciple others."
+        }
+      }
+    },
+    "cta": {
+      "title": "Take your first step today.",
+      "description": "You do not have to wait for new features to begin. Start with who Jesus is.",
+      "primary": "Discover Jesus",
+      "secondary": "Preview the Bible"
+    }
+  },
+  "ChurchesPage": {
+    "hero": {
+      "eyebrow": "Churches & Ministries",
+      "title": "Strengthening the Church, together.",
+      "description": "We are planning a global network where churches, ministries, and missionaries can introduce their work and connect with the people they serve."
+    },
+    "status": {
+      "title": "Planned feature — not yet available",
+      "body": "The church and ministry network is in the planning stage. No churches or organizations have joined One in Christ yet, and we do not list or endorse any organization at this time."
+    },
+    "intro": {
+      "title": "Why a network?",
+      "paragraphs": [
+        "Many people searching for faith do not know where to find a church. Many churches and ministries do faithful work that few people ever hear about.",
+        "One in Christ hopes to help close that gap — making local churches easier to find, and making it easier for believers to pray for, support, and join the work of ministries around the world."
+      ]
+    },
+    "features": {
+      "title": "What churches and ministries could do",
+      "description": "Planned capabilities for church and ministry profiles.",
+      "items": {
+        "profiles": {
+          "title": "Create profiles",
+          "description": "Introduce your church or ministry: who you are, what you believe, and where to find you."
+        },
+        "events": {
+          "title": "Share events",
+          "description": "Let people know about services, Bible studies, conferences, and outreach."
+        },
+        "resources": {
+          "title": "Publish resources",
+          "description": "Share sermons, studies, and materials that serve the wider Church."
+        },
+        "connect": {
+          "title": "Connect with believers",
+          "description": "Welcome newcomers, encourage members, and stay in touch with supporters."
+        },
+        "ministries": {
+          "title": "Introduce ministries",
+          "description": "Tell the story of your missions, outreach, and service so others can pray and get involved."
+        }
+      }
+    },
+    "profile": {
+      "label": "Design preview",
+      "name": "Your church name",
+      "location": "City, Country",
+      "about": "About",
+      "events": "Events",
+      "resources": "Resources",
+      "follow": "Follow",
+      "caption": "Illustrative example. No real church or organization is shown."
+    },
+    "principles": {
+      "title": "Our commitments",
+      "items": {
+        "faith": {
+          "title": "Shared core convictions",
+          "description": "Participating churches and ministries will be asked to affirm the historic Christian faith summarized in our Statement of Faith."
+        },
+        "honest": {
+          "title": "No claimed endorsements",
+          "description": "We will never suggest an organization has joined or endorses One in Christ unless it has formally agreed."
+        },
+        "local": {
+          "title": "Local church first",
+          "description": "The network exists to point people toward real, local Christian community."
+        }
+      }
+    },
+    "cta": {
+      "title": "Are you a church or ministry leader?",
+      "description": "We would value your perspective as we plan. Contact options are still being set up — visit our contact page for the latest.",
+      "primary": "Visit the contact page",
+      "secondary": "Read our Statement of Faith"
+    }
+  },
+  "Validation": {
+    "required": "This field is required.",
+    "emailInvalid": "Enter a valid email address, like name@example.com.",
+    "emailTooLong": "This email address is too long.",
+    "passwordTooShort": "Use at least {min} characters.",
+    "passwordTooLong": "Use no more than {max} characters.",
+    "passwordLetter": "Include at least one letter.",
+    "passwordNumber": "Include at least one number.",
+    "passwordMismatch": "The passwords don’t match.",
+    "passwordSame": "Choose a password that’s different from your current one.",
+    "termsRequired": "Please agree to the Terms of Service to continue.",
+    "privacyRequired": "Please agree to the Privacy Policy to continue.",
+    "nameRequired": "Please enter your name.",
+    "nameTooLong": "Please use 80 characters or fewer.",
+    "usernameRequired": "Please choose a username.",
+    "usernameFormat": "Use 3–30 lowercase letters, numbers or underscores, starting and ending with a letter or number.",
+    "usernameReserved": "This username is reserved. Please choose another.",
+    "usernameTaken": "This username is already taken.",
+    "bioTooLong": "Please keep your bio to {bioMax} characters or fewer.",
+    "countryInvalid": "Please choose a country from the list.",
+    "cityTooLong": "Please use 80 characters or fewer.",
+    "languageInvalid": "Please choose a language from the list.",
+    "visibilityInvalid": "Please choose who can see your profile.",
+    "interestInvalid": "Please choose from the listed interests.",
+    "deleteConfirmation": "Type {word} in capital letters to confirm.",
+    "summary": "Please correct the highlighted fields."
+  },
+  "Auth": {
+    "common": {
+      "email": "Email address",
+      "emailPlaceholder": "name@example.com",
+      "password": "Password",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "backToLogin": "Back to log in"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again in a moment.",
+      "notConfigured": "Accounts aren’t available on this site yet. Please check back soon.",
+      "invalidCredentials": "The email address or password is incorrect.",
+      "emailNotConfirmed": "Please verify your email address before logging in.",
+      "rateLimited": "Too many attempts. Please wait a few minutes and try again.",
+      "weakPassword": "Please choose a stronger password.",
+      "samePassword": "Choose a password that’s different from your current one.",
+      "sessionExpired": "Your session has expired. Please log in again.",
+      "wrongPassword": "That password is incorrect.",
+      "usernameTaken": "This username is already taken.",
+      "uploadFailed": "That couldn’t be saved. Please try again.",
+      "deleteUnavailable": "Account deletion is temporarily unavailable. Please try again later."
+    },
+    "notConfigured": {
+      "title": "Accounts aren’t switched on yet",
+      "body": "This copy of One in Christ isn’t connected to its account service, so registration and sign-in are unavailable. The rest of the website works as usual."
+    },
+    "shell": {
+      "title": "One Gospel. One Community. One Mission.",
+      "body": "Your account is your place in a growing global community — to explore faith, grow in God’s Word, and, as new features arrive, connect with believers around the world.",
+      "points": [
+        "Free to join",
+        "Your email is never shown publicly",
+        "You choose who sees your profile"
+      ]
+    },
+    "passwordRules": {
+      "title": "Your password needs",
+      "length": "{min}–{max} characters",
+      "letter": "At least one letter",
+      "number": "At least one number",
+      "met": "met",
+      "notMet": "not met yet"
+    },
+    "login": {
+      "eyebrow": "Welcome back",
+      "title": "Log in",
+      "description": "Good to see you again.",
+      "remember": "Keep me signed in on this device",
+      "forgot": "Forgot password?",
+      "submit": "Log in",
+      "submitting": "Logging in…",
+      "noAccount": "New to One in Christ?",
+      "register": "Create an account",
+      "resend": "Resend the verification email",
+      "status": {
+        "passwordUpdated": {
+          "title": "Your password has been updated",
+          "body": "For your security, you’ve been signed out everywhere. Log in with your new password."
+        },
+        "signedOutEverywhere": {
+          "title": "You’ve been signed out on all devices",
+          "body": "Log in again to continue."
+        },
+        "accountDeleted": {
+          "title": "Your account has been deleted",
+          "body": "Thank you for being part of One in Christ. You’re always welcome back."
+        }
+      }
+    },
+    "register": {
+      "eyebrow": "Join One in Christ",
+      "title": "Create your account",
+      "description": "It’s free, and we only ask for what we need.",
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Your name",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "acceptTerms": "I agree to the <link>Terms of Service</link>.",
+      "acceptPrivacy": "I have read and agree to the <link>Privacy Policy</link>.",
+      "legalNote": "Both documents are drafts under legal review. We’ll let you know before they change.",
+      "submit": "Create account",
+      "submitting": "Creating your account…",
+      "hasAccount": "Already have an account?",
+      "login": "Log in"
+    },
+    "verify": {
+      "eyebrow": "One more step",
+      "title": "Verify your email address",
+      "sent": {
+        "title": "Check your email",
+        "body": "If this address can be used for a new account, we’ve sent a verification link to it. Open the link to activate your account.",
+        "sentTo": "Sent to {email}",
+        "steps": [
+          "Open the email from One in Christ.",
+          "Select the verification link.",
+          "You’ll come back here to set up your profile."
+        ],
+        "already": "Already registered with this address? <login>Log in</login> or <reset>reset your password</reset>."
+      },
+      "verified": {
+        "title": "Your email is verified",
+        "body": "Thank you — your account is active. Let’s set up your profile.",
+        "cta": "Set up my profile"
+      },
+      "invalid": {
+        "title": "This link is invalid or has expired",
+        "body": "Verification links can only be used once and expire after a while. Request a new link below."
+      },
+      "resend": {
+        "title": "Didn’t receive it?",
+        "body": "Check your spam or promotions folder, or send a new link.",
+        "submit": "Send a new link",
+        "submitting": "Sending…",
+        "success": "If an unverified account exists for this address, a new verification link is on its way."
+      }
+    },
+    "forgot": {
+      "eyebrow": "Account recovery",
+      "title": "Reset your password",
+      "description": "Enter your account’s email address and we’ll send you a link to choose a new password.",
+      "submit": "Send reset link",
+      "submitting": "Sending…",
+      "success": {
+        "title": "Check your email",
+        "body": "If an account exists for that address, you’ll receive a password reset link shortly."
+      },
+      "expired": {
+        "title": "That reset link has expired",
+        "body": "Reset links can only be used once and expire after a while. Request a new one below."
+      },
+      "remembered": "Remembered your password?"
+    },
+    "reset": {
+      "eyebrow": "Account recovery",
+      "title": "Choose a new password",
+      "description": "Your new password replaces the old one, and you’ll be signed out on all devices.",
+      "password": "New password",
+      "confirmPassword": "Confirm new password",
+      "submit": "Update password",
+      "submitting": "Updating…",
+      "invalid": {
+        "title": "This reset link is invalid or has expired",
+        "body": "Request a new link to reset your password.",
+        "cta": "Request a new link"
+      }
+    }
+  },
+  "Account": {
+    "common": {
+      "save": "Save changes",
+      "saving": "Saving…",
+      "saved": "Your changes have been saved.",
+      "comingSoon": "Coming soon",
+      "onlyYou": "Only you can see this",
+      "optional": "Optional",
+      "memberSince": "Member since {date}",
+      "back": "Back"
+    },
+    "roles": {
+      "member": "Member",
+      "church_leader": "Church leader",
+      "ministry": "Ministry",
+      "moderator": "Moderator",
+      "admin": "Administrator",
+      "super_admin": "Super administrator"
+    },
+    "visibility": {
+      "public": {
+        "label": "Public",
+        "description": "Anyone can see your profile, including people who aren’t signed in."
+      },
+      "members": {
+        "label": "Members only",
+        "description": "Only signed-in One in Christ members can see your profile."
+      },
+      "private": {
+        "label": "Private",
+        "description": "Only you can see your profile."
+      }
+    },
+    "avatar": {
+      "label": "Profile photo",
+      "upload": "Upload a photo",
+      "change": "Change photo",
+      "remove": "Remove",
+      "uploading": "Uploading…",
+      "removing": "Removing…",
+      "hint": "JPG, PNG or WebP. We’ll crop it to a square and resize it for you.",
+      "alt": "Profile photo of {name}",
+      "success": "Your profile photo has been updated.",
+      "removed": "Your profile photo has been removed.",
+      "errors": {
+        "missing": "Please choose an image to upload.",
+        "tooLarge": "This image is too large. Please choose a smaller one.",
+        "unsupportedType": "Please choose a JPG, PNG or WebP image.",
+        "uploadFailed": "Your photo couldn’t be saved. Please try again.",
+        "rateLimited": "Too many uploads. Please wait a few minutes and try again."
+      }
+    },
+    "profileForm": {
+      "fullName": "Full name",
+      "username": "Username",
+      "usernameHint": "Your profile address will be {url}",
+      "usernameChecking": "Checking availability…",
+      "usernameAvailable": "This username is available.",
+      "bio": "Short bio",
+      "bioPlaceholder": "A sentence or two about yourself",
+      "bioCount": "{count} of {max} characters",
+      "country": "Country",
+      "countryNone": "Prefer not to say",
+      "city": "City"
+    },
+    "onboarding": {
+      "progress": "Step {current} of {total}",
+      "steps": [
+        "Welcome",
+        "Your profile",
+        "Interests",
+        "Finish"
+      ],
+      "welcome": {
+        "title": "Welcome to One in Christ, {name}",
+        "body": "We’re glad you’re here. Let’s take a minute to set up your account.",
+        "points": [
+          "Complete your profile so others can recognise you",
+          "Tell us what you’d like to explore — or skip it",
+          "Then head to your dashboard"
+        ],
+        "cta": "Let’s begin"
+      },
+      "profile": {
+        "title": "Complete your profile",
+        "body": "Only your name and username are needed. Everything else is optional and can be changed later.",
+        "continue": "Save and continue"
+      },
+      "interests": {
+        "title": "What would you like to explore?",
+        "body": "Choose any that interest you. This only helps us suggest content as features launch. It isn’t a statement of faith, and you can change it at any time.",
+        "skip": "Skip for now",
+        "continue": "Save and continue",
+        "items": {
+          "bible_study": {
+            "title": "Bible study",
+            "description": "Reading and understanding Scripture"
+          },
+          "prayer": {
+            "title": "Prayer",
+            "description": "Growing in a life of prayer"
+          },
+          "community": {
+            "title": "Christian community",
+            "description": "Fellowship with other believers"
+          },
+          "discipleship": {
+            "title": "Discipleship",
+            "description": "Following Jesus day by day"
+          },
+          "evangelism": {
+            "title": "Evangelism",
+            "description": "Sharing the good news with others"
+          },
+          "videos": {
+            "title": "Christian videos",
+            "description": "Teaching, worship and testimonies"
+          },
+          "church_ministry": {
+            "title": "Church and ministry",
+            "description": "Serving in churches and ministries"
+          }
+        }
+      },
+      "finish": {
+        "title": "You’re all set",
+        "body": "Your account is ready. Visit your dashboard to see what’s coming, or begin with the Discover Jesus guide.",
+        "cta": "Go to my dashboard",
+        "finishing": "Finishing…",
+        "secondary": "Discover Jesus"
+      }
+    },
+    "dashboard": {
+      "eyebrow": "Dashboard",
+      "welcome": "Welcome, {name}",
+      "intro": "This is your home on One in Christ. New features will appear here as each phase launches.",
+      "justJoined": {
+        "title": "Welcome aboard!",
+        "body": "Your account is set up. Thank you for joining One in Christ."
+      },
+      "onboarding": {
+        "title": "Finish setting up your account",
+        "body": "Choose a username and add a few details to complete your profile.",
+        "cta": "Continue setup"
+      },
+      "completion": {
+        "title": "Profile completion",
+        "percent": "{percent}% complete",
+        "items": {
+          "photo": "Add a profile photo",
+          "username": "Choose a username",
+          "bio": "Write a short bio",
+          "country": "Add your country",
+          "interests": "Choose your interests"
+        },
+        "done": "Your profile is complete. Thank you!",
+        "cta": "Complete your profile"
+      },
+      "quick": {
+        "title": "Quick links",
+        "viewProfile": "View my profile",
+        "editProfile": "Edit profile",
+        "privacy": "Privacy settings",
+        "security": "Password and security"
+      },
+      "account": {
+        "title": "Your account",
+        "email": "Email",
+        "emailNote": "Private — never shown on your profile",
+        "memberSince": "Member since",
+        "roles": "Account type",
+        "visibility": "Profile visibility",
+        "manage": "Manage account"
+      },
+      "upcoming": {
+        "title": "Coming to One in Christ",
+        "description": "These features are being built and will appear here when they launch.",
+        "badge": "Future phase",
+        "community": {
+          "title": "Community",
+          "description": "Testimonies, groups, prayer communities and discussions with believers worldwide.",
+          "link": "Preview the community"
+        },
+        "bible": {
+          "title": "Bible",
+          "description": "A calm Bible reader with search, reading plans and daily verses.",
+          "link": "Preview the Bible"
+        },
+        "grow": {
+          "title": "Grow in Faith",
+          "description": "Devotionals, study plans and discipleship journeys for every stage of faith.",
+          "link": "Preview Grow in Faith"
+        }
+      }
+    },
+    "profilePage": {
+      "eyebrow": "My profile",
+      "noBio": "You haven’t written a bio yet.",
+      "noUsername": "Choose a username to get your own profile address.",
+      "addDetails": "Add details",
+      "publicLink": "See what others see",
+      "edit": "Edit profile",
+      "privacy": "Privacy settings",
+      "visibility": "Visible to: {label}",
+      "location": "Location",
+      "joined": "Joined",
+      "futureTitle": "Activity",
+      "futureBody": "When community features launch, your posts, testimonies and groups will appear here."
+    },
+    "memberProfile": {
+      "joined": "Member since {date}",
+      "ownerNote": "This is how your profile appears to people who are allowed to see it.",
+      "ownerPrivate": "Your profile is private, so only you can see this page.",
+      "editLink": "Edit profile",
+      "notFound": {
+        "title": "Profile not available",
+        "body": "This profile doesn’t exist, or its owner hasn’t chosen to share it with you.",
+        "signInHint": "Some profiles are visible only to signed-in members.",
+        "login": "Log in",
+        "home": "Go to the homepage"
+      }
+    },
+    "settings": {
+      "eyebrow": "Account",
+      "title": "Settings",
+      "description": "Manage your profile, privacy and account.",
+      "navLabel": "Settings sections",
+      "nav": {
+        "overview": "Overview",
+        "profile": "Profile",
+        "privacy": "Privacy",
+        "language": "Language",
+        "notifications": "Notifications",
+        "security": "Security",
+        "account": "Delete account"
+      },
+      "overview": {
+        "profile": "Your photo, name, username, bio and location.",
+        "privacy": "Who can see your profile, and what they see.",
+        "language": "The language you’d like to use.",
+        "notifications": "How One in Christ may contact you.",
+        "security": "Your password and signed-in devices.",
+        "account": "Permanently delete your account."
+      },
+      "profile": {
+        "title": "Profile",
+        "description": "This information appears on your profile, according to your privacy settings.",
+        "photoTitle": "Profile photo",
+        "detailsTitle": "Profile details"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "description": "Choose who can see your profile and what they can see.",
+        "visibility": "Who can see your profile",
+        "fields": "What others can see",
+        "showBio": "Show my bio",
+        "showBioHint": "When off, your bio is visible only to you.",
+        "showCountry": "Show my country and city",
+        "showCountryHint": "When off, your location is visible only to you.",
+        "discoverable": "Let people find my profile",
+        "discoverableHint": "Allow your profile to appear in future member search and in search engines such as Google. Only available when your profile is public.",
+        "alwaysPrivate": "Your email address is never shown on your profile, whatever you choose here."
+      },
+      "language": {
+        "title": "Language",
+        "description": "Choose the language you’d like to use on One in Christ.",
+        "label": "Preferred language",
+        "available": "Available now",
+        "planned": "Coming soon",
+        "note": "One in Christ is currently available in English. We’ll save your choice and use it as soon as your language is available."
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Choose how One in Christ may contact you.",
+        "email": "Email notifications",
+        "emailHint": "Occasional emails about new features and your account. Essential emails, such as password resets, are always sent.",
+        "inApp": "In-app notifications",
+        "inAppHint": "Notifications inside One in Christ, once this feature launches.",
+        "note": "We don’t send notifications yet. These choices will apply when we do."
+      },
+      "security": {
+        "title": "Security",
+        "description": "Keep your account safe.",
+        "emailTitle": "Email address",
+        "emailNote": "Your email is used to sign in and is never shown on your profile. Changing it isn’t available yet; please use the contact page if you need help.",
+        "passwordTitle": "Change password",
+        "passwordDescription": "You’ll stay signed in on this device. Other devices will be signed out.",
+        "currentPassword": "Current password",
+        "newPassword": "New password",
+        "confirmPassword": "Confirm new password",
+        "submit": "Update password",
+        "submitting": "Updating…",
+        "success": "Your password has been changed, and your other devices have been signed out.",
+        "sessionsTitle": "Sign out everywhere",
+        "sessionsBody": "Sign out of One in Christ on every device, including this one. Useful if you’ve used a shared or lost device.",
+        "sessionsCta": "Sign out of all devices"
+      },
+      "account": {
+        "title": "Delete account",
+        "description": "Permanently delete your One in Christ account and profile.",
+        "warningTitle": "This can’t be undone",
+        "consequences": [
+          "Your profile, username, profile photo, settings and preferences will be permanently deleted.",
+          "Your username may later become available to someone else.",
+          "You will be signed out on every device.",
+          "You can create a new account later, but nothing from this account can be restored."
+        ],
+        "retentionTitle": "What may be kept for a limited time",
+        "retention": [
+          "Security and sign-in logs kept by our authentication provider to protect against abuse.",
+          "Database backups, which are replaced on a rolling schedule.",
+          "Anything we are legally required to keep."
+        ],
+        "retentionNote": "These retention periods will be set out in the final Privacy Policy, which is under legal review.",
+        "formTitle": "Confirm deletion",
+        "password": "Your password",
+        "confirmation": "Type {word} to confirm",
+        "submit": "Permanently delete my account",
+        "submitting": "Deleting your account…"
+      }
+    }
   }
 }

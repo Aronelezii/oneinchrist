@@ -12,7 +12,7 @@ export function DiscoverToc() {
   ];
 
   return (
-    <nav aria-labelledby="toc-title" className="rounded-3xl border border-line bg-white p-6 shadow-soft">
+    <nav aria-labelledby="toc-title" className="rounded-2xl border border-line bg-white p-6 shadow-soft">
       <h2 id="toc-title" className="text-eyebrow text-slate">
         {t("toc.label")}
       </h2>

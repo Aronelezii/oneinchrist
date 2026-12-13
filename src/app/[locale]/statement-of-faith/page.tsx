@@ -17,13 +17,13 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/statemen
 const articles = [
   "bible",
   "trinity",
-  "father",
   "jesus",
-  "work",
+  "incarnation",
+  "cross",
   "salvation",
   "spirit",
   "church",
-  "living",
+  "discipleship",
   "return",
 ] as const;
 
@@ -46,7 +46,7 @@ export default function StatementOfFaithPage() {
                 <article
                   id={key}
                   aria-labelledby={`${key}-title`}
-                  className="grid scroll-mt-28 gap-4 rounded-3xl border border-line bg-white p-7 shadow-soft sm:grid-cols-[4rem_1fr] sm:p-9"
+                  className="grid scroll-mt-28 gap-4 rounded-2xl border border-line bg-white p-7 shadow-soft sm:grid-cols-[4rem_1fr] sm:p-9"
                 >
                   <span className="font-heading text-2xl font-extrabold text-gold tabular-nums">
                     {String(i + 1).padStart(2, "0")}
@@ -67,14 +67,14 @@ export default function StatementOfFaithPage() {
             ))}
           </ol>
 
-          <section aria-labelledby="differences-title" className="mt-14 rounded-3xl border border-dashed border-navy/20 p-8 sm:p-10">
+          <section aria-labelledby="differences-title" className="mt-14 rounded-2xl border border-dashed border-navy/20 p-8 sm:p-10">
             <h2 id="differences-title" className="text-2xl font-bold text-navy">
               {t("differences.title")}
             </h2>
             <p className="mt-3 text-[1.0625rem] leading-8 text-ink/80">{t("differences.body")}</p>
           </section>
 
-          <div className="mt-14 flex flex-col items-start gap-6 rounded-3xl bg-navy-deep p-8 text-white sm:flex-row sm:items-center sm:justify-between sm:p-10">
+          <div className="mt-14 flex flex-col items-start gap-6 rounded-2xl bg-navy-deep p-8 text-white sm:flex-row sm:items-center sm:justify-between sm:p-10">
             <div>
               <h2 className="text-2xl font-bold">{t("cta.title")}</h2>
               <p className="mt-2 text-white/70">{t("cta.description")}</p>

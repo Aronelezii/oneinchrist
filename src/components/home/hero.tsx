@@ -60,7 +60,7 @@ export function Hero() {
               id="hero"
               priority
               sizes="(min-width: 1280px) 600px, (min-width: 1024px) 48vw, 92vw"
-              className="aspect-[4/5] rounded-[2rem] shadow-2xl ring-1 ring-white/10 sm:aspect-[5/5] lg:aspect-[4/5]"
+              className="aspect-[4/5] rounded-2xl shadow-2xl ring-1 ring-white/10 sm:aspect-[5/5] lg:aspect-[4/5]"
             />
             <Photo
               id="bibleCoffee"

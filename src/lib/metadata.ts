@@ -7,11 +7,14 @@ import { siteConfig, type AppRoute } from "@/lib/site";
 export type PageKey =
   | "home"
   | "discoverJesus"
+  | "community"
+  | "bible"
+  | "grow"
+  | "churches"
   | "about"
   | "mission"
   | "statementOfFaith"
   | "contact"
-  | "join"
   | "privacy"
   | "terms";
 
@@ -78,5 +81,41 @@ export async function buildPageMetadata({
       description,
       images: [image],
     },
+  };
+}
+
+/** Sign-in, account and member pages: titled, but never indexed. */
+export type PrivatePageKey =
+  | "login"
+  | "register"
+  | "verifyEmail"
+  | "forgotPassword"
+  | "resetPassword"
+  | "onboarding"
+  | "dashboard"
+  | "profile"
+  | "settings"
+  | "settingsProfile"
+  | "settingsPrivacy"
+  | "settingsLanguage"
+  | "settingsNotifications"
+  | "settingsSecurity"
+  | "settingsAccount"
+  | "memberProfile";
+
+export async function buildPrivatePageMetadata({
+  locale,
+  page,
+  index = false,
+}: {
+  locale: AppLocale;
+  page: PrivatePageKey;
+  index?: boolean;
+}): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "Metadata" });
+  return {
+    title: t(`pages.${page}.title`),
+    description: t(`pages.${page}.description`),
+    robots: index ? undefined : { index: false, follow: false },
   };
 }

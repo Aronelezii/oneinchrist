@@ -19,9 +19,9 @@ export function CommunityPreview() {
     <figure className="relative">
       <div
         aria-hidden="true"
-        className="absolute -inset-6 -z-0 rounded-[2.5rem] bg-gradient-to-br from-canvas via-white to-gold-soft/40"
+        className="absolute -inset-6 -z-0 rounded-2xl bg-gradient-to-br from-canvas via-white to-gold-soft/40"
       />
-      <div aria-hidden="true" className="relative rounded-[2rem] border border-line bg-white p-3 shadow-lift sm:p-4">
+      <div aria-hidden="true" className="relative rounded-2xl border border-line bg-white p-3 shadow-lift sm:p-4">
         {/* Window chrome */}
         <div className="flex items-center justify-between px-2 pt-1 pb-3">
           <div className="flex gap-1.5">
@@ -34,7 +34,7 @@ export function CommunityPreview() {
           </span>
         </div>
 
-        <div className="grid gap-3 rounded-[1.5rem] bg-canvas p-3 sm:grid-cols-[9.5rem_1fr] sm:p-4">
+        <div className="grid gap-3 rounded-2xl bg-canvas p-3 sm:grid-cols-[9.5rem_1fr] sm:p-4">
           {/* Sidebar */}
           <div className="hidden flex-col gap-1 sm:flex">
             {[

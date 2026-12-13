@@ -57,7 +57,7 @@ export function ShareSection() {
           <Photo
             id="share"
             sizes="(min-width: 1024px) 46vw, 92vw"
-            className="aspect-[4/3] rounded-[2rem] ring-1 ring-white/10 lg:aspect-[4/5]"
+            className="aspect-[4/3] rounded-2xl ring-1 ring-white/10 lg:aspect-[4/5]"
           />
           <div className="absolute -bottom-6 left-6 right-6 rounded-2xl bg-white p-6 text-ink shadow-2xl sm:left-auto sm:-right-4 sm:w-80 lg:-left-10 lg:right-auto">
             <ScriptureQuote verse="john3_16" />

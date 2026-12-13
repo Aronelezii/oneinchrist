@@ -2,6 +2,7 @@
 
 import { ChevronDown } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { Suspense } from "react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -12,9 +13,23 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { aboutNav } from "@/lib/navigation-items";
 import { cn } from "@/lib/utils";
 
-export function AboutMenu({ triggerClassName }: { triggerClassName?: string }) {
+type AboutMenuProps = { triggerClassName?: string };
+
+/** The pathname read is suspended so dynamic routes keep a static header. */
+export function AboutMenu(props: AboutMenuProps) {
+  return (
+    <Suspense fallback={<AboutMenuView {...props} pathname={null} />}>
+      <AboutMenuWithPath {...props} />
+    </Suspense>
+  );
+}
+
+function AboutMenuWithPath(props: AboutMenuProps) {
+  return <AboutMenuView {...props} pathname={usePathname()} />;
+}
+
+function AboutMenuView({ triggerClassName, pathname }: AboutMenuProps & { pathname: string | null }) {
   const t = useTranslations("Navigation.aboutMenu");
-  const pathname = usePathname();
   const isActive = aboutNav.some((item) => item.href === pathname);
 
   return (

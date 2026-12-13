@@ -1,11 +1,13 @@
 import { BookOpen, CalendarDays, Compass, Library } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { ButtonLink } from "@/components/shared/button-link";
 import { Container } from "@/components/shared/container";
 import { Photo } from "@/components/shared/photo";
 import { ScriptureQuote } from "@/components/shared/scripture-quote";
 import { Section } from "@/components/shared/section";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { StatusBadge } from "@/components/shared/status-badge";
+import { routes } from "@/lib/site";
 
 const features = [
   { key: "bible", icon: BookOpen },
@@ -33,7 +35,7 @@ export function GrowSection() {
         <div className="mt-14 grid gap-5 lg:grid-cols-12">
           <div
             id="bible"
-            className="relative isolate flex min-h-[26rem] flex-col justify-end overflow-hidden rounded-[2rem] bg-navy-deep p-8 text-white sm:p-10 lg:col-span-5 lg:row-span-2"
+            className="relative isolate flex min-h-[26rem] flex-col justify-end overflow-hidden rounded-2xl bg-navy-deep p-8 text-white sm:p-10 lg:col-span-5 lg:row-span-2"
           >
             <Photo
               id="bibleHand"
@@ -53,7 +55,7 @@ export function GrowSection() {
             {features.map(({ key, icon: Icon }) => (
               <li
                 key={key}
-                className="group rounded-[1.75rem] border border-line bg-white p-7 shadow-soft transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-lift"
+                className="group rounded-2xl border border-line bg-white p-7 shadow-soft transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-lift"
               >
                 <span className="flex size-11 items-center justify-center rounded-xl bg-gold-soft/60 text-navy">
                   <Icon aria-hidden="true" className="size-5" />
@@ -65,6 +67,14 @@ export function GrowSection() {
               </li>
             ))}
           </ul>
+        </div>
+        <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+          <ButtonLink href={routes.grow} arrow>
+            {t("cta")}
+          </ButtonLink>
+          <ButtonLink href={routes.bible} variant="outline">
+            {t("bibleCta")}
+          </ButtonLink>
         </div>
       </Container>
     </Section>
