@@ -110,7 +110,7 @@ export const photos: Record<PhotoId, Photo> = {
     photographer: "Aaron Burden",
     profileUrl: "https://unsplash.com/@aaronburden",
     sourceUrl: "https://unsplash.com/photos/silhouette-of-large-cross-under-orange-sky-Ncn1jiEe-Wc",
-    position: "50% 40%",
+    position: "50% 18%",
   },
   group: {
     src: unsplash("1517486808906-6ca8b3f04846"),
@@ -118,6 +118,7 @@ export const photos: Record<PhotoId, Photo> = {
     profileUrl: "https://unsplash.com/@naassomz1",
     sourceUrl:
       "https://unsplash.com/photos/group-of-people-sitting-on-bench-near-trees-duting-daytime-Q_Sei-TqSlc",
+    position: "50% 58%",
   },
   study: {
     src: unsplash("1577975039920-8fbb74e58527"),
