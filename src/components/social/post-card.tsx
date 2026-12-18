@@ -43,6 +43,7 @@ import { ConfirmDialog } from "./confirm-dialog";
 import { RelativeTime } from "./relative-time";
 import { ReportDialog } from "./report-dialog";
 import { RichText } from "./rich-text";
+import { PassageLink } from "./passage-link";
 
 const visibilityIcons = { public: Globe2, followers: UsersRound, private: Lock } as const;
 const FEED_TEXT_LIMIT = 700;
@@ -263,11 +264,15 @@ export function PostCard({
             <figcaption className="mt-2 font-heading text-sm font-bold tracking-wide text-[#7a5f22]">
               — {post.verseReference}
             </figcaption>
+            <PassageLink reference={post.verseReference} />
           </figure>
         ) : (
           <>
             {post.verseReference && (
-              <p className="mt-4 font-heading text-sm font-bold text-[#7a5f22]">{post.verseReference}</p>
+              <div className="mt-4">
+                <p className="font-heading text-sm font-bold text-[#7a5f22]">{post.verseReference}</p>
+                <PassageLink reference={post.verseReference} />
+              </div>
             )}
             {post.content && <RichText text={text} className="mt-3 text-[1.02rem] leading-7 text-ink" />}
           </>

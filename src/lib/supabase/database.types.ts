@@ -191,6 +191,30 @@ export type SafetyListRow = {
   created_at: string;
 };
 
+export type BibleTestament = "old" | "new";
+export type BibleHighlightColor = "yellow" | "green" | "blue" | "pink" | "purple";
+export type BibleProgressStatus = "read" | "completed";
+export type BibleReadingTheme = "light" | "sepia" | "dark";
+
+type BiblePlace = { book_id: string; chapter_number: number };
+type BibleNoteRow = BiblePlace & {
+  id: string;
+  user_id: string;
+  verse_number: number | null;
+  title: string;
+  content: string;
+  created_at: string;
+  updated_at: string;
+};
+type BiblePreferenceValues = {
+  user_id: string;
+  translation_id: string;
+  font_size: number;
+  line_spacing: number;
+  reading_width: number;
+  reading_theme: BibleReadingTheme;
+};
+
 type Table<Row, Insert = never, Update = never> = {
   Row: Row;
   Insert: Insert;
@@ -203,6 +227,81 @@ type Fn<Args, Returns> = { Args: Args; Returns: Returns };
 export type Database = {
   public: {
     Tables: {
+      bible_translations: Table<{
+        id: string;
+        name: string;
+        abbreviation: string;
+        language_code: string;
+        copyright_owner: string | null;
+        license_information: string;
+        attribution_text: string;
+        provider: string;
+        source_url: string | null;
+        supported_regions: string;
+        is_active: boolean;
+        created_at: string;
+      }>;
+      bible_books: Table<{
+        id: string;
+        name: string;
+        abbreviation: string;
+        testament: BibleTestament;
+        book_order: number;
+        chapter_count: number;
+        verse_counts: number[];
+      }>;
+      user_bible_preferences: Table<
+        BiblePreferenceValues & { id: string; updated_at: string },
+        BiblePreferenceValues,
+        Partial<BiblePreferenceValues>
+      >;
+      user_bible_bookmarks: Table<
+        BiblePlace & {
+          id: string;
+          user_id: string;
+          translation_id: string;
+          verse_number: number;
+          label: string | null;
+          created_at: string;
+        },
+        BiblePlace & { user_id: string; translation_id: string; verse_number: number; label?: string | null },
+        { label?: string | null }
+      >;
+      user_bible_highlights: Table<
+        BiblePlace & {
+          id: string;
+          user_id: string;
+          translation_id: string;
+          verse_number: number;
+          color: BibleHighlightColor;
+          created_at: string;
+          updated_at: string;
+        },
+        BiblePlace & { user_id: string; translation_id: string; verse_number: number; color: BibleHighlightColor },
+        { color?: BibleHighlightColor }
+      >;
+      user_bible_notes: Table<
+        BibleNoteRow,
+        BiblePlace & { user_id: string; verse_number?: number | null; title?: string; content: string },
+        { title?: string; content?: string }
+      >;
+      user_bible_reading_history: Table<
+        BiblePlace & { id: string; user_id: string; translation_id: string; last_opened_at: string },
+        BiblePlace & { user_id: string; translation_id: string },
+        { translation_id?: string }
+      >;
+      user_bible_reading_progress: Table<
+        BiblePlace & {
+          id: string;
+          user_id: string;
+          status: BibleProgressStatus;
+          completed_at: string | null;
+          created_at: string;
+          updated_at: string;
+        },
+        BiblePlace & { user_id: string; status: BibleProgressStatus },
+        { status?: BibleProgressStatus }
+      >;
       profiles: {
         Row: {
           id: string;
@@ -490,6 +589,18 @@ export type Database = {
         },
         string
       >;
+      bible_reading_summary: Fn<
+        Record<string, never>,
+        { book_id: string; opened: number; read: number; completed: number; last_opened_at: string | null }[]
+      >;
+      bible_saved_counts: Fn<
+        Record<string, never>,
+        { book_id: string; bookmarks: number; highlights: number; notes: number }[]
+      >;
+      search_bible_notes: Fn<
+        { p_query?: string; p_book?: string; p_limit?: number; p_offset?: number },
+        BibleNoteRow[]
+      >;
       review_appeal: Fn<{ p_appeal_id: string; p_reverse: boolean; p_note?: string }, undefined>;
     };
     Enums: {
@@ -504,6 +615,10 @@ export type Database = {
       report_status: ReportStatus;
       moderation_action_type: ModerationActionType;
       appeal_status: AppealStatus;
+      bible_testament: BibleTestament;
+      bible_highlight_color: BibleHighlightColor;
+      bible_progress_status: BibleProgressStatus;
+      bible_reading_theme: BibleReadingTheme;
     };
     CompositeTypes: { [_ in never]: never };
   };

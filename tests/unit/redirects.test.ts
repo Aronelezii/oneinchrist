@@ -45,6 +45,15 @@ describe("route classification", () => {
     }
   });
 
+  it("protects personal Bible pages and keeps Scripture public", () => {
+    for (const path of ["/bible/notes", "/bible/highlights", "/bible/bookmarks", "/bible/history", "/bible/progress"]) {
+      expect(isProtectedPath(path)).toBe(true);
+    }
+    for (const path of ["/bible", "/bible/books", "/bible/search", "/bible/web/john/3", "/bible/translations"]) {
+      expect(isProtectedPath(path)).toBe(false);
+    }
+  });
+
   it("protects private community pages", () => {
     for (const path of [
       "/community/create",

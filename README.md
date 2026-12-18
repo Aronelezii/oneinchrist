@@ -1,8 +1,8 @@
-# One in Christ — Phase 4
+# One in Christ — Phase 5
 
 **One Gospel. One Community. One Mission.**
 
-The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. Groups, messaging, prayer requests, video and live streams are not part of Phase 4.
+The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. **Phase 5 adds the Bible reading platform:** the whole Bible in a licensed translation, navigation by book and chapter, search, a comfortable reader, private highlights, bookmarks and notes, reading history and progress, a verse of the day, and sharing to the community. Groups, messaging, prayer requests, video and live streams are not built yet.
 
 ## Tech stack
 
@@ -56,7 +56,13 @@ npm run check:links -- http://localhost:3000
 | `/notifications` | Likes, comments, replies, new followers and moderation decisions; mark one or all as read |
 | `/profile/<username>` and `/followers`, `/following` | A member’s profile, posts and follow lists, shown only as their privacy settings allow (never their email) |
 | `/admin/moderation` | Reports queue, appeals and action history, for moderators and administrators only |
-| `/bible` | Planned Bible reader (reading, search, plans, daily verses, study resources, future translations) |
+| `/bible` | Bible home: continue reading, verse of the day, all books, search, your study, translation choice |
+| `/bible/<translation>/<book>/<chapter>` | The reader, for example `/bible/web/john/3#v16`. Public |
+| `/bible/<translation>/<book>` | Chapters of a book |
+| `/bible/books`, `/bible/old-testament`, `/bible/new-testament` | The 66 books, in order and grouped |
+| `/bible/search` | Search by word, phrase, reference or book name |
+| `/bible/translations` | Translations with license, source and credit line |
+| `/bible/bookmarks`, `/bible/highlights`, `/bible/notes`, `/bible/history`, `/bible/progress` | Your own study data (sign-in required, private to you) |
 | `/grow` | Planned devotionals, study plans, discipleship journeys, courses and resources |
 | `/churches` | Planned church and ministry network (no organizations have joined) |
 | `/about` | What One in Christ is, why, who it is for, what makes it different, long-term vision |
@@ -98,6 +104,8 @@ Account and private community pages (create, bookmarks, following, notifications
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | For accounts | Supabase publishable (anon) key. It is public by design; Row Level Security protects the data. |
 | `SUPABASE_SECRET_KEY` | For account deletion | Supabase secret (service-role) key. **Server only**: it is read only in `src/lib/supabase/admin.ts` (marked `server-only`) and used only to delete an account after re-authentication. Never prefix it with `NEXT_PUBLIC_`. Without it, deletion shows an “unavailable” message. |
 
+| `DAILY_VERSE_TIMEZONE` | No | IANA time zone, such as `Europe/Stockholm`, in which the verse of the day changes at midnight. Default: `UTC`. |
+
 `.env.example` lists the names only. Never commit `.env.local`.
 
 ## Project structure
@@ -111,7 +119,10 @@ src/
       u/[username]/           Member profiles (visibility enforced in the database)
       page.tsx                Home
       discover-jesus/         Introductory Gospel guide
-      community/  bible/  grow/  churches/   Planned-feature preview pages
+      bible/(library)/        Bible home, books, search, translations, personal study pages
+      bible/[translation]/    Book and chapter pages (the reader)
+      community/              Social network
+      grow/  churches/        Planned-feature preview pages
       about/  mission/  statement-of-faith/  contact/
       privacy/  terms/        Draft legal pages
       opengraph-image.tsx     Generated social sharing card
@@ -124,7 +135,8 @@ src/
     home/       Homepage sections, one file each
     discover/   Discover Jesus page sections
     preview/    Preview-page blocks: planned-feature grid, intro split, value list,
-                Bible reader, discipleship journey and church profile mockups
+                discipleship journey and church profile mockups
+    bible/      Reader, verse menu, reading settings, notes, lists, verse of the day
     contact/    Contact form (client-side validation)
     auth/       Auth page shell and forms
     account/    Profile, avatar uploader, onboarding, settings forms, dashboard pieces
@@ -140,8 +152,11 @@ src/
                 safe redirects, rate limiting, error mapping
     account/    Profile, privacy, avatar, password and deletion Server Actions
     validation/ Zod schemas shared by client and server; country list
+    bible/      Canon, versification, references, translation registry, text provider,
+                search, verse of the day, study queries and Server Actions
   types/        next-intl type augmentation (typed message keys)
   proxy.ts      Locale routing, Supabase session refresh, protected-route redirects
+data/bible/     Bible text, one folder per translation (read-only, made by the import script)
 supabase/
   migrations/   SQL migrations: tables, functions, RLS policies, avatars bucket
   templates/    Email templates (confirmation, recovery, email change)
@@ -150,7 +165,7 @@ supabase/
 tests/
   db/           Row Level Security, role and Storage policy tests (PGlite)
   unit/         Redirect safety, validation schemas, image checks, error mapping
-scripts/check-links.mjs
+scripts/check-links.mjs  scripts/import-bible.mjs
 ```
 
 ## Internationalization
@@ -163,9 +178,9 @@ scripts/check-links.mjs
 
 ## Content integrity
 
-- **Scripture:** every displayed quotation is from the **World English Bible (WEB, public domain)**. Each one was checked word for word against the WEB text from bible-api.com, and each shows its reference and the translation. Other passages are *cited by reference only*. Verse texts are in `messages/en.json → Scripture`.
+- **Scripture:** every displayed quotation is from the **World English Bible (WEB, public domain)**. Each shows its reference and the translation, and a unit test compares each one with the bundled WEB text. Other passages are *cited by reference only*. Verse texts are in `messages/en.json → Scripture`.
 - **Photography:** free photos from Unsplash under the Unsplash License, served from Unsplash's CDN. Photographers are credited at `/about#photo-credits`. The registry is `src/lib/images.ts`. To self-host, put files in `public/images/` and change the `src` values.
-- **No fabricated content:** there are no testimonials, partners, endorsements, social accounts, contact addresses or user posts. Every product mockup (community, Bible reader, journey, church profile) is labelled “Design preview” with a caption, and every planned feature carries a “Planned” label. The church profile mockup uses placeholder text only.
+- **No fabricated content:** there are no testimonials, partners, endorsements, social accounts, contact addresses or user posts. Every product mockup (journey, church profile) is labelled “Design preview” with a caption, and every planned feature carries a “Planned” label. The church profile mockup uses placeholder text only.
 - **Drafts:** the Statement of Faith is marked as a draft that qualified theological leaders must review. Privacy and Terms are marked as drafts that must be **legally reviewed before launch**.
 
 ## SEO
@@ -251,6 +266,55 @@ Email addresses stay in `auth.users`, which the API cannot read; they are never 
 
 **Storage.** The public `avatars` bucket accepts JPEG, PNG and WebP up to 2 MB. Storage policies let a user write only `<their id>/<random name>.{jpg,png,webp}`. The browser crops and resizes photos to 512 × 512 WebP. The server then checks the size, the declared type and the file’s actual first bytes (SVG and anything else are rejected), stores it under a random name and deletes the old photo. Photo URLs are hard to guess, and the app gives them out only to viewers allowed to see the profile. Anyone who already has the URL can still open it while the photo exists.
 
+## Bible
+
+### Translations and licensing
+
+| Translation | Language | Status | Source |
+| --- | --- | --- | --- |
+| World English Bible (WEB) | English | Public domain; active | [ebible.org/web](https://ebible.org/web/) |
+
+The publisher, eBible.org, dedicates the WEB text to the public domain. “World English Bible” is its trademark and may only be used for faithful copies, so **the text must not be edited**. The credit line appears in the reader, search results, the verse of the day, shared verses and posts.
+
+Other translations are deliberately not offered. The King James Version, for example, is public domain in most countries but is covered by Crown letters patent in the United Kingdom, and modern translations (NIV, ESV, NKJV and so on) need a written license. Members may type any translation name in a post; the site only links and credits the ones it has.
+
+**To add a translation:**
+
+1. Get the license in writing (or confirm that the text is in the public domain wherever the site is offered) and keep a copy.
+2. Import the text: `node scripts/import-bible.mjs <folder with USFM files> <id>` writes `data/bible/<id>`. The importer stops at any markup it does not know, so nothing is lost silently. A licensed API can be used instead by adding a provider in `src/lib/bible/provider.ts`.
+3. If it numbers verses differently, describe the differences in `src/lib/bible/versification.ts`.
+4. Add it to `src/lib/bible/translations.ts` with its owner, license, credit line, regions and what the license allows (search snippets, copying, sharing), and to `bible_translations` in a new migration. Only set `status: "active"` and `is_active` once the license is confirmed: uncleared translations are never shown, searched or saved.
+
+The interface language and the Bible translation are separate settings.
+
+### How it works
+
+- **Text.** Scripture is read from `data/bible/<translation>` on the server (about 5 MB of JSON, deployed with the app through `outputFileTracingIncludes`). There is no `bible_verses` table: the text never changes, so files are faster, need no database for public reading, and keep public Scripture apart from private data. The browser only ever receives the chapter it is showing. Chapter pages are rendered on their first visit and then served from the cache.
+- **Canon.** `src/lib/bible/canon.ts` lists the 66 books with the verse count of every chapter, generated from the USFM source files and compared with a second edition (the KJV, for structure only). Tests compare it with the bundled text and the database.
+- **References.** Saved items use book code, chapter and verse in one reference numbering, independent of translation. The WEB differs in one place: it prints the closing doxology of Romans at 14:24–26 instead of 16:25–27, and the app converts both ways. The WEB leaves Luke 17:36 and Acts 8:37, 15:34 and 24:7 out of its main text; the reader says so.
+- **Search.** An in-memory index is built on the first search in each server process. It matches whole words and word beginnings (`love` finds “loved”), all words in any order, or an exact phrase in quotation marks; references and book names are recognised. It is plain text matching, with no synonyms or AI. Results come 20 to a page.
+- **Verse of the day.** `src/lib/bible/daily-verses.ts` lists 144 passages. The date in `DAILY_VERSE_TIMEZONE` picks one, so everyone sees the same verse. The words always come from the translation itself; if a passage is unavailable the next one is used.
+- **History and progress.** Opening a chapter is recorded as *opened* and nothing more. *Read* and *completed* are only ever set by the member, and can be undone. There are no rankings or streaks.
+- **Reading settings** (text size, line spacing, width, theme, translation) are kept in the browser, and in the account for signed-in members.
+- **Sharing.** A verse can be copied, shared or put into a new community post, always with its reference, translation and credit. The post form is only filled in; nothing is published until the member posts it. Notes, highlights, bookmarks and history have no sharing feature at all.
+
+### Bible tables
+
+Migration: `20261218000100_bible.sql`.
+
+| Table | Contents | Access (Row Level Security) |
+| --- | --- | --- |
+| `bible_translations` | Name, license, credit line, source, regions, `is_active` | Everyone can read active ones; nobody can write |
+| `bible_books` | The 66 books, order, testament, verse counts | Everyone can read; nobody can write |
+| `user_bible_preferences` | Reading settings | **Owner only** |
+| `user_bible_bookmarks` | Verse, optional label (≤ 80) | **Owner only** |
+| `user_bible_highlights` | Verse, one of five colours | **Owner only** |
+| `user_bible_notes` | Verse or chapter, title (≤ 120), text (≤ 10,000) | **Owner only** |
+| `user_bible_reading_history` | Chapters opened and when | **Owner only** |
+| `user_bible_reading_progress` | Chapters marked read or completed | **Owner only** |
+
+“Owner only” has no exception: moderators and administrators cannot read these tables through the app’s API either. (The database owner and the secret key bypass RLS, as everywhere in Supabase.) Each table has separate read, create, update and delete policies that compare `user_id` with `auth.uid()`, and saving needs an active translation. Triggers refuse references that do not exist and set all times. `bible_reading_summary`, `bible_saved_counts` and `search_bible_notes` are `security invoker` functions, so the same policies apply inside them.
+
 ## Security notes
 
 - The secret key is used only in `src/lib/supabase/admin.ts` (`server-only`) for account deletion. The build was checked to make sure it never reaches the browser bundles.
@@ -258,7 +322,7 @@ Email addresses stay in `auth.users`, which the API cannot read; they are never 
 - Redirects after sign-in accept only same-site paths.
 - Error messages are generic and come from translation keys; raw Supabase errors, passwords, tokens and emails are never logged or shown.
 - Sensitive actions (password change, account deletion, profile photo upload, username checks) have an extra per-IP limit in `src/lib/auth/rate-limit.ts`. **It is in-memory and per server instance**, so on serverless or multi-instance hosting treat it as best effort and rely on Supabase’s rate limits, or back it with a shared store such as Redis.
-- Account deletion needs the password (re-authentication) and typing `DELETE`. It removes the profile photo and post photo files, then deletes the auth user; the profile, settings, roles, notifications, posts, comments, likes, follows, bookmarks, blocks and mutes are deleted with it (`on delete cascade`). Reports and moderation actions involving the account are kept for the audit trail, with the link to the account removed.
+- Account deletion needs the password (re-authentication) and typing `DELETE`. It removes the profile photo and post photo files, then deletes the auth user; the profile, settings, roles, notifications, posts, comments, likes, follows, bookmarks, blocks, mutes and all Bible study data are deleted with it (`on delete cascade`). Reports and moderation actions involving the account are kept for the audit trail, with the link to the account removed.
 - Community actions (posting, liking, commenting, following, reporting and so on) are Server Actions that require a signed-in member, validate with Zod and add a short in-memory burst limit. The database then enforces ownership, visibility and rate limits again, so calling Supabase directly with a member’s token cannot like as someone else, comment as someone else, edit or delete others’ content, read others’ bookmarks, see private posts, give themselves a role or change who a notification belongs to. `tests/db/social.test.ts` checks each of these.
 - Member-written text is rendered as plain text: only `#hashtags` and `http(s)` links become links, and external links get `rel="nofollow ugc noopener noreferrer"`. No HTML or Markdown from users is interpreted.
 - Server Actions accept bodies up to 13 MB (`next.config.ts`) so a post can carry four photos.
@@ -271,8 +335,8 @@ Deleting an account permanently removes the account, profile, settings, roles, n
 
 `npm test` runs:
 
-- **Database policy tests** (`tests/db`). They apply the real migrations to Postgres running in-process (PGlite), with a small stub of Supabase’s `auth` and `storage` schemas and roles (`supabase/tests/supabase-stub.sql`). They act as anonymous, signed-in and staff users and check that RLS, column grants, the sign-up trigger, role rules, profile visibility, Storage policies and cascade deletion behave as intended, including that forbidden actions fail. `tests/db/social.test.ts` covers the community: post visibility for visitors, members, followers and blocked members; likes, comments and replies; follows; private bookmarks; hashtags and search; notification rules; blocking and muting; reports, moderation, audit records, restrictions and appeals; rate limits; post-photo Storage policies; and attempts to act as another user or grant yourself a role.
-- **Unit tests** (`tests/unit`): safe redirects, route protection, every validation schema (and that the reserved usernames, languages and interests match the database), image type detection and auth error mapping. `tests/unit/social.test.ts` checks that community categories, visibilities, report reasons, moderation actions and length limits match the database, plus post, comment and report validation and the safe text tokenizer.
+- **Database policy tests** (`tests/db`). They apply the real migrations to Postgres running in-process (PGlite), with a small stub of Supabase’s `auth` and `storage` schemas and roles (`supabase/tests/supabase-stub.sql`). `tests/db/bible.test.ts` covers the Bible tables: every private table against other members, administrators and visitors; forged owners; invalid references; completion times; note search; and that the seeded books and translations equal the app’s. They act as anonymous, signed-in and staff users and check that RLS, column grants, the sign-up trigger, role rules, profile visibility, Storage policies and cascade deletion behave as intended, including that forbidden actions fail. `tests/db/social.test.ts` covers the community: post visibility for visitors, members, followers and blocked members; likes, comments and replies; follows; private bookmarks; hashtags and search; notification rules; blocking and muting; reports, moderation, audit records, restrictions and appeals; rate limits; post-photo Storage policies; and attempts to act as another user or grant yourself a role.
+- **Unit tests** (`tests/unit`): safe redirects, route protection, every validation schema (and that the reserved usernames, languages and interests match the database), image type detection and auth error mapping. `tests/unit/social.test.ts` checks that community categories, visibilities, report reasons, moderation actions and length limits match the database, plus post, comment and report validation and the safe text tokenizer. `tests/unit/bible.test.ts` checks the 66 books and every chapter and verse of the bundled text, reference parsing, verse numbering, search, the verse of the day, the translation registry, and that every Scripture quotation on the site matches the WEB text.
 
 Not covered by automated tests: flows that need a live Supabase project (sending and following real emails, sign-in, cookies across requests, real Storage uploads and account deletion) and the signed-in community screens in a browser (posting with photos, liking, commenting, notifications, moderation). Test these against a staging project before launch.
 
@@ -286,7 +350,7 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 
 **Render.** `render.yaml` is a Render Blueprint for a Node web service (`npm ci && npm run build`, then `npm start`). In the Render dashboard choose **New → Blueprint**, select the GitHub repository and fill in the environment variables it asks for. Set `NEXT_PUBLIC_SITE_URL` to the service address (for example `https://oneinchrist.onrender.com`). Without Supabase variables the public site works, and account and community pages say they are not connected yet. After adding a custom domain, update `NEXT_PUBLIC_SITE_URL` and the Supabase redirect URLs, then redeploy.
 
-## Not yet implemented (by design, up to Phase 4)
+## Not yet implemented (by design, up to Phase 5)
 
 - Messaging, groups, video, prayer requests and live streams.
 - Email notifications. Notifications are in-app only; the email preferences are saved for later.
@@ -297,7 +361,8 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 - Social sign-in (Google, Apple), multi-factor authentication and data export.
 - A member directory. People search in Explore finds members by name or username, never private profiles; the “discoverable” setting still controls only search-engine indexing.
 - Submitting the contact form. The form validates input but states clearly that nothing is sent.
-- The Bible reader and search, devotionals, studies, and the church and ministry network. Each has a preview page that describes it as planned.
+- Devotionals, studies, reading plans, and the church and ministry network. The Grow and Churches pages describe them as planned.
+- More Bible translations. Each needs a confirmed license (see [Translations and licensing](#translations-and-licensing)).
 - Translations other than English. The preferred-language setting is saved for when they arrive.
 - Official social media links: add them to `siteConfig.social` when the accounts exist.
 - A final legal entity, privacy policy, terms and an adopted Statement of Faith.

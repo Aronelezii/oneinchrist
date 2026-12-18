@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { privateBibleRoutes } from "@/lib/bible/paths";
 import { accountRoutes, authConfirmPath, siteConfig, socialRoutes } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
@@ -20,6 +21,7 @@ export default function robots(): MetadataRoute.Robots {
         socialRoutes.notifications,
         "/admin",
         "/community/post/*/edit",
+        ...privateBibleRoutes,
       ],
     },
     sitemap: `${siteConfig.url}/sitemap.xml`,

@@ -9,6 +9,7 @@ import { EmptyState } from "@/components/social/empty-state";
 import { SocialPageHeader } from "@/components/social/page-header";
 import type { AppLocale } from "@/i18n/routing";
 import { requireUser } from "@/lib/auth/session";
+import { getSharedVerse } from "@/lib/bible/shared-verse";
 import { buildPrivatePageMetadata } from "@/lib/metadata";
 import { postCategories } from "@/lib/social/constants";
 import { categoryParam } from "@/lib/social/queries";
@@ -21,8 +22,14 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/communit
 }
 
 async function CreatePost({ searchParams }: { searchParams: PageProps<"/[locale]/community/create">["searchParams"] }) {
-  await requireUser(socialRoutes.create);
-  const [viewer, params, t] = await Promise.all([getViewer(), searchParams, getTranslations("Social.composer")]);
+  const params = await searchParams;
+  const passage = typeof params.verse === "string" ? `?${new URLSearchParams({ verse: params.verse, translation: String(params.translation ?? "") })}` : "";
+  await requireUser(`${socialRoutes.create}${passage}`);
+  const [viewer, verse, t] = await Promise.all([
+    getViewer(),
+    getSharedVerse(params.verse, params.translation),
+    getTranslations("Social.composer"),
+  ]);
   if (!viewer) return null;
   if (!viewer.username) {
     return (
@@ -46,7 +53,7 @@ async function CreatePost({ searchParams }: { searchParams: PageProps<"/[locale]
       </EmptyState>
     );
   }
-  return <Composer viewer={viewer} initialCategory={categoryParam(params.category, postCategories)} />;
+  return <Composer viewer={viewer} initialCategory={categoryParam(params.category, postCategories)} initialVerse={verse} />;
 }
 
 export default async function CreatePostPage({ searchParams }: PageProps<"/[locale]/community/create">) {

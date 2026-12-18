@@ -1,5 +1,9 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
+import { books } from "@/lib/bible/books";
+import { publicBibleRoutes } from "@/lib/bible/paths";
+import { passagePath } from "@/lib/bible/reference";
+import { activeTranslations } from "@/lib/bible/translations";
 import { absoluteUrl } from "@/lib/metadata";
 import { routes, socialRoutes } from "@/lib/site";
 
@@ -16,7 +20,19 @@ const priorities: Partial<Record<string, number>> = {
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = [...Object.values(routes), socialRoutes.explore, socialRoutes.guidelines];
+  const passages = activeTranslations.flatMap(({ id }) =>
+    books.flatMap((book) => [
+      passagePath(id, book.id),
+      ...Array.from({ length: book.chapters }, (_, i) => passagePath(id, book.id, i + 1)),
+    ]),
+  );
+  const pages = [
+    ...Object.values(routes),
+    socialRoutes.explore,
+    socialRoutes.guidelines,
+    ...publicBibleRoutes,
+    ...passages,
+  ];
   return pages.flatMap((href) =>
     routing.locales.map((locale) => ({
       url: absoluteUrl(locale, href),

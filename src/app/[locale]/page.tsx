@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ChurchesSection } from "@/components/home/churches";
+import { DailyVerseSection } from "@/components/home/daily-verse";
 import { CommunitySection } from "@/components/home/community";
 import { DiscoverSection } from "@/components/home/discover";
 import { FinalCta } from "@/components/home/final-cta";
@@ -24,6 +25,7 @@ export default function HomePage() {
       <MissionSection />
       <PillarsSection />
       <DiscoverSection />
+      <DailyVerseSection />
       <GrowSection />
       <CommunitySection />
       <ChurchesSection />

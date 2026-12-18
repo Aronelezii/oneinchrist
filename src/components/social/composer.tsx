@@ -58,11 +58,14 @@ export function Composer({
   viewer,
   post,
   initialCategory,
+  initialVerse,
 }: {
   viewer: NonNullable<Viewer>;
   /** When given, the composer edits this post. */
   post?: PostView;
   initialCategory?: PostCategory | null;
+  /** A verse chosen in the Bible reader. */
+  initialVerse?: { reference: string; text: string } | null;
 }) {
   const t = useTranslations("Social.composer");
   const tSocial = useTranslations("Social");
@@ -70,10 +73,10 @@ export function Composer({
   const id = useId();
   const editing = Boolean(post);
 
-  const initialKind: Kind = post ? (post.kind === "image" ? "text" : (post.kind as Kind)) : "text";
+  const initialKind: Kind = post ? (post.kind === "image" ? "text" : (post.kind as Kind)) : initialVerse ? "bible_verse" : "text";
   const [kind, setKind] = useState<Kind>(initialKind);
-  const [content, setContent] = useState(post?.content ?? "");
-  const [verse, setVerse] = useState(post?.verseReference ?? "");
+  const [content, setContent] = useState(post?.content ?? initialVerse?.text ?? "");
+  const [verse, setVerse] = useState(post?.verseReference ?? initialVerse?.reference ?? "");
   const [category, setCategory] = useState<PostCategory>(post?.category ?? initialCategory ?? defaultCategory[initialKind]);
   const [categoryTouched, setCategoryTouched] = useState(Boolean(post || initialCategory));
   const [visibility, setVisibility] = useState<PostVisibility>(post?.visibility ?? "public");

@@ -1,3 +1,4 @@
+import { privateBibleRoutes } from "@/lib/bible/paths";
 import { accountRoutes, authRoutes, socialRoutes } from "@/lib/site";
 
 /** Routes (and everything below them) that need a signed-in user. */
@@ -10,6 +11,7 @@ export const protectedPrefixes = [
   socialRoutes.following,
   socialRoutes.notifications,
   "/admin",
+  ...privateBibleRoutes,
 ] as const;
 
 /**

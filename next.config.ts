@@ -31,6 +31,10 @@ const nextConfig: NextConfig = {
     // Storage); profile photos are limited to 2 MB.
     serverActions: { bodySizeLimit: "13mb" },
   },
+  // Bible text is read from disk when a chapter or search is requested.
+  outputFileTracingIncludes: {
+    "/**": ["./data/bible/**/*.json"],
+  },
   // Render's free plan (512 MB) runs out of memory during the type-check
   // step of `next build`. Render sets RENDER=true, so only builds there skip
   // it; run `npm run typecheck` locally before pushing.

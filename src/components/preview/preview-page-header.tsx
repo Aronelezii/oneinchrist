@@ -5,7 +5,7 @@ import { PageHero } from "@/components/shared/page-hero";
 import { StatusBadge } from "@/components/shared/status-badge";
 import type { PhotoId } from "@/lib/images";
 
-type PreviewNamespace = "CommunityPage" | "BiblePage" | "GrowPage" | "ChurchesPage";
+type PreviewNamespace = "CommunityPage" | "GrowPage" | "ChurchesPage";
 
 /** Hero plus a prominent "planned feature" notice for preview pages. */
 export function PreviewPageHeader({ namespace, photo }: { namespace: PreviewNamespace; photo: PhotoId }) {

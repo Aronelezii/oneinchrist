@@ -48,7 +48,7 @@
       },
       "bible": {
         "title": "Bible",
-        "description": "A preview of the planned One in Christ Bible experience: reading, Scripture search, reading plans, daily verses, and study resources."
+        "description": "Read and search the whole Bible online for free in the World English Bible, with a verse for every day."
       },
       "grow": {
         "title": "Grow in Faith",
@@ -181,6 +181,46 @@
       "guidelines": {
         "title": "Community guidelines",
         "description": "What we welcome, what isn’t allowed, and how moderation and appeals work in the One in Christ community."
+      },
+      "bibleBooks": {
+        "title": "All books of the Bible",
+        "description": "All 66 books of the Bible, with every chapter."
+      },
+      "bibleOldTestament": {
+        "title": "Old Testament",
+        "description": "Read the 39 books of the Old Testament, from Genesis to Malachi."
+      },
+      "bibleNewTestament": {
+        "title": "New Testament",
+        "description": "Read the 27 books of the New Testament, from Matthew to Revelation."
+      },
+      "bibleSearch": {
+        "title": "Search Scripture",
+        "description": "Search the Bible by reference, word or phrase."
+      },
+      "bibleTranslations": {
+        "title": "Bible translations",
+        "description": "The Bible translations available on One in Christ, with their licenses and sources."
+      },
+      "bibleBookmarks": {
+        "title": "Bible bookmarks",
+        "description": "Verses you have bookmarked."
+      },
+      "bibleHighlights": {
+        "title": "Bible highlights",
+        "description": "Verses you have highlighted."
+      },
+      "bibleNotes": {
+        "title": "My Bible notes",
+        "description": "Your private Bible notes."
+      },
+      "bibleHistory": {
+        "title": "Bible reading history",
+        "description": "Chapters you have opened."
+      },
+      "bibleProgress": {
+        "title": "Bible reading progress",
+        "description": "Chapters you have marked as read or completed."
       }
     }
   },
@@ -283,7 +323,7 @@
   "Scripture": {
     "john3_16": {
       "reference": "John 3:16",
-      "text": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life."
+      "text": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life."
     },
     "romans3_23": {
       "reference": "Romans 3:23",
@@ -315,7 +355,7 @@
     },
     "romans10_9": {
       "reference": "Romans 10:9",
-      "text": "That if you will confess with your mouth that Jesus is Lord, and believe in your heart that God raised him from the dead, you will be saved."
+      "text": "That if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved."
     },
     "galatians3_28": {
       "reference": "Galatians 3:28",
@@ -327,7 +367,7 @@
     },
     "hebrews10_24_25": {
       "reference": "Hebrews 10:24–25",
-      "text": "Let us consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another; and so much the more, as you see the Day approaching."
+      "text": "Let’s consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching."
     },
     "luke19_10": {
       "reference": "Luke 19:10",
@@ -335,7 +375,7 @@
     },
     "john1_9": {
       "reference": "1 John 1:9",
-      "text": "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
+      "text": "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness."
     },
     "corinthians5_17": {
       "reference": "2 Corinthians 5:17",
@@ -435,7 +475,7 @@
       "features": {
         "bible": {
           "title": "Bible Reading",
-          "description": "Reading plans that make it easier to read the whole story of Scripture, one day at a time."
+          "description": "Read and search the whole Bible, highlight verses and keep private notes. Available now."
         },
         "devotionals": {
           "title": "Daily Devotionals",
@@ -451,7 +491,7 @@
         }
       },
       "cta": "Explore Grow in Faith",
-      "bibleCta": "Preview the Bible experience"
+      "bibleCta": "Read the Bible"
     },
     "community": {
       "eyebrow": "A community of faith",
@@ -692,7 +732,7 @@
     "what": {
       "title": "What is One in Christ?",
       "paragraphs": [
-        "One in Christ is a Christian digital ecosystem in its first stage of development. Over time it will bring together Christian community, Bible reading and spiritual growth, evangelism resources, and connections to churches and ministries — in one welcoming place.",
+        "One in Christ is a Christian digital ecosystem in development. Over time it will bring together Christian community, Bible reading and spiritual growth, evangelism resources, and connections to churches and ministries — in one welcoming place.",
         "Our name comes from the Bible’s description of the Church: people from every background, made one through faith in Jesus Christ."
       ]
     },
@@ -741,7 +781,7 @@
     },
     "status": {
       "title": "Where we are today",
-      "description": "The public website, member accounts and the community (posts, comments, follows, notifications, reporting and moderation) are live. Bible reading tools, groups, prayer communities and the church network are in development and will launch in later phases."
+      "description": "The public website, member accounts and the community (posts, comments, follows, notifications, reporting and moderation) are live, and so is the Bible reader, with search, highlights, bookmarks and private notes. Groups, prayer communities and the church network are in development and will launch in later phases."
     },
     "credits": {
       "title": "Photo credits",
@@ -1024,7 +1064,7 @@
         },
         {
           "title": "2. Information you give us",
-          "body": "When you create an account we collect your name, email address and password (stored only as a secure hash by our authentication provider). You may choose to add a username, profile photo, short biography, country, city, preferred language and interests. Interests are optional content preferences; they are not a statement of religious belief and are never shown publicly."
+          "body": "When you create an account we collect your name, email address and password (stored only as a secure hash by our authentication provider). You may choose to add a username, profile photo, short biography, country, city, preferred language and interests. Interests are optional content preferences; they are not a statement of religious belief and are never shown publicly. If you use the Bible reader while signed in, we also store your bookmarks, highlights, notes, reading history, reading progress and reading settings. They may reveal religious beliefs, so they are private to you: they are never shown to other members or moderators, never published, and never used for analytics or advertising. You can delete notes, bookmarks, highlights and history at any time in the Bible section."
         },
         {
           "title": "3. How we use it",
@@ -1044,7 +1084,7 @@
         },
         {
           "title": "7. Retention and deletion",
-          "body": "You can delete your account at any time in Settings. This permanently deletes your profile, photo, settings and roles. Security logs kept by our authentication provider and rolling database backups may retain some information for a limited period, and we may keep information we are legally required to keep. The final policy will state these periods."
+          "body": "You can delete your account at any time in Settings. This permanently deletes your profile, photo, settings, roles and everything you saved in the Bible section. Security logs kept by our authentication provider and rolling database backups may retain some information for a limited period, and we may keep information we are legally required to keep. The final policy will state these periods."
         },
         {
           "title": "8. Your rights",
@@ -1185,73 +1225,6 @@
       "secondary": "Read our mission"
     }
   },
-  "BiblePage": {
-    "hero": {
-      "eyebrow": "Bible",
-      "title": "God’s Word, beautifully accessible.",
-      "description": "We are designing a calm, focused Bible reading experience — for someone opening the Bible for the first time and for someone who has read it for decades."
-    },
-    "status": {
-      "title": "Planned feature — not yet available",
-      "body": "The Bible reader is in development. Reading, search, and reading plans are not available yet. The passage in the preview below is from the public-domain World English Bible."
-    },
-    "intro": {
-      "title": "Why the Bible matters",
-      "paragraphs": [
-        "The Bible is the story of God and His people — from creation, through the life, death, and resurrection of Jesus, to the promise that all things will be made new. Christians believe it is God’s Word, given so that we can know Him.",
-        "Our goal is simple: to make the Bible easy to read, easier to understand, and easy to return to every day."
-      ]
-    },
-    "features": {
-      "title": "Planned features",
-      "description": "What the Bible experience is being designed to include.",
-      "items": {
-        "reading": {
-          "title": "Bible reading",
-          "description": "A distraction-free reader with comfortable typography, chapter navigation, and adjustable text size."
-        },
-        "search": {
-          "title": "Search Scripture",
-          "description": "Find passages by reference, word, or topic."
-        },
-        "plans": {
-          "title": "Reading plans",
-          "description": "Guided plans to read through a book, a theme, or the whole Bible at your own pace."
-        },
-        "daily": {
-          "title": "Daily verses",
-          "description": "A verse each day to read, reflect on, and share."
-        },
-        "study": {
-          "title": "Study resources",
-          "description": "Book introductions, background notes, and cross-references to help you understand what you read."
-        },
-        "translations": {
-          "title": "More translations in future",
-          "description": "Additional translations and languages, added only with the appropriate permissions."
-        }
-      }
-    },
-    "preview": {
-      "label": "Design preview",
-      "read": "Read",
-      "search": "Search",
-      "plans": "Plans",
-      "book": "John 3",
-      "verseNumber": "16",
-      "caption": "Illustrative design preview. Passage: John 3:16, World English Bible (public domain)."
-    },
-    "translations": {
-      "title": "About Bible translations",
-      "body": "Many modern Bible translations are protected by copyright. One in Christ will begin with public-domain translations, such as the World English Bible, and will add other translations only with permission from their publishers."
-    },
-    "cta": {
-      "title": "Begin with the story of Jesus.",
-      "description": "Our Discover Jesus guide introduces the heart of the Bible’s message in plain language.",
-      "primary": "Discover Jesus",
-      "secondary": "Grow in Faith"
-    }
-  },
   "GrowPage": {
     "hero": {
       "eyebrow": "Grow in Faith",
@@ -1332,7 +1305,7 @@
       "title": "Take your first step today.",
       "description": "You do not have to wait for new features to begin. Start with who Jesus is.",
       "primary": "Discover Jesus",
-      "secondary": "Preview the Bible"
+      "secondary": "Read the Bible"
     }
   },
   "ChurchesPage": {
@@ -1752,7 +1725,8 @@
         "viewProfile": "View my profile",
         "editProfile": "Edit profile",
         "privacy": "Privacy settings",
-        "security": "Password and security"
+        "security": "Password and security",
+        "bible": "Read the Bible"
       },
       "account": {
         "title": "Your account",
@@ -1765,18 +1739,22 @@
       },
       "upcoming": {
         "title": "Coming to One in Christ",
-        "description": "These features are being built and will appear here when they launch.",
+        "description": "This feature is being built and will appear here when it launches.",
         "badge": "Future phase",
-        "bible": {
-          "title": "Bible",
-          "description": "A calm Bible reader with search, reading plans and daily verses.",
-          "link": "Preview the Bible"
-        },
         "grow": {
           "title": "Grow in Faith",
           "description": "Devotionals, study plans and discipleship journeys for every stage of faith.",
           "link": "Preview Grow in Faith"
         }
+      },
+      "bible": {
+        "continue": "Continue reading",
+        "start": "Start reading the Bible",
+        "startText": "Open a chapter and your place will be kept here.",
+        "open": "Open {reference}",
+        "startCta": "Open the Bible",
+        "last": "Last opened in the {translation}.",
+        "study": "Notes, highlights and bookmarks"
       }
     },
     "profilePage": {
@@ -2040,7 +2018,9 @@
         "hidden": "Hidden by a moderator.",
         "removed": "Removed by a moderator."
       },
-      "statusHint": "Only you can see this post. You can read the reason and appeal in <link>Safety settings</link>."
+      "statusHint": "Only you can see this post. You can read the reason and appeal in <link>Safety settings</link>.",
+      "openPassage": "Read {reference} in the Bible",
+      "quotedFrom": "Quoted from: {attribution}"
     },
     "postPage": {
       "title": "Post",
@@ -2076,7 +2056,7 @@
       "contentHint": "Add #hashtags to help others find your post. Links are shown as plain links.",
       "remaining": "{count, plural, one {# character left} other {# characters left}}",
       "verseLabel": "Bible reference",
-      "versePlaceholder": "e.g. John 3:16 (NIV)",
+      "versePlaceholder": "e.g. John 3:16 (WEB)",
       "verseHint": "Book, chapter and verse, and the translation if you like.",
       "imagesLabel": "Photos",
       "optional": "(optional)",
@@ -2532,6 +2512,438 @@
       "alreadyReported": "You’ve already reported this. A moderator will review it.",
       "alreadyAppealed": "You’ve already appealed this decision.",
       "independentReview": "Another moderator must review appeals of your own decisions."
+    }
+  },
+  "BibleBooks": {
+    "psalm": "Psalm",
+    "names": {
+      "GEN": "Genesis",
+      "EXO": "Exodus",
+      "LEV": "Leviticus",
+      "NUM": "Numbers",
+      "DEU": "Deuteronomy",
+      "JOS": "Joshua",
+      "JDG": "Judges",
+      "RUT": "Ruth",
+      "1SA": "1 Samuel",
+      "2SA": "2 Samuel",
+      "1KI": "1 Kings",
+      "2KI": "2 Kings",
+      "1CH": "1 Chronicles",
+      "2CH": "2 Chronicles",
+      "EZR": "Ezra",
+      "NEH": "Nehemiah",
+      "EST": "Esther",
+      "JOB": "Job",
+      "PSA": "Psalms",
+      "PRO": "Proverbs",
+      "ECC": "Ecclesiastes",
+      "SNG": "Song of Solomon",
+      "ISA": "Isaiah",
+      "JER": "Jeremiah",
+      "LAM": "Lamentations",
+      "EZK": "Ezekiel",
+      "DAN": "Daniel",
+      "HOS": "Hosea",
+      "JOL": "Joel",
+      "AMO": "Amos",
+      "OBA": "Obadiah",
+      "JON": "Jonah",
+      "MIC": "Micah",
+      "NAM": "Nahum",
+      "HAB": "Habakkuk",
+      "ZEP": "Zephaniah",
+      "HAG": "Haggai",
+      "ZEC": "Zechariah",
+      "MAL": "Malachi",
+      "MAT": "Matthew",
+      "MRK": "Mark",
+      "LUK": "Luke",
+      "JHN": "John",
+      "ACT": "Acts",
+      "ROM": "Romans",
+      "1CO": "1 Corinthians",
+      "2CO": "2 Corinthians",
+      "GAL": "Galatians",
+      "EPH": "Ephesians",
+      "PHP": "Philippians",
+      "COL": "Colossians",
+      "1TH": "1 Thessalonians",
+      "2TH": "2 Thessalonians",
+      "1TI": "1 Timothy",
+      "2TI": "2 Timothy",
+      "TIT": "Titus",
+      "PHM": "Philemon",
+      "HEB": "Hebrews",
+      "JAS": "James",
+      "1PE": "1 Peter",
+      "2PE": "2 Peter",
+      "1JN": "1 John",
+      "2JN": "2 John",
+      "3JN": "3 John",
+      "JUD": "Jude",
+      "REV": "Revelation"
+    }
+  },
+  "BibleReader": {
+    "nav": {
+      "label": "Bible sections",
+      "home": "Bible home",
+      "oldTestament": "Old Testament",
+      "newTestament": "New Testament",
+      "books": "All books",
+      "search": "Search Scripture",
+      "bookmarks": "Bookmarks",
+      "highlights": "Highlights",
+      "notes": "My notes",
+      "history": "Reading history",
+      "progress": "Reading progress",
+      "translations": "Translations"
+    },
+    "bar": {
+      "label": "Reading controls",
+      "previous": "Previous chapter: {reference}",
+      "next": "Next chapter: {reference}",
+      "previousShort": "Previous",
+      "nextShort": "Next",
+      "choose": "{reference}. Choose another passage",
+      "translation": "Bible translation",
+      "settings": "Reading settings",
+      "home": "Bible home"
+    },
+    "picker": {
+      "title": "Go to a passage",
+      "description": "Choose a book, chapter and, if you like, a verse.",
+      "book": "Book",
+      "chapter": "Chapter",
+      "verse": "Verse",
+      "anyVerse": "Start of chapter",
+      "oldTestament": "Old Testament",
+      "newTestament": "New Testament",
+      "go": "Open passage"
+    },
+    "settings": {
+      "fontSize": "Text size",
+      "smaller": "Smaller text",
+      "larger": "Larger text",
+      "lineSpacing": "Line spacing",
+      "spacings": {
+        "tight": "Compact",
+        "normal": "Comfortable",
+        "wide": "Spacious"
+      },
+      "width": "Reading width",
+      "widths": {
+        "narrow": "Narrow",
+        "normal": "Medium",
+        "wide": "Wide"
+      },
+      "theme": "Theme",
+      "themes": {
+        "light": "Light",
+        "sepia": "Sepia",
+        "dark": "Dark"
+      },
+      "savedAccount": "Saved to your account.",
+      "savedDevice": "Saved on this device."
+    },
+    "verse": {
+      "label": "Verse {verse}",
+      "highlighted": "highlighted in {color}",
+      "bookmarked": "bookmarked",
+      "hasNote": "has a note"
+    },
+    "colors": {
+      "yellow": "yellow",
+      "green": "green",
+      "blue": "blue",
+      "pink": "pink",
+      "purple": "purple"
+    },
+    "menu": {
+      "label": "Actions for {reference}",
+      "highlight": "Highlight",
+      "highlightColor": "Highlight in {color}",
+      "removeHighlight": "Remove highlight",
+      "bookmark": "Bookmark",
+      "bookmarked": "Bookmarked",
+      "note": "Add note",
+      "copyReference": "Copy reference",
+      "copyText": "Copy verse text",
+      "share": "Share",
+      "post": "Post to community",
+      "close": "Close",
+      "signIn": "<link>Log in</link> to highlight, bookmark and write private notes."
+    },
+    "messages": {
+      "highlighted": "Highlighted.",
+      "highlightRemoved": "Highlight removed.",
+      "bookmarked": "Bookmark saved.",
+      "bookmarkRemoved": "Bookmark removed.",
+      "copiedReference": "Reference copied.",
+      "copiedText": "Verse copied.",
+      "copiedLink": "Verse and link copied.",
+      "copyFailed": "Your browser did not allow copying.",
+      "noteSaved": "Note saved.",
+      "noteDeleted": "Note deleted.",
+      "markedRead": "Chapter marked as read.",
+      "markedCompleted": "Chapter marked as completed.",
+      "progressUndone": "Mark removed.",
+      "loadFailed": "Your saved highlights and notes could not be loaded. You can still read; try again later."
+    },
+    "notes": {
+      "title": "Your notes on this chapter",
+      "private": "Only you can see these.",
+      "addChapter": "Add a chapter note",
+      "wholeChapter": "Whole chapter",
+      "newTitle": "New note on {reference}",
+      "editTitle": "Edit note on {reference}",
+      "description": "Private: only you can read your notes.",
+      "titleLabel": "Title",
+      "optional": "(optional)",
+      "contentLabel": "Note",
+      "save": "Save note",
+      "saving": "Saving…",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteTitle": "Delete this note?",
+      "deleteText": "This cannot be undone.",
+      "updated": "Updated"
+    },
+    "progress": {
+      "title": "Finished this chapter?",
+      "hint": "Opening a chapter never counts as reading it. Mark it yourself when you have.",
+      "markRead": "Mark as read",
+      "markCompleted": "Mark as completed",
+      "read": "Read",
+      "completed": "Completed",
+      "undo": "Undo",
+      "completedHint": "Use “completed” when you are done studying a chapter.",
+      "guest": "<link>Create a free account</link> to keep highlights, notes and your place in the Bible."
+    },
+    "omitted": "{count, plural, one {Verse {verses} is} other {Verses {verses} are}} not in the main text of this translation. The publisher gives {count, plural, one {it} other {them}} only in a footnote.",
+    "aboutTranslation": "About this translation",
+    "lists": {
+      "open": "Open passage",
+      "remove": "Remove",
+      "label": "Label",
+      "addLabel": "Add label",
+      "editLabel": "Edit label",
+      "saveLabel": "Save",
+      "cancel": "Cancel",
+      "changeColor": "Change colour to {color}",
+      "textUnavailable": "The text is not available right now.",
+      "removeBookmark": "Remove bookmark on {reference}",
+      "removeHighlight": "Remove highlight on {reference}",
+      "removeHistory": "Remove {reference} from history",
+      "clear": "Clear history",
+      "clearTitle": "Clear your reading history?",
+      "clearText": "This removes the list of chapters you have opened. Chapters you marked as read or completed stay marked.",
+      "opened": "Opened"
+    },
+    "daily": {
+      "bookmark": "Bookmark",
+      "bookmarked": "Bookmarked",
+      "share": "Share",
+      "post": "Post",
+      "open": "Read in context"
+    },
+    "errors": {
+      "notConfigured": "Accounts are not available on this site yet.",
+      "signInRequired": "Please log in to save this.",
+      "invalidReference": "That passage does not exist.",
+      "invalidInput": "Something in that request was not valid.",
+      "noteRequired": "Write something before saving.",
+      "noteTooLong": "Notes can be up to 10,000 characters.",
+      "titleTooLong": "Titles can be up to 120 characters.",
+      "labelTooLong": "Labels can be up to 80 characters.",
+      "notFound": "That item no longer exists.",
+      "rateLimited": "Too many changes at once. Wait a minute and try again.",
+      "generic": "That could not be saved. Please try again."
+    }
+  },
+  "Bible": {
+    "home": {
+      "eyebrow": "Bible",
+      "title": "Welcome to God’s Word",
+      "description": "Read and search the whole Bible, free and without an account.",
+      "continue": "Continue reading",
+      "continueAt": "You last opened {reference} in the {translation}.",
+      "startTitle": "Start reading",
+      "startText": "New to the Bible? The Gospel of John is a good place to meet Jesus.",
+      "startCta": "Read John 1",
+      "oldTestament": "39 books, from Genesis to Malachi",
+      "newTestament": "27 books, from Matthew to Revelation",
+      "recent": "Recently opened",
+      "yourStudy": "Your Bible study",
+      "counts": {
+        "bookmarks": "{count, plural, =0 {None yet} one {# verse} other {# verses}}",
+        "highlights": "{count, plural, =0 {None yet} one {# verse} other {# verses}}",
+        "notes": "{count, plural, =0 {None yet} one {# note} other {# notes}}",
+        "progress": "{count, plural, =0 {No chapters marked yet} one {# chapter marked} other {# chapters marked}}",
+        "history": "{count, plural, =0 {Nothing opened yet} one {# chapter opened} other {# chapters opened}}"
+      },
+      "guestTitle": "Keep your place and your notes",
+      "guestText": "With a free account you can highlight, bookmark, write private notes and pick up where you left off. Reading never needs one.",
+      "guestRegister": "Create an account",
+      "guestLogin": "Log in",
+      "translation": "Translation",
+      "translationHint": "Used when you open a book from these pages.",
+      "aboutTranslations": "About translations"
+    },
+    "daily": {
+      "title": "Verse of the day",
+      "unavailable": "Today’s verse is not available right now.",
+      "unavailableCta": "Open the Bible"
+    },
+    "books": {
+      "allTitle": "All books",
+      "allDescription": "The 66 books of the Protestant canon, in their usual order.",
+      "oldTitle": "Old Testament",
+      "oldDescription": "39 books, from creation to the prophets.",
+      "newTitle": "New Testament",
+      "newDescription": "27 books, from the life of Jesus to the Revelation.",
+      "chapters": "{count, plural, one {# chapter} other {# chapters}}",
+      "groups": {
+        "law": "The Law",
+        "history": "History",
+        "wisdom": "Poetry and wisdom",
+        "majorProphets": "Major prophets",
+        "minorProphets": "Minor prophets",
+        "gospels": "Gospels",
+        "acts": "The early church",
+        "letters": "Letters",
+        "prophecy": "Prophecy"
+      },
+      "chooseChapter": "Choose a chapter",
+      "chapterLabel": "{book} chapter {chapter}",
+      "previousBook": "Previous book",
+      "nextBook": "Next book"
+    },
+    "passage": {
+      "metaTitle": "{reference} ({abbreviation})",
+      "metaDescription": "Read {reference} in the {translation}.",
+      "bookMetaTitle": "{book} ({abbreviation})",
+      "bookMetaDescription": "Choose a chapter of {book} to read in the {translation}.",
+      "unavailableTitle": "This translation is not available",
+      "unavailableText": "We only show translations we have the right to publish. You can read this passage in the {translation} instead.",
+      "unavailableCta": "Read {reference} in the {abbreviation}"
+    },
+    "search": {
+      "title": "Search Scripture",
+      "description": "Look up a reference, or find every verse that contains your words.",
+      "label": "Reference, word or phrase",
+      "placeholder": "John 3:16, Psalm 23, hope…",
+      "submit": "Search",
+      "scopeLabel": "Search in",
+      "scopes": {
+        "all": "Whole Bible",
+        "old": "Old Testament",
+        "new": "New Testament"
+      },
+      "tipsTitle": "Search tips",
+      "tips": {
+        "reference": "Type a reference, such as John 3:16 or Psalm 23, to go straight to it.",
+        "words": "Type one or more words to find verses that contain all of them. “Love” also finds “loved”.",
+        "phrase": "Use quotation marks for an exact phrase, such as “the Lord is my shepherd”."
+      },
+      "tryLabel": "Try",
+      "suggestions": [
+        "John 3:16",
+        "Romans 8:1",
+        "Psalm 23",
+        "Love",
+        "Faith",
+        "Hope",
+        "Forgiveness"
+      ],
+      "tooShort": "Type at least two letters.",
+      "passage": "Passage",
+      "book": "Book",
+      "results": "{total, plural, one {# verse} other {# verses}} containing {query}",
+      "inTranslation": "{translation}. Results are exact word matches in Bible order.",
+      "noneTitle": "No verses found",
+      "noneText": "Nothing in the {translation} contains all of those words. Check the spelling or try fewer words.",
+      "pageTitle": "{query}: search",
+      "snippetsUnavailable": "This translation’s license does not allow text in search results."
+    },
+    "translations": {
+      "title": "Translations",
+      "description": "Which Bible translations you can read here, and under what terms.",
+      "language": "Language",
+      "owner": "Copyright",
+      "ownerNone": "None: public domain",
+      "license": "License",
+      "attribution": "Credit line",
+      "regions": "Available in",
+      "worldwide": "Worldwide",
+      "source": "Source",
+      "read": "Read the {abbreviation}",
+      "moreTitle": "Why not more translations?",
+      "moreText": "Most modern translations are protected by copyright. We add one only after its publisher has given permission or we have checked that its license allows it. The language of this site and the translation you read are separate choices."
+    },
+    "lists": {
+      "filterBook": "Book",
+      "allBooks": "All books",
+      "filterColor": "Colour",
+      "allColors": "All colours",
+      "apply": "Show",
+      "failedTitle": "This could not be loaded",
+      "failedText": "Please try again in a moment.",
+      "emptyFilterTitle": "Nothing here",
+      "emptyFilterText": "No saved items match this filter.",
+      "browse": "Open the Bible"
+    },
+    "bookmarks": {
+      "title": "Bookmarks",
+      "description": "Verses you saved. Only you can see them.",
+      "emptyTitle": "No bookmarks yet",
+      "emptyText": "While reading, select a verse and choose Bookmark."
+    },
+    "highlights": {
+      "title": "Highlights",
+      "description": "Verses you marked in colour. Only you can see them.",
+      "emptyTitle": "No highlights yet",
+      "emptyText": "While reading, select a verse and pick a colour."
+    },
+    "notes": {
+      "title": "My notes",
+      "description": "Your private notes. They are never shared or posted.",
+      "searchLabel": "Search your notes",
+      "emptyTitle": "No notes yet",
+      "emptyText": "While reading, select a verse and choose Add note, or add one for the whole chapter."
+    },
+    "history": {
+      "title": "Reading history",
+      "description": "Chapters you have opened, newest first. Only you can see this.",
+      "emptyTitle": "Nothing opened yet",
+      "emptyText": "Chapters you open while logged in appear here."
+    },
+    "progress": {
+      "title": "Reading progress",
+      "description": "A private record of the chapters you have marked. Opening a chapter does not count as reading it.",
+      "opened": "Opened",
+      "read": "Read",
+      "completed": "Completed",
+      "lastRead": "Last opened",
+      "never": "Not yet",
+      "booksStarted": "Books started",
+      "marked": "{marked} of {total} chapters marked",
+      "ofBible": "Chapters of the Bible marked as read or completed",
+      "byBook": "Books you have started",
+      "emptyTitle": "No books started yet",
+      "emptyText": "Open a chapter, and mark it when you have read it.",
+      "viewChapters": "Chapters of {book}",
+      "legend": "Key",
+      "notOpened": "Not opened",
+      "close": "Close"
+    },
+    "pagination": {
+      "label": "Pages",
+      "previous": "Previous",
+      "next": "Next",
+      "status": "Page {page} of {pages}",
+      "page": "Page {page}"
     }
   }
 }

@@ -1,5 +1,6 @@
 import "server-only";
 import { createServerClient } from "@supabase/ssr";
+import { io } from "next/cache";
 import { cookies } from "next/headers";
 import type { Database } from "./database.types";
 import { applySessionMode } from "./cookies";
@@ -21,6 +22,10 @@ export async function createClient(options: { sessionOnly?: boolean } = {}) {
   const env = getSupabaseEnv();
   if (!env) throw new SupabaseNotConfiguredError();
   const cookieStore = await cookies();
+  // The client reads the clock to check the session. When Next.js prepares a
+  // link in advance, cookies are available but the time is not; wait for the
+  // real request.
+  await io();
   const sessionOnly = options.sessionOnly ?? cookieStore.get(SESSION_MODE_COOKIE)?.value === "browser";
 
   return createServerClient<Database>(env.url, env.key, {

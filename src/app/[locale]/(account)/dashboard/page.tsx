@@ -15,6 +15,8 @@ import type { Metadata } from "next";
 import { getFormatter, getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import { AccountPage, Panel, PanelSkeleton } from "@/components/account/account-ui";
+import { ContinueReadingPanel } from "@/components/bible/continue-reading-panel";
+import { DailyVerse } from "@/components/bible/daily-verse";
 import { UserAvatar } from "@/components/account/user-avatar";
 import { FormAlert } from "@/components/forms/form-alert";
 import { ButtonLink } from "@/components/shared/button-link";
@@ -56,6 +58,7 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/
 
   const quickLinks = [
     { href: socialRoutes.feed, label: t("dashboard.quick.community"), icon: UsersRound },
+    { href: routes.bible, label: t("dashboard.quick.bible"), icon: BookOpen },
     { href: socialRoutes.create, label: t("dashboard.quick.newPost"), icon: PenSquare },
     profile.username
       ? { href: memberProfilePath(profile.username), label: t("dashboard.quick.viewProfile"), icon: UserRound }
@@ -66,7 +69,6 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/
   ];
 
   const upcoming = [
-    { key: "bible", href: routes.bible, icon: BookOpen },
     { key: "grow", href: routes.grow, icon: Sprout },
   ] as const;
 
@@ -163,6 +165,11 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/
             ))}
           </ul>
         </Panel>
+
+        <div className="lg:col-span-2">
+          <DailyVerse />
+        </div>
+        <ContinueReadingPanel userId={user.id} />
 
         <Panel title={t("dashboard.account.title")} className="lg:col-span-3">
           <dl className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
