@@ -14,39 +14,34 @@ export function Hero() {
       aria-labelledby="hero-title"
       className="relative isolate overflow-hidden bg-navy-deep text-white"
     >
-      {/* Full-bleed sky: behind the text on phones, the right side on desktop. */}
-      <Photo
-        id="cross"
-        priority
-        sizes="(min-width: 1024px) 56vw, 100vw"
-        className="absolute inset-x-0 top-0 -z-10 h-[34rem] bg-navy-deep lg:left-auto lg:h-full lg:w-[56%]"
-      />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-grain opacity-50" />
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 top-0 -z-10 h-[34rem] bg-gradient-to-b from-navy-deep/10 via-navy-deep/45 to-navy-deep lg:hidden"
+        className="absolute -top-40 right-[-10%] -z-10 size-[42rem] rounded-full bg-blue/40 blur-3xl"
       />
-      <div
+      <svg
         aria-hidden="true"
-        className="absolute inset-y-0 right-0 -z-10 hidden w-[56%] bg-gradient-to-r from-navy-deep to-transparent to-40% lg:block"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 -z-10 hidden h-64 bg-gradient-to-t from-navy-deep to-transparent lg:block"
-      />
+        viewBox="0 0 800 800"
+        className="absolute -bottom-72 -left-64 -z-10 size-[56rem] text-gold/15"
+        fill="none"
+      >
+        <circle cx="400" cy="400" r="300" stroke="currentColor" />
+        <circle cx="400" cy="400" r="380" stroke="currentColor" />
+      </svg>
 
-      <Container className="flex flex-col justify-end pt-72 sm:pt-80 lg:min-h-[min(52rem,calc(100svh-4.5rem))] lg:pt-24">
-        <div className="max-w-2xl lg:my-auto">
+      <Container className="grid items-center gap-14 pt-14 pb-20 sm:pt-20 lg:grid-cols-12 lg:gap-10 lg:pt-24 lg:pb-28">
+        <div className="lg:col-span-6 xl:col-span-6">
           <Eyebrow tone="light">{t("eyebrow")}</Eyebrow>
           <h1
             id="hero-title"
-            className="mt-6 text-[2.75rem] leading-[1.02] font-extrabold tracking-[-0.035em] sm:text-6xl lg:text-7xl xl:text-[5rem]"
+            className="mt-6 text-[2.6rem] leading-[1.02] font-extrabold tracking-[-0.035em] sm:text-6xl lg:text-[4.1rem] xl:text-[4.6rem]"
           >
             {t("title")}
           </h1>
-          <p className="mt-7 max-w-xl text-lg leading-8 text-white/85 lg:max-w-lg">
+          <p className="mt-7 max-w-xl text-lg leading-8 text-white/75 sm:text-xl sm:leading-9">
             {t("description")}
           </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href={routes.discoverJesus} variant="gold" arrow>
               {t("primaryCta")}
             </ButtonLink>
@@ -54,14 +49,29 @@ export function Hero() {
               {t("secondaryCta")}
             </ButtonLink>
           </div>
+          <p className="mt-10 font-heading text-xs font-semibold tracking-[0.25em] text-white/45 uppercase">
+            {t("pillarsLabel")}
+          </p>
         </div>
 
-        <div className="mt-14 border-t border-white/20 py-8 lg:mt-10">
-          <ScriptureQuote
-            verse="psalm119_105"
-            tone="light"
-            className="sm:flex sm:items-baseline sm:justify-between sm:gap-8 sm:[&_figcaption]:mt-0 sm:[&_figcaption]:shrink-0"
-          />
+        <div className="relative lg:col-span-6 lg:pl-6 xl:pl-10">
+          <div className="relative mx-auto max-w-xl lg:max-w-none">
+            <Photo
+              id="hero"
+              priority
+              sizes="(min-width: 1280px) 600px, (min-width: 1024px) 48vw, 92vw"
+              className="aspect-[4/5] rounded-2xl shadow-2xl ring-1 ring-white/10 sm:aspect-[5/5] lg:aspect-[4/5]"
+            />
+            <Photo
+              id="bibleCoffee"
+              sizes="200px"
+              className="absolute -top-6 -right-3 hidden aspect-square w-36 rounded-2xl border-4 border-navy-deep shadow-xl sm:block lg:-right-6 xl:w-44"
+            />
+            <div className="relative -mt-20 ml-auto w-[92%] rounded-2xl border border-white/10 bg-white/95 p-6 text-ink shadow-2xl backdrop-blur sm:absolute sm:-bottom-8 sm:-left-4 sm:mt-0 sm:w-80 lg:-left-12">
+              <p className="mb-3 text-eyebrow text-slate">{t("scriptureLabel")}</p>
+              <ScriptureQuote verse="psalm119_105" />
+            </div>
+          </div>
         </div>
       </Container>
     </section>

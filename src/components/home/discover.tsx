@@ -1,10 +1,10 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ButtonLink } from "@/components/shared/button-link";
 import { Container } from "@/components/shared/container";
 import { Photo } from "@/components/shared/photo";
 import { Section } from "@/components/shared/section";
-import { Eyebrow } from "@/components/shared/eyebrow";
+import { SectionHeading } from "@/components/shared/section-heading";
 import { Link } from "@/i18n/navigation";
 import { homeQuestions } from "@/lib/discover";
 import { routes } from "@/lib/site";
@@ -13,52 +13,54 @@ export function DiscoverSection() {
   const t = useTranslations("Home.discover");
 
   return (
-    <Section id="discover" aria-labelledby="discover-title" className="bg-gold-soft">
-      <Container className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-        <div className="flex flex-col lg:col-span-5">
-          <Eyebrow className="text-navy">{t("eyebrow")}</Eyebrow>
-          <h2
+    <Section id="discover" tone="white" aria-labelledby="discover-title" className="overflow-hidden">
+      <Container className="grid gap-14 lg:grid-cols-12 lg:gap-16">
+        <div className="lg:col-span-5">
+          <SectionHeading
             id="discover-title"
-            className="mt-4 text-[2.5rem] leading-[1.05] font-extrabold text-navy sm:text-5xl lg:text-6xl"
-          >
-            {t("title")}
-          </h2>
-          <p className="mt-6 text-lg leading-8 text-ink/85">{t("description")}</p>
-          <p className="mt-4 text-base leading-7 text-ink/75">{t("note")}</p>
-          <div className="mt-8">
-            <ButtonLink href={routes.discoverJesus} arrow>
-              {t("cta")}
-            </ButtonLink>
-          </div>
+            eyebrow={t("eyebrow")}
+            title={t("title")}
+            description={t("description")}
+          />
+          <p className="mt-5 text-[0.95rem] leading-7 text-slate">{t("note")}</p>
           <Photo
             id="discover"
             sizes="(min-width: 1024px) 38vw, 92vw"
-            className="mt-10 aspect-[16/10] rounded-2xl lg:aspect-auto lg:min-h-64 lg:flex-1"
+            className="mt-10 aspect-[16/10] rounded-2xl shadow-soft"
           />
         </div>
 
-        <ul className="divide-y divide-navy/20 border-y border-navy/20 lg:col-span-7 lg:flex lg:flex-col">
-          {homeQuestions.map(({ key, anchor }) => (
-            <li key={key} className="lg:flex lg:flex-1 lg:items-center">
-              <Link
-                href={`${routes.discoverJesus}#${anchor}`}
-                className="group flex w-full items-center gap-6 py-7 sm:py-8"
-              >
-                <span className="flex-1">
-                  <span className="block font-heading text-2xl leading-tight font-bold tracking-tight text-navy decoration-navy/40 decoration-2 underline-offset-6 group-hover:underline sm:text-[1.75rem]">
-                    {t(`questions.${key}.question`)}
+        <div className="lg:col-span-7 lg:pt-4">
+          <ol className="divide-y divide-line overflow-hidden rounded-2xl border border-line bg-canvas/60">
+            {homeQuestions.map(({ key, anchor }, i) => (
+              <li key={key}>
+                <Link
+                  href={`${routes.discoverJesus}#${anchor}`}
+                  className="group flex items-start gap-5 p-6 transition-colors hover:bg-white focus-visible:bg-white sm:p-7"
+                >
+                  <span className="mt-1 font-heading text-sm font-bold text-gold tabular-nums">
+                    0{i + 1}
                   </span>
-                  <span className="mt-2 block text-base leading-7 text-ink/80">
-                    {t(`questions.${key}.answer`)}
+                  <span className="flex-1">
+                    <span className="block font-heading text-lg font-bold text-navy sm:text-xl">
+                      {t(`questions.${key}.question`)}
+                    </span>
+                    <span className="mt-1.5 block text-[0.95rem] leading-7 text-slate">
+                      {t(`questions.${key}.answer`)}
+                    </span>
                   </span>
-                </span>
-                <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-navy/30 text-navy transition-colors group-hover:border-navy group-hover:bg-navy group-hover:text-white">
-                  <ArrowRight aria-hidden="true" className="size-5" />
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    className="mt-1 size-5 shrink-0 text-slate transition-[transform,color] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-navy"
+                  />
+                </Link>
+              </li>
+            ))}
+          </ol>
+          <ButtonLink href={routes.discoverJesus} arrow className="mt-8">
+            {t("cta")}
+          </ButtonLink>
+        </div>
       </Container>
     </Section>
   );

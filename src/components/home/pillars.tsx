@@ -3,10 +3,8 @@ import { useTranslations } from "next-intl";
 import { Container } from "@/components/shared/container";
 import { Section } from "@/components/shared/section";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { routes } from "@/lib/site";
-import { PillarTile } from "./pillar-tile";
+import { PillarCard } from "./pillar-card";
 
-/** Icons for the pillar cards on the About page. */
 export const pillars = [
   { key: "connect", icon: Users },
   { key: "grow", icon: Sprout },
@@ -14,18 +12,11 @@ export const pillars = [
   { key: "serve", icon: HandHeart },
 ] as const;
 
-const tiles = [
-  { key: "connect", photo: "group", href: routes.community },
-  { key: "grow", photo: "study", href: routes.grow },
-  { key: "reach", photo: "worship", href: routes.mission },
-  { key: "serve", photo: "serve", href: routes.churches },
-] as const;
-
 export function PillarsSection() {
   const t = useTranslations("Home.pillars");
 
   return (
-    <Section tone="white" aria-labelledby="pillars-title">
+    <Section tone="canvas" aria-labelledby="pillars-title">
       <Container>
         <SectionHeading
           id="pillars-title"
@@ -33,12 +24,12 @@ export function PillarsSection() {
           title={t("title")}
           description={t("description")}
         />
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {tiles.map(({ key, photo, href }) => (
+        <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {pillars.map(({ key, icon }, index) => (
             <li key={key}>
-              <PillarTile
-                href={href}
-                photo={photo}
+              <PillarCard
+                icon={icon}
+                index={index + 1}
                 name={t(`${key}.name`)}
                 title={t(`${key}.title`)}
                 description={t(`${key}.description`)}

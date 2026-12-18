@@ -13,33 +13,36 @@ export function FinalCta() {
       className="relative isolate overflow-hidden bg-navy-deep text-white"
     >
       <Photo
-        id="hero"
-        sizes="(min-width: 1024px) 65vw, 100vw"
-        className="aspect-[16/10] bg-navy-deep lg:absolute lg:inset-y-0 lg:right-0 lg:-z-10 lg:aspect-auto lg:w-[65%]"
+        id="cross"
+        decorative
+        sizes="100vw"
+        className="absolute inset-0 -z-10 bg-navy-deep"
+        imageClassName="opacity-50"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-y-0 right-0 -z-10 hidden w-[65%] bg-gradient-to-r from-navy-deep to-transparent to-45% lg:block"
+        className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-deep/70 via-navy-deep/80 to-navy-deep"
       />
-      <Container className="py-14 sm:py-20 lg:py-40">
-        <div className="max-w-xl lg:max-w-lg">
-          <h2
-            id="final-cta-title"
-            className="text-[2.5rem] leading-[1.05] font-extrabold sm:text-6xl"
-          >
-            {t("title")}
-          </h2>
-          <p className="mt-6 text-lg leading-8 text-white/85">{t("description")}</p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href={routes.discoverJesus} variant="gold" arrow>
-              {t("primaryCta")}
-            </ButtonLink>
-            <ButtonLink href={routes.about} variant="outline-inverse">
-              {t("secondaryCta")}
-            </ButtonLink>
-          </div>
+      <Container className="py-28 text-center sm:py-36">
+        <h2
+          id="final-cta-title"
+          className="mx-auto max-w-3xl text-4xl leading-[1.05] font-extrabold sm:text-6xl"
+        >
+          {t("title")}
+        </h2>
+        <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-white/75 sm:text-xl sm:leading-9">
+          {t("description")}
+        </p>
+        <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
+          <ButtonLink href={routes.discoverJesus} variant="gold" arrow>
+            {t("primaryCta")}
+          </ButtonLink>
+          <ButtonLink href={routes.about} variant="outline-inverse">
+            {t("secondaryCta")}
+          </ButtonLink>
         </div>
       </Container>
+      <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
     </section>
   );
 }
