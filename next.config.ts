@@ -31,6 +31,12 @@ const nextConfig: NextConfig = {
     // Storage); profile photos are limited to 2 MB.
     serverActions: { bodySizeLimit: "13mb" },
   },
+  // Render's free plan (512 MB) runs out of memory during the type-check
+  // step of `next build`. Render sets RENDER=true, so only builds there skip
+  // it; run `npm run typecheck` locally before pushing.
+  typescript: {
+    ignoreBuildErrors: process.env.RENDER === "true",
+  },
   // Phase 3 profile addresses moved to /profile/<username>.
   async redirects() {
     return [
