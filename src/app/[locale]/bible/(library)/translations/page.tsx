@@ -5,7 +5,7 @@ import { SocialPageHeader } from "@/components/social/page-header";
 import { getLanguageName } from "@/lib/bible/languages";
 import { bibleRoutes } from "@/lib/bible/paths";
 import { passagePath } from "@/lib/bible/reference";
-import { activeTranslations } from "@/lib/bible/translations";
+import { activeTranslations, plannedTranslationLanguages } from "@/lib/bible/translations";
 import type { AppLocale } from "@/i18n/routing";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -63,6 +63,13 @@ export default async function TranslationsPage({ params }: PageProps<"/[locale]/
           {t("moreTitle")}
         </h2>
         <p className="mt-2 max-w-2xl leading-7 text-slate">{t("moreText")}</p>
+        <p className="mt-3 max-w-2xl leading-7 text-slate">
+          {t("planned", {
+            languages: new Intl.ListFormat(locale, { type: "conjunction" }).format(
+              plannedTranslationLanguages.map((code) => getLanguageName(code, locale)),
+            ),
+          })}
+        </p>
       </section>
     </>
   );

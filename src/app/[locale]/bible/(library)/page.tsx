@@ -5,7 +5,9 @@ import { Suspense } from "react";
 import { PanelSkeleton } from "@/components/account/account-ui";
 import { BibleLink, TranslationSelect } from "@/components/bible/bible-link";
 import { BibleSearchForm } from "@/components/bible/bible-search-form";
+import { FeaturedCollections, FeaturedPassages, PopularBooks, PopularPassages } from "@/components/bible/curated-sections";
 import { DailyVerse } from "@/components/bible/daily-verse";
+import { ContinueOnDevice, FavoriteBooks, RecentOnDevice } from "@/components/bible/device-library";
 import { ButtonLink } from "@/components/shared/button-link";
 import { RelativeTime } from "@/components/social/relative-time";
 import { Link } from "@/i18n/navigation";
@@ -47,6 +49,7 @@ async function ContinueReading() {
   const user = await getSessionUser();
   const history = user ? await getHistory(user.id, 1, 1) : null;
   const last = history?.items[0];
+  if (!user) return <ContinueOnDevice fallback={<StartReading />} />;
   if (!last) return <StartReading />;
   const [t, tBooks] = await Promise.all([getTranslations("Bible.home"), getTranslations("BibleBooks")]);
   const reference = referenceLabel(tBooks, last.book, last.chapter);
@@ -74,20 +77,23 @@ async function PersonalStudy() {
   ]);
   if (!user) {
     return (
-      <section aria-labelledby="bible-account" className={panel}>
-        <h2 id="bible-account" className="font-heading text-lg font-bold text-navy">
-          {t("guestTitle")}
-        </h2>
-        <p className="mt-1.5 max-w-2xl leading-7 text-slate">{t("guestText")}</p>
-        <div className="mt-4 flex flex-wrap gap-2">
-          <ButtonLink href={authRoutes.register} size="default">
-            {t("guestRegister")}
-          </ButtonLink>
-          <ButtonLink href={`${authRoutes.login}?next=${bibleRoutes.home}`} size="default" variant="outline">
-            {t("guestLogin")}
-          </ButtonLink>
-        </div>
-      </section>
+      <div className="space-y-6">
+        <RecentOnDevice />
+        <section aria-labelledby="bible-account" className={panel}>
+          <h2 id="bible-account" className="font-heading text-lg font-bold text-navy">
+            {t("guestTitle")}
+          </h2>
+          <p className="mt-1.5 max-w-2xl leading-7 text-slate">{t("guestText")}</p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <ButtonLink href={authRoutes.register} size="default">
+              {t("guestRegister")}
+            </ButtonLink>
+            <ButtonLink href={`${authRoutes.login}?next=${bibleRoutes.home}`} size="default" variant="outline">
+              {t("guestLogin")}
+            </ButtonLink>
+          </div>
+        </section>
+      </div>
     );
   }
 
@@ -160,7 +166,7 @@ export default async function BibleHomePage() {
     getTranslations("BibleBooks"),
   ]);
   return (
-    <div className="space-y-6">
+    <div className="space-y-8">
       <header>
         <p className="text-eyebrow text-blue">{t("eyebrow")}</p>
         <h1 className="mt-2 text-3xl font-extrabold text-navy sm:text-4xl">{t("title")}</h1>
@@ -172,6 +178,7 @@ export default async function BibleHomePage() {
         <ContinueReading />
       </Suspense>
       <DailyVerse />
+      <PopularBooks />
 
       <div className="grid gap-4 md:grid-cols-2">
         {(["old", "new"] as const).map((testament) => {
@@ -201,6 +208,11 @@ export default async function BibleHomePage() {
         })}
       </div>
 
+      <FeaturedPassages />
+      <PopularPassages />
+      <FeaturedCollections />
+
+      <FavoriteBooks />
       <Suspense fallback={<PanelSkeleton />}>
         <PersonalStudy />
       </Suspense>

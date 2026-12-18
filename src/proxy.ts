@@ -1,6 +1,7 @@
 import createMiddleware from "next-intl/middleware";
 import { NextResponse, type NextRequest } from "next/server";
 import { routing } from "./i18n/routing";
+import { checkBiblePath } from "./lib/bible/address";
 import { isGuestOnlyPath, isProtectedPath } from "./lib/auth/redirects";
 import { updateSession } from "./lib/supabase/proxy";
 import { accountRoutes, authRoutes } from "./lib/site";
@@ -14,10 +15,19 @@ const localePrefix = new RegExp(`^/(${routing.locales.join("|")})(?=/|$)`);
  * 3. Optimistic route guard: signed-out visitors are sent to /login from the
  *    account area, and signed-in users skip the login and sign-up pages.
  *    Pages and Server Actions still check the session themselves.
+ * 4. Bible addresses: a book or chapter that does not exist gets a real 404,
+ *    and the default translation's long address leads to the short one. The
+ *    page cannot do this itself, because its shell is sent with status 200.
  */
 export default async function proxy(request: NextRequest) {
   const response = handleI18nRouting(request);
   if (response.headers.has("location")) return response;
+
+  const localeInPath = request.nextUrl.pathname.match(localePrefix)?.[0] ?? "";
+  const bible = checkBiblePath(request.nextUrl.pathname.slice(localeInPath.length));
+  if (bible?.redirect) {
+    return NextResponse.redirect(new URL(`${localeInPath}${bible.redirect}${request.nextUrl.search}`, request.url));
+  }
 
   const { userId } = await updateSession(request, response);
 
@@ -32,7 +42,12 @@ export default async function proxy(request: NextRequest) {
   } else if (userId && isGuestOnlyPath(path)) {
     target = new URL(`${prefix}${accountRoutes.dashboard}`, request.url);
   }
-  if (!target) return response;
+  if (!target) {
+    if (!bible?.missing) return response;
+    // The catch-all page for unknown addresses, which answers with a real 404.
+    const missing = new URL(`${localeInPath || `/${routing.defaultLocale}`}/missing-passage`, request.url);
+    return NextResponse.rewrite(missing, { headers: response.headers });
+  }
 
   const redirect = NextResponse.redirect(target);
   for (const cookie of response.cookies.getAll()) redirect.cookies.set(cookie);

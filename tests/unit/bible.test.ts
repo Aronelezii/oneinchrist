@@ -168,7 +168,8 @@ describe("references", () => {
   it("formats, links and encodes", () => {
     expect(formatReference("John", 3, 16)).toBe("John 3:16");
     expect(formatReference("Psalm", 23, 1, 6)).toBe("Psalm 23:1–6");
-    expect(passagePath("web", "1JN", 4, 8)).toBe("/bible/web/1-john/4#v8");
+    expect(passagePath("web", "1JN", 4, 8)).toBe("/bible/1-john/4#v8");
+    expect(passagePath("other", "1JN", 4, 8)).toBe("/bible/other/1-john/4#v8");
     expect(encodePassage("PSA", 23, 1, 6)).toBe("PSA.23.1-6");
     expect(decodePassage("PSA.23.1-6")).toEqual({ book: "PSA", chapter: 23, verse: 1, endVerse: 6 });
     for (const bad of ["PSA.23.9", "XXX.1.1", "JHN.3", null, ["JHN.3.16"]]) expect(decodePassage(bad)).toBeNull();

@@ -4,6 +4,7 @@ export const bibleRoutes = {
   books: "/bible/books",
   oldTestament: "/bible/old-testament",
   newTestament: "/bible/new-testament",
+  collections: "/bible/collections",
   search: "/bible/search",
   translations: "/bible/translations",
   bookmarks: "/bible/bookmarks",
@@ -26,6 +27,7 @@ export const publicBibleRoutes = [
   bibleRoutes.books,
   bibleRoutes.oldTestament,
   bibleRoutes.newTestament,
+  bibleRoutes.collections,
   bibleRoutes.search,
   bibleRoutes.translations,
 ] as const;

@@ -14,6 +14,7 @@ export type PageKey =
   | "bibleOldTestament"
   | "bibleNewTestament"
   | "bibleSearch"
+  | "bibleCollections"
   | "bibleTranslations"
   | "grow"
   | "churches"

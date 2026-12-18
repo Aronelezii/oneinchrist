@@ -1,8 +1,8 @@
-# One in Christ — Phase 5
+# One in Christ — Phase 6
 
 **One Gospel. One Community. One Mission.**
 
-The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. **Phase 5 adds the Bible reading platform:** the whole Bible in a licensed translation, navigation by book and chapter, search, a comfortable reader, private highlights, bookmarks and notes, reading history and progress, a verse of the day, and sharing to the community. Groups, messaging, prayer requests, video and live streams are not built yet.
+The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. **Phase 5 adds the Bible reading platform:** the whole Bible in a licensed translation, navigation by book and chapter, search, a comfortable reader, private highlights, bookmarks and notes, reading history and progress, a verse of the day, and sharing to the community. **Phase 6 extends the Bible section:** short addresses for every book and chapter, popular books and passages, Scripture collections, search suggestions, a scroll indicator in the reader, and recent chapters and favourite books kept in the browser. Groups, messaging, prayer requests, video and live streams are not built yet.
 
 ## Tech stack
 
@@ -57,8 +57,10 @@ npm run check:links -- http://localhost:3000
 | `/profile/<username>` and `/followers`, `/following` | A member’s profile, posts and follow lists, shown only as their privacy settings allow (never their email) |
 | `/admin/moderation` | Reports queue, appeals and action history, for moderators and administrators only |
 | `/bible` | Bible home: continue reading, verse of the day, all books, search, your study, translation choice |
-| `/bible/<translation>/<book>/<chapter>` | The reader, for example `/bible/web/john/3#v16`. Public |
-| `/bible/<translation>/<book>` | Chapters of a book |
+| `/bible/<book>/<chapter>` | The reader in the default translation, for example `/bible/john/3#v16`. Public |
+| `/bible/<translation>/<book>/<chapter>` | The same in any other translation. For the default one (`/bible/web/john/3`) it redirects to the short address |
+| `/bible/collections` | Verses by theme. Public |
+| `/bible/<book>` | Chapters of a book |
 | `/bible/books`, `/bible/old-testament`, `/bible/new-testament` | The 66 books, in order and grouped |
 | `/bible/search` | Search by word, phrase, reference or book name |
 | `/bible/translations` | Translations with license, source and credit line |
@@ -120,7 +122,7 @@ src/
       page.tsx                Home
       discover-jesus/         Introductory Gospel guide
       bible/(library)/        Bible home, books, search, translations, personal study pages
-      bible/[translation]/    Book and chapter pages (the reader)
+      bible/[...passage]/     Book and chapter pages (the reader)
       community/              Social network
       grow/  churches/        Planned-feature preview pages
       about/  mission/  statement-of-faith/  contact/
@@ -295,6 +297,9 @@ The interface language and the Bible translation are separate settings.
 - **Search.** An in-memory index is built on the first search in each server process. It matches whole words and word beginnings (`love` finds “loved”), all words in any order, or an exact phrase in quotation marks; references and book names are recognised. It is plain text matching, with no synonyms or AI. Results come 20 to a page.
 - **Verse of the day.** `src/lib/bible/daily-verses.ts` lists 144 passages. The date in `DAILY_VERSE_TIMEZONE` picks one, so everyone sees the same verse. The words always come from the translation itself; if a passage is unavailable the next one is used.
 - **History and progress.** Opening a chapter is recorded as *opened* and nothing more. *Read* and *completed* are only ever set by the member, and can be undone. There are no rankings or streaks.
+- **Curated content.** `src/lib/bible/curated.ts` lists the popular books and passages, the featured passages and the collections. They are editorial choices, not usage statistics, and hold references only: the words come from the translation.
+- **On this device.** Favourite books, and recent chapters for visitors who are not logged in, are kept in the browser (`oic-bible-library`) and never sent to the server. `src/lib/bible/device.ts` defines the shape and is the place to start when favourites move into accounts.
+- **Planned languages.** Albanian and Swedish are listed as not available yet in the translation selector (`plannedTranslationLanguages`). Add a cleared translation as described above and remove the language there.
 - **Reading settings** (text size, line spacing, width, theme, translation) are kept in the browser, and in the account for signed-in members.
 - **Sharing.** A verse can be copied, shared or put into a new community post, always with its reference, translation and credit. The post form is only filled in; nothing is published until the member posts it. Notes, highlights, bookmarks and history have no sharing feature at all.
 
@@ -336,7 +341,7 @@ Deleting an account permanently removes the account, profile, settings, roles, n
 `npm test` runs:
 
 - **Database policy tests** (`tests/db`). They apply the real migrations to Postgres running in-process (PGlite), with a small stub of Supabase’s `auth` and `storage` schemas and roles (`supabase/tests/supabase-stub.sql`). `tests/db/bible.test.ts` covers the Bible tables: every private table against other members, administrators and visitors; forged owners; invalid references; completion times; note search; and that the seeded books and translations equal the app’s. They act as anonymous, signed-in and staff users and check that RLS, column grants, the sign-up trigger, role rules, profile visibility, Storage policies and cascade deletion behave as intended, including that forbidden actions fail. `tests/db/social.test.ts` covers the community: post visibility for visitors, members, followers and blocked members; likes, comments and replies; follows; private bookmarks; hashtags and search; notification rules; blocking and muting; reports, moderation, audit records, restrictions and appeals; rate limits; post-photo Storage policies; and attempts to act as another user or grant yourself a role.
-- **Unit tests** (`tests/unit`): safe redirects, route protection, every validation schema (and that the reserved usernames, languages and interests match the database), image type detection and auth error mapping. `tests/unit/social.test.ts` checks that community categories, visibilities, report reasons, moderation actions and length limits match the database, plus post, comment and report validation and the safe text tokenizer. `tests/unit/bible.test.ts` checks the 66 books and every chapter and verse of the bundled text, reference parsing, verse numbering, search, the verse of the day, the translation registry, and that every Scripture quotation on the site matches the WEB text.
+- **Unit tests** (`tests/unit`): safe redirects, route protection, every validation schema (and that the reserved usernames, languages and interests match the database), image type detection and auth error mapping. `tests/unit/social.test.ts` checks that community categories, visibilities, report reasons, moderation actions and length limits match the database, plus post, comment and report validation and the safe text tokenizer. `tests/unit/bible-pages.test.ts` checks the address of every chapter, the curated passages, search suggestions and what the browser remembers. `tests/unit/bible.test.ts` checks the 66 books and every chapter and verse of the bundled text, reference parsing, verse numbering, search, the verse of the day, the translation registry, and that every Scripture quotation on the site matches the WEB text.
 
 Not covered by automated tests: flows that need a live Supabase project (sending and following real emails, sign-in, cookies across requests, real Storage uploads and account deletion) and the signed-in community screens in a browser (posting with photos, liking, commenting, notifications, moderation). Test these against a staging project before launch.
 
@@ -350,7 +355,7 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 
 **Render.** `render.yaml` is a Render Blueprint for a Node web service (`npm ci && npm run build`, then `npm start`). In the Render dashboard choose **New → Blueprint**, select the GitHub repository and fill in the environment variables it asks for. Set `NEXT_PUBLIC_SITE_URL` to the service address (for example `https://oneinchrist.onrender.com`). Without Supabase variables the public site works, and account and community pages say they are not connected yet. After adding a custom domain, update `NEXT_PUBLIC_SITE_URL` and the Supabase redirect URLs, then redeploy.
 
-## Not yet implemented (by design, up to Phase 5)
+## Not yet implemented (by design, up to Phase 6)
 
 - Messaging, groups, video, prayer requests and live streams.
 - Email notifications. Notifications are in-app only; the email preferences are saved for later.

@@ -1,21 +1,9 @@
 import "server-only";
-import type { BookId } from "./books";
 import { dailyVerseRefs } from "./daily-verses";
-import { getPassageText } from "./provider";
-import { decodePassage } from "./reference";
-import { activeTranslations, getTranslation, type Translation } from "./translations";
-import { fromReference } from "./versification";
+import { getQuotation, type Quotation } from "./quote";
 
-export type DailyVerse = {
-  translation: Translation;
-  book: BookId;
-  chapter: number;
-  verse: number;
-  endVerse: number | null;
-  text: string;
-  /** The date it belongs to, YYYY-MM-DD in the configured time zone. */
-  date: string;
-};
+/** A quotation and the date it belongs to, YYYY-MM-DD in the configured time zone. */
+export type DailyVerse = Quotation & { date: string };
 
 /** The day changes at midnight in this time zone, for every visitor. */
 export function dailyVerseTimeZone() {
@@ -47,24 +35,10 @@ export function dateIn(timeZone: string, now: Date) {
 export function getDailyVerse(date: string, translationId?: string): DailyVerse | null {
   const day = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
   if (!Number.isFinite(day)) return null;
-  const preferred = getTranslation(translationId);
-  const candidates = [...new Set([...(preferred ? [preferred] : []), ...activeTranslations])].filter(
-    (t) => t.permissions.share,
-  );
   const count = dailyVerseRefs.length;
   for (let i = 0; i < count; i++) {
-    const ref = decodePassage(dailyVerseRefs[(((day + i) % count) + count) % count]);
-    if (!ref) continue;
-    for (const translation of candidates) {
-      try {
-        const start = fromReference(translation.versification, ref.book, ref);
-        const endVerse = ref.endVerse ? start.verse + (ref.endVerse - ref.verse) : null;
-        const text = getPassageText(translation, ref.book, start.chapter, start.verse, endVerse);
-        if (text) return { translation, book: ref.book, ...start, endVerse, text, date };
-      } catch {
-        // Source unavailable: try the next translation or passage.
-      }
-    }
+    const quotation = getQuotation(dailyVerseRefs[(((day + i) % count) + count) % count], translationId);
+    if (quotation) return { ...quotation, date };
   }
   return null;
 }

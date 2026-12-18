@@ -1,6 +1,6 @@
 "use client";
 
-import { Bookmark, BookOpen, MessageSquarePlus, Share2 } from "lucide-react";
+import { Bookmark, BookOpen, Copy, MessageSquarePlus, Share2 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -11,7 +11,7 @@ import { referenceLabel } from "@/lib/bible/labels";
 import { passagePath } from "@/lib/bible/reference";
 import { authRoutes } from "@/lib/site";
 import { cn } from "@/lib/utils";
-import { createVersePostPath, shareVerse } from "./share";
+import { createVersePostPath, shareText, shareVerse } from "./share";
 
 export function DailyVerseActions({
   translation,
@@ -63,12 +63,20 @@ export function DailyVerseActions({
     setPending(false);
   }
 
+  const quoted = { reference: referenceLabel(tBooks, book, chapter, verse, endVerse), text, abbreviation, attribution };
+
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(shareText(quoted));
+      setMessage(t("messages.copiedText"));
+    } catch {
+      setMessage(t("messages.copyFailed"));
+    }
+  }
+
   async function share() {
     const result = await shareVerse({
-      reference: referenceLabel(tBooks, book, chapter, verse, endVerse),
-      text,
-      abbreviation,
-      attribution,
+      ...quoted,
       url: `${window.location.origin}${getPathname({ href, locale })}`,
     });
     if (result !== "shared") setMessage(t(result === "copied" ? "messages.copiedLink" : "messages.copyFailed"));
@@ -84,6 +92,10 @@ export function DailyVerseActions({
         <Button variant="outline" onClick={bookmark} disabled={pending} aria-pressed={signedIn ? saved : undefined}>
           <Bookmark aria-hidden="true" className={cn(saved && "fill-current")} />
           {t(saved ? "daily.bookmarked" : "daily.bookmark")}
+        </Button>
+        <Button variant="outline" onClick={copy}>
+          <Copy aria-hidden="true" />
+          {t("daily.copy")}
         </Button>
         <Button variant="outline" onClick={share}>
           <Share2 aria-hidden="true" />

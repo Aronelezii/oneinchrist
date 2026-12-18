@@ -24,11 +24,13 @@ import { passagePath } from "@/lib/bible/reference";
 import type { BibleErrorKey, ChapterBlock, ChapterUserData, NoteView, TranslationInfo } from "@/lib/bible/types";
 import { authRoutes } from "@/lib/site";
 import { cn } from "@/lib/utils";
+import { rememberChapter } from "./device-library";
 import { NoteDialog, type NoteText } from "./note-dialog";
 import { PassagePicker } from "./passage-picker";
 import { storePreferences, useReaderPreferences } from "./preferences";
 import { PreferencesScript } from "./preferences-script";
 import { ReaderSettings } from "./reader-settings";
+import { ReadingProgress } from "./reading-progress";
 import { createVersePostPath, shareText, shareVerse } from "./share";
 import { VerseMenu } from "./verse-menu";
 
@@ -86,6 +88,7 @@ export function Reader({
   const locale = useLocale();
   const router = useRouter();
   const settingsId = useId();
+  const textRef = useRef<HTMLDivElement>(null);
   const preferences = useReaderPreferences();
 
   const [account, setAccount] = useState<"loading" | "guest" | "member">("loading");
@@ -114,6 +117,8 @@ export function Reader({
   function onUserData(data: ChapterUserData | null) {
     if (!data) {
       setAccount("guest");
+      // Visitors keep their place in this browser only.
+      rememberChapter(translation.id, book, chapter);
       return;
     }
     setAccount("member");
@@ -388,13 +393,14 @@ export function Reader({
             savedToAccount={account === "member"}
           />
         )}
+        <ReadingProgress target={textRef} />
       </div>
 
       <article className="bible-page px-5 pt-10 pb-16 sm:px-8 sm:pt-14">
         <h1 className="text-3xl font-extrabold text-(--reader-strong) sm:text-4xl">{title}</h1>
         <p className="mt-2 text-sm text-(--reader-muted)">{translation.name}</p>
 
-        <div lang={translation.languageCode} className="bible-text mt-8">
+        <div ref={textRef} lang={translation.languageCode} className="bible-text mt-8">
           {blocks.map((block, i) => {
             if ("t" in block) {
               return (

@@ -1,4 +1,4 @@
-import { ArrowRight, SearchX } from "lucide-react";
+import { ArrowRight, CloudOff, SearchX } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
@@ -59,6 +59,25 @@ async function Tips() {
   );
 }
 
+async function SearchFailed() {
+  const t = await getTranslations("Bible.lists");
+  return (
+    <EmptyState icon={CloudOff} tone="error" title={t("failedTitle")}>
+      {t("failedText")}
+    </EmptyState>
+  );
+}
+
+/** Reading the text can only fail if its files are missing or damaged. */
+function attempt<T>(run: () => T): { value: T } | null {
+  try {
+    return { value: run() };
+  } catch (error) {
+    console.error("Bible search failed", error);
+    return null;
+  }
+}
+
 async function Results({ searchParams }: { searchParams: Search }) {
   const [params, t, tBooks, preferences] = await Promise.all([
     searchParams,
@@ -83,7 +102,7 @@ async function Results({ searchParams }: { searchParams: Search }) {
     const endVerse = reference.endVerse && at.verse ? at.verse + reference.endVerse - reference.verse! : null;
     const body =
       at.chapter && at.verse && translation.permissions.searchSnippets
-        ? getPassageText(translation, book, at.chapter, at.verse, endVerse)
+        ? attempt(() => getPassageText(translation, book, at.chapter!, at.verse!, endVerse))?.value
         : null;
     passage = (
       <section aria-labelledby="search-passage" className="rounded-2xl border border-line border-t-[3px] border-t-gold bg-white p-6 shadow-soft">
@@ -104,7 +123,9 @@ async function Results({ searchParams }: { searchParams: Search }) {
 
   if (!query) return passage ?? <EmptyState icon={SearchX} title={t("tooShort")} />;
 
-  const result = searchScripture(translation, query, { testament: scope }, pageParam(params.page));
+  const search = attempt(() => searchScripture(translation, query, { testament: scope }, pageParam(params.page)));
+  if (!search) return <SearchFailed />;
+  const result = search.value;
   const scopes = [null, "old", "new"] as const;
   return (
     <div className="space-y-5">

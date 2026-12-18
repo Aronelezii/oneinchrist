@@ -1,50 +1,15 @@
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
-import { TranslationUnavailable } from "@/components/bible/translation-unavailable";
 import { Container } from "@/components/shared/container";
 import { Link } from "@/i18n/navigation";
-import type { AppLocale } from "@/i18n/routing";
-import { books, getBook, getBookBySlug, type BibleBook } from "@/lib/bible/books";
+import { books, type BibleBook } from "@/lib/bible/books";
 import { bookLabel } from "@/lib/bible/labels";
 import { bibleRoutes } from "@/lib/bible/paths";
 import { passagePath } from "@/lib/bible/reference";
-import { defaultTranslationId, getTranslation } from "@/lib/bible/translations";
-import { buildPassageMetadata } from "@/lib/metadata";
+import type { Translation } from "@/lib/bible/translations";
+import { FavoriteBookButton } from "./device-library";
 
-type Props = PageProps<"/[locale]/bible/[translation]/[book]">;
-
-/** The address decides between a page, a redirect and a real 404, so wait for it. */
-export const instant = false;
-
-/** A sample; the other books are rendered on their first visit. */
-export function generateStaticParams() {
-  return [{ translation: defaultTranslationId, book: getBook("JHN").slug }];
-}
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale, translation: id, book: slug } = await params;
-  const book = getBookBySlug(slug);
-  const translation = getTranslation(id);
-  if (!book) return {};
-  if (!translation) return { robots: { index: false } };
-  const [t, tBooks] = await Promise.all([getTranslations("Bible.passage"), getTranslations("BibleBooks")]);
-  const name = bookLabel(tBooks, book.id);
-  return buildPassageMetadata({
-    locale: locale as AppLocale,
-    href: passagePath(translation.id, book.id),
-    title: t("bookMetaTitle", { book: name, abbreviation: translation.abbreviation }),
-    description: t("bookMetaDescription", { book: name, translation: translation.name }),
-  });
-}
-
-export default async function BookPage({ params }: Props) {
-  const { translation: id, book: slug } = await params;
-  const book = getBookBySlug(slug);
-  if (!book) notFound();
-  const translation = getTranslation(id);
-  if (!translation) return <TranslationUnavailable book={book.id} />;
-
+/** A book's chapters, with the books before and after it. */
+export async function BookView({ translation, book }: { translation: Translation; book: BibleBook }) {
   const [t, tBooks, tNav] = await Promise.all([
     getTranslations("Bible.books"),
     getTranslations("BibleBooks"),
@@ -73,7 +38,10 @@ export default async function BookPage({ params }: Props) {
             {tNav(testament)}
           </Link>
         </p>
-        <h1 className="mt-3 text-3xl font-extrabold text-navy sm:text-4xl">{name}</h1>
+        <div className="mt-3 flex items-start justify-between gap-4">
+          <h1 className="text-3xl font-extrabold text-navy sm:text-4xl">{name}</h1>
+          <FavoriteBookButton book={book.id} />
+        </div>
         <p className="mt-2 text-slate">
           {translation.name} · {t("chapters", { count: book.chapters })}
         </p>

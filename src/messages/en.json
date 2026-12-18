@@ -221,6 +221,10 @@
       "bibleProgress": {
         "title": "Bible reading progress",
         "description": "Chapters you have marked as read or completed."
+      },
+      "bibleCollections": {
+        "title": "Scripture collections",
+        "description": "Bible verses on hope, peace, forgiveness, courage, love and prayer."
       }
     }
   },
@@ -1080,7 +1084,7 @@
         },
         {
           "title": "6. Cookies",
-          "body": "We use strictly necessary cookies only: one to remember your language (NEXT_LOCALE), secure session cookies that keep you signed in, a cookie that records whether you chose to stay signed in, and a short-lived cookie that remembers which address a verification email was sent to. None are used for tracking or advertising."
+          "body": "We use strictly necessary cookies only: one to remember your language (NEXT_LOCALE), secure session cookies that keep you signed in, a cookie that records whether you chose to stay signed in, and a short-lived cookie that remembers which address a verification email was sent to. None are used for tracking or advertising. Your Bible reading settings, your favourite Bible books and, if you are not logged in, the last chapters you opened are kept in your browser’s own storage. The chapters and favourites are never sent to us; you can clear them on the Bible page or by clearing this site’s data in your browser."
         },
         {
           "title": "7. Retention and deletion",
@@ -2592,6 +2596,7 @@
       "oldTestament": "Old Testament",
       "newTestament": "New Testament",
       "books": "All books",
+      "collections": "Collections",
       "search": "Search Scripture",
       "bookmarks": "Bookmarks",
       "highlights": "Highlights",
@@ -2609,7 +2614,8 @@
       "choose": "{reference}. Choose another passage",
       "translation": "Bible translation",
       "settings": "Reading settings",
-      "home": "Bible home"
+      "home": "Bible home",
+      "planned": "{language} (not available yet)"
     },
     "picker": {
       "title": "Go to a passage",
@@ -2746,7 +2752,8 @@
       "bookmarked": "Bookmarked",
       "share": "Share",
       "post": "Post",
-      "open": "Read in context"
+      "open": "Read full chapter",
+      "copy": "Copy"
     },
     "errors": {
       "notConfigured": "Accounts are not available on this site yet.",
@@ -2760,6 +2767,27 @@
       "notFound": "That item no longer exists.",
       "rateLimited": "Too many changes at once. Wait a minute and try again.",
       "generic": "That could not be saved. Please try again."
+    },
+    "suggestions": {
+      "label": "Suggested passages",
+      "passage": "Go to passage",
+      "chapters": "{count, plural, one {# chapter} other {# chapters}}"
+    },
+    "library": {
+      "continue": "Continue reading",
+      "continueAt": "You last opened {reference} on this device.",
+      "recent": "Recently opened",
+      "clear": "Clear",
+      "onDevice": "Kept on this device only.",
+      "favorites": "Favourite books",
+      "favoritesEmpty": "Open a book and choose “Favourite” to keep it here.",
+      "favorite": "Favourite"
+    },
+    "failure": {
+      "title": "This page could not be loaded",
+      "text": "Something went wrong on our side. Please try again in a moment.",
+      "retry": "Try again",
+      "home": "Bible home"
     }
   },
   "Bible": {
@@ -2880,7 +2908,8 @@
       "source": "Source",
       "read": "Read the {abbreviation}",
       "moreTitle": "Why not more translations?",
-      "moreText": "Most modern translations are protected by copyright. We add one only after its publisher has given permission or we have checked that its license allows it. The language of this site and the translation you read are separate choices."
+      "moreText": "Most modern translations are protected by copyright. We add one only after its publisher has given permission or we have checked that its license allows it. The language of this site and the translation you read are separate choices.",
+      "planned": "We hope to add Bibles in {languages} next, once we have permission to publish one."
     },
     "lists": {
       "filterBook": "Book",
@@ -2944,6 +2973,37 @@
       "next": "Next",
       "status": "Page {page} of {pages}",
       "page": "Page {page}"
+    },
+    "popular": {
+      "books": "Popular books",
+      "featured": "Featured passages",
+      "passages": "Popular passages",
+      "reference": "{reference} ({abbreviation})",
+      "items": {
+        "creation": "The creation",
+        "tenCommandments": "The Ten Commandments",
+        "shepherd": "The Lord is my shepherd",
+        "sermon": "The Sermon on the Mount",
+        "lordsPrayer": "The Lord’s Prayer",
+        "birth": "The birth of Jesus",
+        "prodigal": "The lost son",
+        "love": "What love is",
+        "fruit": "The fruit of the Spirit"
+      }
+    },
+    "collections": {
+      "title": "Scripture collections",
+      "description": "A few verses on one theme, to read slowly.",
+      "themes": "Themes",
+      "count": "{count, plural, one {# passage} other {# passages}}",
+      "items": {
+        "hope": "Hope",
+        "peace": "Peace",
+        "forgiveness": "Forgiveness",
+        "courage": "Courage",
+        "love": "God’s love",
+        "prayer": "Prayer"
+      }
     }
   }
 }

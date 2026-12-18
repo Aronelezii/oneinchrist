@@ -1,5 +1,5 @@
 import { books, getBook, verseCount, type BookId } from "./books";
-import { findTranslationByAbbreviation } from "./translations";
+import { defaultTranslationId, findTranslationByAbbreviation } from "./translations";
 import { isLocalOnlyVerse } from "./versification";
 
 export type Reference = {
@@ -146,9 +146,9 @@ export function formatReference(
   return `${bookName} ${chapter}:${verse}${endVerse && endVerse > verse ? `–${endVerse}` : ""}`;
 }
 
-/** Address of a passage in the reader. */
+/** Address of a passage in the reader. The default translation is left out: /bible/john/3. */
 export function passagePath(translation: string, book: BookId, chapter?: number | null, verse?: number | null) {
-  const base = `/bible/${translation}/${getBook(book).slug}`;
+  const base = `/bible/${translation === defaultTranslationId ? "" : `${translation}/`}${getBook(book).slug}`;
   if (!chapter) return base;
   return `${base}/${chapter}${verse ? `#v${verse}` : ""}`;
 }

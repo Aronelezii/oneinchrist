@@ -50,6 +50,9 @@ export const translations: readonly Translation[] = [
 
 export const defaultTranslationId = "web";
 
+/** Languages we want a Bible in but have no cleared translation for yet. */
+export const plannedTranslationLanguages = ["sq", "sv"] as const;
+
 export const activeTranslations = translations.filter((t) => t.status === "active");
 
 /** An available translation, or null. Never returns an uncleared one. */

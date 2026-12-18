@@ -49,7 +49,7 @@ describe("route classification", () => {
     for (const path of ["/bible/notes", "/bible/highlights", "/bible/bookmarks", "/bible/history", "/bible/progress"]) {
       expect(isProtectedPath(path)).toBe(true);
     }
-    for (const path of ["/bible", "/bible/books", "/bible/search", "/bible/web/john/3", "/bible/translations"]) {
+    for (const path of ["/bible", "/bible/books", "/bible/search", "/bible/john", "/bible/john/3", "/bible/web/john/3", "/bible/translations"]) {
       expect(isProtectedPath(path)).toBe(false);
     }
   });

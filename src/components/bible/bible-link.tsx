@@ -1,13 +1,14 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, type ComponentProps } from "react";
 import { Link } from "@/i18n/navigation";
 import type { BookId } from "@/lib/bible/books";
 import { savePreferencesAction } from "@/lib/bible/actions";
+import { getLanguageName } from "@/lib/bible/languages";
 import { passagePath } from "@/lib/bible/reference";
 import type { ReaderPreferences } from "@/lib/bible/constants";
-import { activeTranslations } from "@/lib/bible/translations";
+import { activeTranslations, plannedTranslationLanguages } from "@/lib/bible/translations";
 import { storePreferences, useReaderPreferences } from "./preferences";
 
 /** Link to a book or chapter in the reader's preferred translation. */
@@ -20,7 +21,7 @@ export function BibleLink({
   return <Link href={passagePath(translation, book, chapter)} {...props} />;
 }
 
-/** Choose the translation used when opening books. */
+/** Choose the translation used when opening books, grouped by language. */
 export function TranslationSelect({
   id,
   signedIn,
@@ -32,7 +33,9 @@ export function TranslationSelect({
   saved: ReaderPreferences | null;
 }) {
   const t = useTranslations("BibleReader.bar");
+  const locale = useLocale();
   const preferences = useReaderPreferences();
+  const languages = [...new Set(activeTranslations.map((item) => item.languageCode))];
   useEffect(() => {
     if (saved) storePreferences(saved);
   }, [saved]);
@@ -48,11 +51,24 @@ export function TranslationSelect({
       }}
       className="h-11 w-full rounded-xl border border-input bg-white px-4 text-[0.95rem] text-ink outline-none focus-visible:border-blue focus-visible:ring-3 focus-visible:ring-blue/20"
     >
-      {activeTranslations.map((item) => (
-        <option key={item.id} value={item.id}>
-          {item.name} ({item.abbreviation})
-        </option>
+      {languages.map((code) => (
+        <optgroup key={code} label={getLanguageName(code, locale)}>
+          {activeTranslations
+            .filter((item) => item.languageCode === code)
+            .map((item) => (
+              <option key={item.id} value={item.id}>
+                {item.name} ({item.abbreviation})
+              </option>
+            ))}
+        </optgroup>
       ))}
+      {plannedTranslationLanguages
+        .filter((code) => !languages.includes(code))
+        .map((code) => (
+          <option key={code} disabled>
+            {t("planned", { language: getLanguageName(code, locale) })}
+          </option>
+        ))}
     </select>
   );
 }

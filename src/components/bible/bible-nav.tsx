@@ -11,6 +11,7 @@ import {
   ListChecks,
   NotebookPen,
   Search,
+  Sparkles,
   Sunrise,
   type LucideIcon,
 } from "lucide-react";
@@ -24,6 +25,7 @@ const items = [
   { key: "oldTestament", icon: Landmark },
   { key: "newTestament", icon: Sunrise },
   { key: "books", icon: LibraryBig },
+  { key: "collections", icon: Sparkles },
   { key: "search", icon: Search },
   { key: "bookmarks", icon: Bookmark },
   { key: "highlights", icon: Highlighter },
