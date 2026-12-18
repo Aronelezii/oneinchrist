@@ -19,6 +19,7 @@ export function Pagination({
   hasMore,
   path,
   query = {},
+  hash,
 }: {
   page: number;
   /** Total number of pages, when known. */
@@ -26,11 +27,13 @@ export function Pagination({
   hasMore?: boolean;
   path: string;
   query?: Record<string, string | null | undefined>;
+  /** Part of the page the list is in. */
+  hash?: string;
 }) {
   const t = useTranslations("Bible.pagination");
   const more = pages ? page < pages : Boolean(hasMore);
   if (page <= 1 && !more) return null;
-  const href = (n: number) => withQuery(path, { ...query, page: n > 1 ? n : null });
+  const href = (n: number) => withQuery(path, { ...query, page: n > 1 ? n : null }) + (hash ? `#${hash}` : "");
   return (
     <nav aria-label={t("label")} className="mt-8 flex items-center justify-between gap-3">
       {page > 1 ? (

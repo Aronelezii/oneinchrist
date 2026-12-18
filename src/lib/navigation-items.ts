@@ -1,3 +1,4 @@
+import { contentRoutes } from "@/lib/content/paths";
 import { routes } from "@/lib/site";
 
 /**
@@ -11,6 +12,13 @@ export const primaryNav = [
   { key: "bible", href: routes.bible },
   { key: "grow", href: routes.grow },
   { key: "churches", href: routes.churches },
+] as const;
+
+/** Pages under "Grow": a menu in the header, and listed below it on small screens. */
+export const growNav = [
+  { key: "grow", href: routes.grow },
+  { key: "devotionals", href: contentRoutes.devotionals },
+  { key: "articles", href: contentRoutes.articles },
 ] as const;
 
 export const aboutNav = [

@@ -1,11 +1,11 @@
 import { useTranslations } from "next-intl";
 import { Suspense } from "react";
 import { Logo } from "@/components/brand/logo";
-import { primaryNav } from "@/lib/navigation-items";
-import { AboutMenu } from "./about-menu";
+import { aboutNav, growNav, primaryNav } from "@/lib/navigation-items";
 import { HeaderAccountActions, HeaderActions } from "./header-account";
 import { LanguageSwitcher } from "./language-switcher";
 import { NavLink } from "./nav-link";
+import { NavMenu } from "./nav-menu";
 
 const desktopLinkClass =
   "relative inline-flex h-10 items-center gap-1 rounded-full px-3 font-heading text-[0.9rem] font-semibold text-ink/75 transition-colors hover:text-navy hover:bg-navy/5 data-[current]:text-navy data-[current]:after:absolute data-[current]:after:inset-x-3 data-[current]:after:-bottom-0.5 data-[current]:after:h-0.5 data-[current]:after:rounded-full data-[current]:after:bg-gold";
@@ -22,13 +22,33 @@ export function SiteHeader() {
           <ul className="flex items-center gap-0.5">
             {primaryNav.map((item) => (
               <li key={item.key}>
-                <NavLink href={item.href} className={desktopLinkClass}>
-                  {t(item.key)}
-                </NavLink>
+                {item.key === "grow" ? (
+                  <NavMenu
+                    label={t("grow")}
+                    items={growNav.map(({ key, href }) => ({
+                      href,
+                      title: t(`growMenu.${key}`),
+                      description: t(`growMenu.${key}Description`),
+                    }))}
+                    triggerClassName={desktopLinkClass}
+                  />
+                ) : (
+                  <NavLink href={item.href} className={desktopLinkClass}>
+                    {t(item.key)}
+                  </NavLink>
+                )}
               </li>
             ))}
             <li>
-              <AboutMenu triggerClassName={desktopLinkClass} />
+              <NavMenu
+                label={t("aboutMenu.trigger")}
+                items={aboutNav.map(({ key, href }) => ({
+                  href,
+                  title: t(`aboutMenu.${key}`),
+                  description: t(`aboutMenu.${key}Description`),
+                }))}
+                triggerClassName={desktopLinkClass}
+              />
             </li>
           </ul>
         </nav>

@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { getPathname } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
 import type { publicBibleRoutes } from "@/lib/bible/paths";
+import type { contentRoutes } from "@/lib/content/paths";
 import { siteConfig, type AppRoute } from "@/lib/site";
 
 export type PageKey =
@@ -16,6 +17,8 @@ export type PageKey =
   | "bibleSearch"
   | "bibleCollections"
   | "bibleTranslations"
+  | "devotionals"
+  | "articles"
   | "grow"
   | "churches"
   | "about"
@@ -42,7 +45,7 @@ export async function buildPageMetadata({
 }: {
   locale: AppLocale;
   page: PageKey;
-  href: AppRoute | (typeof publicBibleRoutes)[number];
+  href: AppRoute | (typeof publicBibleRoutes)[number] | (typeof contentRoutes)[keyof typeof contentRoutes];
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "Metadata" });
   return describePage({
@@ -58,6 +61,31 @@ export async function buildPageMetadata({
 /** Metadata of a book or chapter in the Bible reader. */
 export const buildPassageMetadata = (page: { locale: AppLocale; href: string; title: string; description: string }) =>
   describePage({ ...page, isHome: false });
+
+/**
+ * Metadata of a devotional, article, category or author. Sample content sets
+ * `index` to false, so search engines never present it as a publication.
+ */
+export async function buildContentMetadata({
+  index,
+  publishedAt,
+  ...page
+}: {
+  locale: AppLocale;
+  href: string;
+  title: string;
+  description: string;
+  index: boolean;
+  /** For a devotional or article. */
+  publishedAt?: string;
+}): Promise<Metadata> {
+  const metadata = await describePage({ ...page, isHome: false });
+  return {
+    ...metadata,
+    openGraph: publishedAt ? { ...metadata.openGraph, type: "article", publishedTime: publishedAt } : metadata.openGraph,
+    robots: index ? undefined : { index: false, follow: true },
+  };
+}
 
 async function describePage({
   locale,

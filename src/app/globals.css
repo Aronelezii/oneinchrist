@@ -147,6 +147,37 @@
   }
 }
 
+/* Devotionals and articles. --reading-scale is the reader's text size. */
+@layer components {
+  .reading {
+    @apply text-ink/90;
+    font-size: calc(1.125rem * var(--reading-scale, 1));
+    line-height: 1.8;
+  }
+  .reading > p,
+  .reading section > p {
+    @apply my-6;
+  }
+  .reading ul {
+    @apply my-6 list-disc space-y-3 pl-6 marker:text-gold;
+  }
+  .reading h2 {
+    @apply mt-14 mb-4 scroll-mt-36 text-[1.5em] leading-tight font-bold text-navy;
+  }
+  .reading p a,
+  .reading li a {
+    @apply text-blue underline decoration-gold underline-offset-4 hover:decoration-blue;
+  }
+  .reading-scripture {
+    @apply font-serif;
+    font-size: calc(1.15rem * var(--reading-scale, 1));
+    line-height: 1.75;
+  }
+  .reading-scripture-lg {
+    font-size: calc(1.3rem * var(--reading-scale, 1));
+  }
+}
+
 @utility text-eyebrow {
   @apply font-heading text-xs font-semibold tracking-[0.18em] uppercase;
 }

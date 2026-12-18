@@ -1,15 +1,19 @@
-import { BookMarked, CalendarDays, Compass, GraduationCap, Sprout } from "lucide-react";
+import { BookMarked, Compass, GraduationCap, Sprout } from "lucide-react";
 import type { Metadata } from "next";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
+import { ContentGrid } from "@/components/content/content-card";
 import { IntroSplit } from "@/components/preview/intro-split";
 import { JourneyPreview } from "@/components/preview/journey-preview";
 import { PlannedFeatureGrid } from "@/components/preview/planned-feature-grid";
 import { PreviewPageHeader } from "@/components/preview/preview-page-header";
+import { ButtonLink } from "@/components/shared/button-link";
 import { Container } from "@/components/shared/container";
 import { CtaBand } from "@/components/shared/cta-band";
 import { Section } from "@/components/shared/section";
 import { SectionHeading } from "@/components/shared/section-heading";
 import type { AppLocale } from "@/i18n/routing";
+import { contentRoutes } from "@/lib/content/paths";
+import { getFeatured, getLatest } from "@/lib/content/repository";
 import { buildPageMetadata } from "@/lib/metadata";
 import { routes } from "@/lib/site";
 
@@ -19,7 +23,6 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/grow">):
 }
 
 const features = [
-  { key: "devotionals", icon: CalendarDays },
   { key: "plans", icon: BookMarked },
   { key: "journeys", icon: Compass },
   { key: "courses", icon: GraduationCap },
@@ -28,16 +31,37 @@ const features = [
 
 const stages = ["exploring", "new", "growing", "leading"] as const;
 
-export default function GrowPage() {
-  const t = useTranslations("GrowPage");
-  const tCommon = useTranslations("Common");
+export default async function GrowPage() {
+  const [t, tCommon, devotionals, articles] = await Promise.all([
+    getTranslations("GrowPage"),
+    getTranslations("Common"),
+    getLatest("devotional", 2),
+    getFeatured("article"),
+  ]);
 
   return (
     <>
-      <PreviewPageHeader namespace="GrowPage" photo="journal" />
+      <PreviewPageHeader namespace="GrowPage" photo="journal" badge={t("status.badge")} />
       <IntroSplit title={t("intro.title")} paragraphs={t.raw("intro.paragraphs") as string[]} photo="reader" />
 
       <Section tone="canvas">
+        <Container>
+          <SectionHeading title={t("available.title")} description={t("available.description")} />
+          <div className="mt-12">
+            <ContentGrid items={[...devotionals, ...articles]} />
+          </div>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <ButtonLink href={contentRoutes.devotionals} size="default" arrow>
+              {t("available.devotionals")}
+            </ButtonLink>
+            <ButtonLink href={contentRoutes.articles} size="default" variant="outline" arrow>
+              {t("available.articles")}
+            </ButtonLink>
+          </div>
+        </Container>
+      </Section>
+
+      <Section tone="canvas" className="pt-0 sm:pt-0 lg:pt-0">
         <Container>
           <SectionHeading title={t("features.title")} description={t("features.description")} />
           <PlannedFeatureGrid

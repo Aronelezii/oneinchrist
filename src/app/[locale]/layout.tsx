@@ -36,6 +36,7 @@ const clientNamespaces = [
   "Social",
   "BibleBooks",
   "BibleReader",
+  "Reading",
 ] as const;
 
 export function generateStaticParams() {

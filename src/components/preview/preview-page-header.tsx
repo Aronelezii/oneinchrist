@@ -8,7 +8,16 @@ import type { PhotoId } from "@/lib/images";
 type PreviewNamespace = "CommunityPage" | "GrowPage" | "ChurchesPage";
 
 /** Hero plus a prominent "planned feature" notice for preview pages. */
-export function PreviewPageHeader({ namespace, photo }: { namespace: PreviewNamespace; photo: PhotoId }) {
+export function PreviewPageHeader({
+  namespace,
+  photo,
+  badge,
+}: {
+  namespace: PreviewNamespace;
+  photo: PhotoId;
+  /** Replaces "Planned feature", for a page where some of it is available. */
+  badge?: string;
+}) {
   const t = useTranslations(namespace);
   const tCommon = useTranslations("Common");
 
@@ -20,7 +29,7 @@ export function PreviewPageHeader({ namespace, photo }: { namespace: PreviewName
         description={t("hero.description")}
         photo={photo}
       >
-        <StatusBadge tone="light">{tCommon("plannedFeature")}</StatusBadge>
+        <StatusBadge tone="light">{badge ?? tCommon("plannedFeature")}</StatusBadge>
       </PageHero>
       <div className="bg-white pt-12 sm:pt-16">
         <Container>

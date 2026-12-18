@@ -52,7 +52,7 @@
       },
       "grow": {
         "title": "Grow in Faith",
-        "description": "Planned spiritual growth resources from One in Christ: daily devotionals, Bible study plans, discipleship journeys, and Christian courses."
+        "description": "Devotionals and articles to read now, and the Bible study plans, discipleship journeys and courses One in Christ is planning."
       },
       "churches": {
         "title": "Churches & Ministries",
@@ -225,6 +225,14 @@
       "bibleCollections": {
         "title": "Scripture collections",
         "description": "Bible verses on hope, peace, forgiveness, courage, love and prayer."
+      },
+      "devotionals": {
+        "title": "Devotionals",
+        "description": "Short Christian devotionals with a Bible passage, a reflection, questions and a prayer."
+      },
+      "articles": {
+        "title": "Articles",
+        "description": "Christian articles on the Bible, theology, church history, prayer and following Jesus in everyday life."
       }
     }
   },
@@ -279,6 +287,14 @@
       "notifications": "Notifications",
       "settings": "Settings",
       "logout": "Log out"
+    },
+    "growMenu": {
+      "grow": "Grow in Faith",
+      "growDescription": "Resources for every stage of faith",
+      "devotionals": "Devotionals",
+      "devotionalsDescription": "Short reflections on Scripture",
+      "articles": "Articles",
+      "articlesDescription": "Longer reading on the Bible and faith"
     }
   },
   "LanguageSwitcher": {
@@ -483,7 +499,7 @@
         },
         "devotionals": {
           "title": "Daily Devotionals",
-          "description": "Short, Scripture-centered reflections to begin or end each day with God."
+          "description": "Short, Scripture-centered reflections to begin or end each day with God. Available now."
         },
         "studies": {
           "title": "Bible Studies",
@@ -1084,7 +1100,7 @@
         },
         {
           "title": "6. Cookies",
-          "body": "We use strictly necessary cookies only: one to remember your language (NEXT_LOCALE), secure session cookies that keep you signed in, a cookie that records whether you chose to stay signed in, and a short-lived cookie that remembers which address a verification email was sent to. None are used for tracking or advertising. Your Bible reading settings, your favourite Bible books and, if you are not logged in, the last chapters you opened are kept in your browser’s own storage. The chapters and favourites are never sent to us; you can clear them on the Bible page or by clearing this site’s data in your browser."
+          "body": "We use strictly necessary cookies only: one to remember your language (NEXT_LOCALE), secure session cookies that keep you signed in, a cookie that records whether you chose to stay signed in, and a short-lived cookie that remembers which address a verification email was sent to. None are used for tracking or advertising. Your Bible reading settings, your favourite Bible books and, if you are not logged in, the last chapters you opened are kept in your browser’s own storage. The same is true of the devotionals and articles you save, the notes you write on them and the text size you choose there, whether or not you are logged in. The chapters, favourites, saved pieces and these notes are never sent to us; you can remove them where they are shown or by clearing this site’s data in your browser."
         },
         {
           "title": "7. Retention and deletion",
@@ -1233,27 +1249,24 @@
     "hero": {
       "eyebrow": "Grow in Faith",
       "title": "Grow a little every day.",
-      "description": "We are preparing resources that help Christians at every stage take their next step in following Jesus — rooted in Scripture and practical for everyday life."
+      "description": "Devotionals and articles to read today, with more on the way for Christians at every stage — rooted in Scripture and practical for everyday life."
     },
     "status": {
-      "title": "Planned feature — not yet available",
-      "body": "These resources are in development and not yet available. This page describes what we plan to offer."
+      "badge": "Partly available",
+      "title": "Some of this is still planned",
+      "body": "Devotionals and articles are open to everyone. Study plans, journeys, courses and guides are in development and not yet available."
     },
     "intro": {
       "title": "Faith is a journey",
       "paragraphs": [
         "Following Jesus is not a single moment but a lifelong walk with Him. Like any relationship, it grows through time spent together — reading God’s Word, praying, and learning alongside other believers.",
-        "Grow in Faith will offer simple daily rhythms, and deeper study for those ready to go further."
+        "Grow in Faith offers simple daily rhythms, and deeper study for those ready to go further."
       ]
     },
     "features": {
       "title": "Planned resources",
-      "description": "What Grow in Faith is being designed to include.",
+      "description": "What else Grow in Faith is being designed to include.",
       "items": {
-        "devotionals": {
-          "title": "Daily devotionals",
-          "description": "Short, Scripture-centered reflections for each day."
-        },
         "plans": {
           "title": "Bible study plans",
           "description": "Structured studies through books of the Bible and key themes of the Christian faith."
@@ -1310,6 +1323,12 @@
       "description": "You do not have to wait for new features to begin. Start with who Jesus is.",
       "primary": "Discover Jesus",
       "secondary": "Read the Bible"
+    },
+    "available": {
+      "title": "Read now",
+      "description": "A short devotional for today, or an article when you have a little longer.",
+      "devotionals": "All devotionals",
+      "articles": "All articles"
     }
   },
   "ChurchesPage": {
@@ -3004,6 +3023,149 @@
         "love": "God’s love",
         "prayer": "Prayer"
       }
+    }
+  },
+  "Reading": {
+    "tools": {
+      "label": "Reading tools",
+      "smaller": "Smaller text",
+      "larger": "Larger text",
+      "sizeStatus": "Text size {percent}%",
+      "save": "Save",
+      "notes": "Notes",
+      "share": "Share",
+      "savedStatus": "Saved on this device",
+      "removed": "Removed from saved",
+      "notStored": "Saved until you close this page. Your browser is not keeping data.",
+      "copied": "Link copied",
+      "copiedText": "Copied",
+      "failed": "That did not work. Please try again."
+    },
+    "notes": {
+      "title": "My notes",
+      "about": "Only you can see this note. It is kept in this browser on this device, not in your account, and it is lost if you clear your browser data.",
+      "label": "Your note",
+      "placeholder": "What stood out to you?",
+      "save": "Save note",
+      "delete": "Delete note",
+      "saved": "Saved on this device.",
+      "deleted": "Note deleted.",
+      "notStored": "Your browser is not keeping data, so this note will be lost when you close the page."
+    },
+    "saved": {
+      "title": "Saved for later",
+      "onDevice": "Kept on this device only, not in your account.",
+      "devotional": "Devotional",
+      "article": "Article",
+      "remove": "Remove {title}"
+    }
+  },
+  "Content": {
+    "readingTime": "{minutes} min read",
+    "featuredLabel": "Featured",
+    "read": {
+      "devotional": "Read devotional",
+      "article": "Read article"
+    },
+    "copyPassage": "Copy passage",
+    "copyReferences": "Copy all references",
+    "passageUnavailable": "The text of this passage cannot be shown right now.",
+    "sample": {
+      "badge": "Sample",
+      "pieceTitle": "Sample content",
+      "pieceText": "This piece was written to show how One in Christ publishing works. It has not been reviewed by an editor, pastor or theologian, and its author is fictional. The Bible passages are quoted from the translation named beside them.",
+      "listTitle": "These are samples",
+      "listText": "Everything marked “Sample” was written to show how this section works. It has not been through editorial or theological review, and the authors are fictional.",
+      "authorTitle": "This author is fictional",
+      "authorText": "The name and biography were made up to show how author pages work. They do not describe a real person."
+    },
+    "devotionals": {
+      "name": "Devotionals",
+      "eyebrow": "Devotionals",
+      "title": "A quiet moment with God",
+      "description": "Short reflections on Scripture, with a question to carry with you and a prayer to end on. Most take less than five minutes.",
+      "today": "Today’s devotional",
+      "todayText": "One for each day. Everyone here reads the same one.",
+      "todayNone": "There is no devotional for today yet.",
+      "featured": "Featured devotional",
+      "latest": "Recently published",
+      "categoriesText": "Find a devotional for where you are today.",
+      "browse": "All devotionals",
+      "all": "See all devotionals",
+      "recommended": "Recommended reading",
+      "recommendedText": "Articles to go further, when you have a little more time.",
+      "related": "More devotionals like this",
+      "relatedOther": "Articles to read next",
+      "categoryTitle": "Devotionals: {category}",
+      "count": "{count, plural, one {# devotional} other {# devotionals}}"
+    },
+    "articles": {
+      "name": "Articles",
+      "eyebrow": "Articles",
+      "title": "Think deeply. Follow faithfully.",
+      "description": "Longer reading on the Bible, what Christians believe and how to live it, with every passage linked so that you can check it for yourself.",
+      "featured": "Featured article",
+      "latest": "Latest articles",
+      "categoriesText": "Browse by subject.",
+      "browse": "All articles",
+      "all": "See all articles",
+      "recommended": "Something shorter",
+      "recommendedText": "Devotionals you can read in a few minutes.",
+      "related": "Related articles",
+      "relatedOther": "Devotionals on similar themes",
+      "categoryTitle": "Articles: {category}",
+      "count": "{count, plural, one {# article} other {# articles}}"
+    },
+    "popular": {
+      "title": "Popular",
+      "text": "A good place to start. For now this list is chosen by hand, because we do not measure what people read."
+    },
+    "categories": {
+      "title": "Categories",
+      "all": "All categories",
+      "emptyTitle": "Nothing here yet",
+      "emptyText": "There is nothing in this category at the moment. Try another one, or see everything."
+    },
+    "sections": {
+      "scripture": "The passage",
+      "reflection": "Reflection",
+      "application": "Living it out",
+      "questions": "Questions to reflect on",
+      "prayer": "A closing prayer",
+      "references": "Scripture in this piece",
+      "referencesText": "Open any passage to read it in its chapter.",
+      "relatedPassages": "More passages to read",
+      "contents": "In this article"
+    },
+    "author": {
+      "eyebrow": "Author",
+      "listTitle": "Authors",
+      "interests": "Writes about",
+      "devotionals": "Devotionals",
+      "articles": "Articles",
+      "more": "More from {name}",
+      "noDevotionals": "{name} has not published any devotionals yet.",
+      "noArticles": "{name} has not published any articles yet."
+    },
+    "search": {
+      "title": "Search",
+      "description": "Search all devotionals, articles and authors.",
+      "submit": "Search",
+      "label": {
+        "all": "Search devotionals and articles",
+        "devotional": "Search devotionals",
+        "article": "Search articles"
+      },
+      "typeLabel": "Type",
+      "types": {
+        "all": "Everything",
+        "devotional": "Devotionals",
+        "article": "Articles"
+      },
+      "results": "{total, plural, =0 {No results} one {# result} other {# results}} for “{query}”",
+      "everything": "{total, plural, one {# piece} other {# pieces}} to read",
+      "noneTitle": "Nothing matched your search",
+      "noneText": "Try fewer or different words, or remove a filter. Looking for a verse? <bible>Search the Bible</bible> instead."
     }
   }
 }

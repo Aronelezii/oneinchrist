@@ -65,7 +65,12 @@ npm run check:links -- http://localhost:3000
 | `/bible/search` | Search by word, phrase, reference or book name |
 | `/bible/translations` | Translations with license, source and credit line |
 | `/bible/bookmarks`, `/bible/highlights`, `/bible/notes`, `/bible/history`, `/bible/progress` | Your own study data (sign-in required, private to you) |
-| `/grow` | Planned devotionals, study plans, discipleship journeys, courses and resources |
+| `/grow` | Grow in Faith: latest devotionals and articles, and the planned study plans, journeys and courses |
+| `/devotionals`, `/articles` | Landing pages: today’s devotional, featured, latest, popular, categories, browse all |
+| `/devotionals/[slug]`, `/articles/[slug]` | Reading pages with text size, progress, saving, notes, copying and sharing |
+| `/devotionals/category/[slug]`, `/articles/category/[slug]` | Everything in one category |
+| `/authors/[slug]` | Author profile with their devotionals and articles |
+| `/search` | Search of devotionals, articles and authors, filtered by type and category |
 | `/churches` | Planned church and ministry network (no organizations have joined) |
 | `/about` | What One in Christ is, why, who it is for, what makes it different, long-term vision |
 | `/mission` | Mission statement and the Connect, Grow, Reach and Serve pillars |
@@ -138,6 +143,7 @@ src/
     discover/   Discover Jesus page sections
     preview/    Preview-page blocks: planned-feature grid, intro split, value list,
                 discipleship journey and church profile mockups
+    content/    Devotionals and articles: cards, reading tools, notes, landing pages
     bible/      Reader, verse menu, reading settings, notes, lists, verse of the day
     contact/    Contact form (client-side validation)
     auth/       Auth page shell and forms
@@ -156,6 +162,8 @@ src/
     validation/ Zod schemas shared by client and server; country list
     bible/      Canon, versification, references, translation registry, text provider,
                 search, verse of the day, study queries and Server Actions
+    content/    Models, repository (the only data access), references, device storage
+  content/      Sample devotionals, articles, categories and authors
   types/        next-intl type augmentation (typed message keys)
   proxy.ts      Locale routing, Supabase session refresh, protected-route redirects
 data/bible/     Bible text, one folder per translation (read-only, made by the import script)
@@ -184,6 +192,23 @@ scripts/check-links.mjs  scripts/import-bible.mjs
 - **Photography:** free photos from Unsplash under the Unsplash License, served from Unsplash's CDN. Photographers are credited at `/about#photo-credits`. The registry is `src/lib/images.ts`. To self-host, put files in `public/images/` and change the `src` values.
 - **No fabricated content:** there are no testimonials, partners, endorsements, social accounts, contact addresses or user posts. Every product mockup (journey, church profile) is labelled “Design preview” with a caption, and every planned feature carries a “Planned” label. The church profile mockup uses placeholder text only.
 - **Drafts:** the Statement of Faith is marked as a draft that qualified theological leaders must review. Privacy and Terms are marked as drafts that must be **legally reviewed before launch**.
+
+## Devotionals and articles
+
+**Models** are in `src/lib/content/types.ts`: `Devotional`, `Article`, `Category`, `Author`, `ScriptureReference` and `ContentImage`. They hold plain data only, so they can be stored as table rows with JSON columns.
+
+**Sample content** is in `src/content/`. Every piece and author has `status: "demo"`. Samples carry a visible label and a notice, are `noindex` and are left out of the sitemap. The authors are fictional, have no photo and claim no qualifications. Before launch, replace them with reviewed pieces by real authors (with their consent) and set `status: "published"`.
+
+**Scripture** is written as a reference only: `quote("JHN.3.16")` for a quoted passage, or `[[JHN.3.16]]` inside a sentence for a link. The words are read from the bundled Bible text when the page is rendered. An impossible reference stops the build, and a test rejects quotation marks in sample prose.
+
+**Moving to Supabase.** Pages only use `src/lib/content/repository.ts`. To load content from the database, rewrite its functions as queries and keep their results:
+
+- Tables for pieces, categories, authors and the piece–category links, with Row Level Security that lets visitors read only `published` rows and editors write. An administration area can then manage the same fields.
+- `isMissingContent` runs in the proxy for a real 404 status, so it needs a quick lookup there (for example a cached list of slugs).
+- `browseContent` can use Postgres full-text search. `getPopular` follows the editors’ `popularRank`; the page says so, because no reading figures are collected.
+- Covers point to the photo registry. Uploaded covers need a Storage bucket and an entry in `next.config.ts`.
+
+**Personal features.** Saved pieces, notes and text size are kept in `localStorage` through `src/components/content/reading-store.ts`, for visitors and members alike, and the interface says that they are on this device only. To keep them in accounts, replace its reads and writes with Server Actions and private tables, as the Bible section does.
 
 ## SEO
 
@@ -355,7 +380,7 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 
 **Render.** `render.yaml` is a Render Blueprint for a Node web service (`npm ci && npm run build`, then `npm start`). In the Render dashboard choose **New → Blueprint**, select the GitHub repository and fill in the environment variables it asks for. Set `NEXT_PUBLIC_SITE_URL` to the service address (for example `https://oneinchrist.onrender.com`). Without Supabase variables the public site works, and account and community pages say they are not connected yet. After adding a custom domain, update `NEXT_PUBLIC_SITE_URL` and the Supabase redirect URLs, then redeploy.
 
-## Not yet implemented (by design, up to Phase 6)
+## Not yet implemented (by design, up to Phase 7)
 
 - Messaging, groups, video, prayer requests and live streams.
 - Email notifications. Notifications are in-app only; the email preferences are saved for later.
@@ -366,7 +391,7 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 - Social sign-in (Google, Apple), multi-factor authentication and data export.
 - A member directory. People search in Explore finds members by name or username, never private profiles; the “discoverable” setting still controls only search-engine indexing.
 - Submitting the contact form. The form validates input but states clearly that nothing is sent.
-- Devotionals, studies, reading plans, and the church and ministry network. The Grow and Churches pages describe them as planned.
+- Studies, reading plans, and the church and ministry network. The Grow and Churches pages describe them as planned.
 - More Bible translations. Each needs a confirmed license (see [Translations and licensing](#translations-and-licensing)).
 - Translations other than English. The preferred-language setting is saved for when they arrive.
 - Official social media links: add them to `siteConfig.social` when the accounts exist.

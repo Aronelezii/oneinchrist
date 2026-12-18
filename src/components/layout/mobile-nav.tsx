@@ -2,7 +2,7 @@
 
 import { Bell, LayoutDashboard, LogOut, Menu, Settings, UserRound } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { UserAvatar } from "@/components/account/user-avatar";
 import { Logo } from "@/components/brand/logo";
 import { buttonVariants } from "@/components/ui/button";
@@ -14,7 +14,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Link } from "@/i18n/navigation";
-import { aboutNav, primaryNav } from "@/lib/navigation-items";
+import { aboutNav, growNav, primaryNav } from "@/lib/navigation-items";
 import { signOutAction } from "@/lib/auth/actions";
 import { accountRoutes, authRoutes, routes, socialRoutes } from "@/lib/site";
 import type { HeaderAccount } from "./account-menu";
@@ -52,9 +52,22 @@ export function MobileNav({ account }: { account?: HeaderAccount | null }) {
 
         <nav aria-label={t("mainLabel")} className="flex flex-col gap-1 p-4">
           {primaryNav.map((item) => (
-            <NavLink key={item.key} href={item.href} onClick={close} className={linkClass}>
-              {t(item.key)}
-            </NavLink>
+            <Fragment key={item.key}>
+              <NavLink href={item.href} onClick={close} className={linkClass}>
+                {t(item.key)}
+              </NavLink>
+              {item.key === "grow" &&
+                growNav.slice(1).map((page) => (
+                  <NavLink
+                    key={page.key}
+                    href={page.href}
+                    onClick={close}
+                    className={cn(linkClass, "ml-3 min-h-11 text-base font-medium")}
+                  >
+                    {t(`growMenu.${page.key}`)}
+                  </NavLink>
+                ))}
+            </Fragment>
           ))}
           <p className="mt-5 mb-1 px-3 text-eyebrow text-slate">{t("about")}</p>
           {aboutNav.map((item) => (

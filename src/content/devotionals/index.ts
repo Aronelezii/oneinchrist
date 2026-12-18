@@ -1,0 +1,291 @@
+import { scripture } from "@/lib/content/scripture";
+import type { Devotional } from "@/lib/content/types";
+import { p, quote } from "../blocks";
+
+/**
+ * Sample devotionals, written to show how the platform works. They have not
+ * been reviewed by an editor or pastor and are labelled as samples on the site.
+ */
+const demo = { kind: "devotional", language: "en", status: "demo" } as const;
+
+export const devotionals: readonly Devotional[] = [
+  {
+    ...demo,
+    slug: "when-you-dont-know-what-to-pray",
+    title: "When You Don’t Know What to Pray",
+    subtitle: "On the mornings when the words will not come",
+    description: "Some days prayer is only a sigh. Romans 8 says that even then, you are not praying alone.",
+    cover: { photo: "prayerBible" },
+    author: "miriam-vale",
+    categories: ["prayer", "hope"],
+    publishedAt: "2026-12-16",
+    featured: true,
+    popularRank: 1,
+    scripture: scripture("ROM.8.26-27"),
+    reflection: [
+      p("There are days when prayer comes easily, and there are days when you sit down, close your eyes and find nothing there. The news is too heavy, or the decision is too tangled, or you are simply tired. It is easy to conclude that you have failed at something other Christians manage."),
+      p("Paul does not treat that silence as failure. He calls it weakness, and he includes himself in it: we do not know how to pray as we ought. Then he tells us what God does about it. The Spirit does not wait for us to find better words. He helps us in the weakness itself."),
+      p("Notice who is at work in these two verses. The Spirit intercedes. The Father, who searches hearts, knows the mind of the Spirit. A few lines later Paul adds that Christ, too, intercedes for us at the right hand of God ([[ROM.8.34]]). Your wordless prayer is held by God on every side."),
+      p("The Psalms know this place as well. One of them simply asks God to listen to the writer’s words and consider the meditation behind them ([[PSA.5.1]]). God is not listening for eloquence. He is listening to you."),
+    ],
+    application: [
+      "Sit quietly for five minutes today. If no words come, tell God only that, and stay.",
+      "Borrow a prayer. Read [[PSA.13]] slowly and let its words be yours.",
+      "If you are carrying something too heavy to pray about alone, ask one person you trust to pray with you.",
+    ],
+    questions: [
+      "When did you last find it hard to pray? What did you assume that said about you?",
+      "How does it change your view of prayer to know that the Spirit intercedes for you?",
+      "What would you bring to God today if you did not have to explain it well?",
+    ],
+    prayer:
+      "Father, You know what I cannot say. Thank You that Your Spirit prays when I have no words. Meet me in my weakness today, and teach me to rest in being known by You. In Jesus’ name, amen.",
+  },
+  {
+    ...demo,
+    slug: "enough-for-today",
+    title: "Enough for Today",
+    subtitle: "Jesus and the weight of tomorrow",
+    description: "Worry borrows trouble from a day that has not arrived. Jesus points us back to the Father, and to today.",
+    cover: { photo: "bibleCoffee" },
+    author: "miriam-vale",
+    categories: ["anxiety-and-peace", "faith"],
+    publishedAt: "2026-12-12",
+    popularRank: 2,
+    scripture: scripture("MAT.6.31-34"),
+    reflection: [
+      p("Worry is often a kind of rehearsal. We play out next week’s conversation, next month’s bill, next year’s diagnosis, as though practising the pain would make it smaller. It rarely does. It only means we live through it before it happens, and often it never happens at all."),
+      p("Jesus does not say that tomorrow will be free of trouble. He says the opposite: each day has enough of its own. What He offers is not a promise that nothing will go wrong but a Father who already knows what we need."),
+      p("That is why the command in the middle of the passage matters so much. Seeking God’s Kingdom first is not a distraction technique. It puts our needs back in their right place, in the hands of the One who feeds the birds ([[MAT.6.26]]) and clothes the grass of the field ([[MAT.6.30]])."),
+      p("Trust like this is learnt in small portions. Israel gathered manna one day at a time ([[EXO.16.4]]), and Jesus taught His friends to ask for bread on the same terms ([[MAT.6.11]]). Today’s portion is enough for today."),
+    ],
+    application: [
+      "Write down what you are worried about. Beside each item, write whether it belongs to today or to another day.",
+      "Pray through the list one line at a time, handing each one to your Father.",
+      "Choose one thing that does belong to today, and do it.",
+      "Anxiety can also be an illness. If worry is taking over your days, talk to a doctor or counsellor. Asking for help is not a lack of faith.",
+    ],
+    questions: [
+      "Which worry do you rehearse most often?",
+      "What does it mean to you that the Father already knows what you need?",
+      "What might seeking God’s Kingdom first look like in the next few hours?",
+    ],
+    prayer:
+      "Father, tomorrow is Yours. I give You what I cannot control and ask for what I need today. Help me to seek Your Kingdom first and to trust that You know. In Jesus’ name, amen.",
+  },
+  {
+    ...demo,
+    slug: "new-every-morning",
+    title: "New Every Morning",
+    subtitle: "Hope spoken in the middle of ruin",
+    description: "The best-known words of Lamentations were written in a broken city. That is what makes them worth trusting.",
+    cover: { photo: "discover" },
+    author: "daniel-hart",
+    categories: ["hope", "faith"],
+    publishedAt: "2026-12-08",
+    popularRank: 4,
+    scripture: scripture("LAM.3.21-24"),
+    reflection: [
+      p("These verses appear on cards and mugs, usually beside a sunrise. Their first setting was much darker. Lamentations is a book of grief over Jerusalem after its fall to Babylon. The poet has just described himself as a man who has seen affliction ([[LAM.3.1]]) and whose soul is far from peace ([[LAM.3.17]])."),
+      p("Then comes a turn. Nothing outside him has changed. The walls are still down. What changes is what he chooses to bring to mind: the steady love of the Lord, which has not run out."),
+      p("Biblical hope does not need the situation to improve before it can speak. It rests on the character of God. The poet does not say that he feels hopeful and therefore remembers. He remembers, and therefore he has hope."),
+      p("He also does not pretend the grief is over. The book goes on lamenting for two more chapters. You are allowed to hold both at once: real sorrow, and real confidence that God’s mercies are waiting in the morning."),
+    ],
+    application: [
+      "Begin tomorrow by naming one mercy before you look at your phone.",
+      "Write down one thing you know to be true about God, and put it where you will see it on a hard day.",
+      "If someone near you is grieving, do not hurry them towards hope. Sit with them first ([[ROM.12.15]]).",
+    ],
+    questions: [
+      "What do you tend to bring to mind when life is hard?",
+      "Where have you seen God’s faithfulness over the past year?",
+      "Is there a grief you have not yet put into words before God?",
+    ],
+    prayer:
+      "Lord, great is Your faithfulness. When I cannot see a way forward, bring Your mercy to my mind. Give me honest words for my sorrow and a quiet hope in You. In Jesus’ name, amen.",
+  },
+  {
+    ...demo,
+    slug: "more-times-than-you-can-count",
+    title: "More Times Than You Can Count",
+    subtitle: "Peter’s question about forgiveness, and ours",
+    description: "Peter wanted a limit. Jesus answered with a story about a debt nobody could repay.",
+    cover: { photo: "community" },
+    author: "elena-marsh",
+    categories: ["forgiveness", "relationships"],
+    publishedAt: "2026-12-04",
+    popularRank: 3,
+    scripture: scripture("MAT.18.21-22"),
+    reflection: [
+      p("Peter’s offer is generous. Seven times is a lot to forgive the same person. You can almost hear him hoping for a nod of approval. Jesus’ reply takes the counting away altogether."),
+      p("He then tells a story about a servant who owes his king an impossible sum and is released from all of it, and who walks out and seizes a fellow servant over a far smaller debt ([[MAT.18.23-35]]). The story is uncomfortable because most of us recognise ourselves in it. We remember what we are owed in detail. We forget what we have been released from."),
+      p("Christian forgiveness begins with that memory. Paul puts it simply: forgive one another as God forgave you in Christ ([[EPH.4.32]]). We do not forgive to earn mercy. We forgive because we have been given it."),
+      p("Forgiving someone is not the same as saying that it did not matter, or trusting them again at once, or staying where you are being harmed. Forgiveness can be given while trust is slowly rebuilt, and sometimes from a safe distance."),
+    ],
+    application: [
+      "Ask God to bring to mind one person you are keeping accounts with.",
+      "Tell God honestly what it cost you. Then ask for the willingness to release it, even if you must ask again tomorrow.",
+      "If you are in danger from someone, get help and get safe first. Forgiveness does not require you to stay.",
+    ],
+    questions: [
+      "What makes a fixed limit on forgiveness attractive to us?",
+      "How does remembering what God has forgiven change the way you see others’ debts?",
+      "Is there a first small step you could take towards peace with someone?",
+    ],
+    prayer:
+      "Merciful Father, You have released me from a debt I could not pay. Soften my heart towards those who have hurt me. Give me wisdom where trust is broken, and courage to forgive. In Jesus’ name, amen.",
+  },
+  {
+    ...demo,
+    slug: "a-gift-before-a-task",
+    title: "A Gift Before a Task",
+    subtitle: "Why grace comes first, and what comes after it",
+    description: "Ephesians 2 puts grace before good works, and keeps both. The order makes all the difference.",
+    cover: { photo: "bibleHand" },
+    author: "daniel-hart",
+    categories: ["grace", "purpose"],
+    publishedAt: "2026-11-28",
+    popularRank: 5,
+    scripture: scripture("EPH.2.8-10"),
+    reflection: [
+      p("Most of life runs on earning. We work and are paid. We practise and improve. It is natural to assume that God keeps the same kind of ledger, and that His welcome rises and falls with our performance."),
+      p("Paul closes that door as firmly as he can. Salvation is by grace, through faith, and it is a gift, so that nobody has anything to boast about. He has just said that we were dead in our sins ([[EPH.2.1]]), and the dead cannot contribute."),
+      p("But he does not stop there. The same God who saves us apart from our works has prepared good works for us to walk in. They are not the price of grace. They are what grace was making us for."),
+      p("Reverse the order and everything becomes heavy. Good works turn into payments, and you can never be sure that you have paid enough. Keep the order and the same works become free: a grateful response from people who already belong to God."),
+    ],
+    application: [
+      "Notice today when you try to earn God’s approval. Stop and thank Him for a gift already given.",
+      "Choose one good work that nobody will notice, and do it gladly.",
+      "Read all of [[EPH.2]] and mark every place where God is the one acting.",
+    ],
+    questions: [
+      "In what ways do you try to earn what God gives freely?",
+      "What is the difference between working for grace and working from grace?",
+      "What good work might God have put in front of you this week?",
+    ],
+    prayer:
+      "Gracious God, I bring nothing that could buy Your love, and You have given it anyway. Free me from trying to earn it. Show me the good works You have prepared, and let me walk in them with joy. In Jesus’ name, amen.",
+  },
+  {
+    ...demo,
+    slug: "staying-close",
+    title: "Staying Close",
+    subtitle: "The quiet secret of a fruitful life",
+    description: "A branch does not strain to produce grapes. Jesus says that growth begins with staying connected to Him.",
+    cover: { photo: "journal" },
+    author: "miriam-vale",
+    categories: ["spiritual-growth", "discipleship"],
+    publishedAt: "2026-11-21",
+    popularRank: 6,
+    scripture: scripture("JHN.15.4-5"),
+    reflection: [
+      p("Nobody has ever heard a branch trying. It grows because it is joined to something alive. On the night before His death, Jesus chose this picture to explain how His friends would live once they could no longer see Him."),
+      p("The word that runs through the passage is remain. Before He speaks of fruit, Jesus speaks of staying. That is good news for tired people. The first task of the Christian life is not to produce but to keep close."),
+      p("What does remaining look like? Jesus gives some hints. His words live in us ([[JHN.15.7]]). We stay in His love, and we keep His commandments ([[JHN.15.9-10]]). It is ordinary and unhurried: listening, trusting, obeying, returning."),
+      p("Fruit takes a season. You may not see it in yourself for a long time, and others will often notice it before you do. Paul lists what the Spirit grows: love, joy, peace and the rest ([[GAL.5.22-23]]). None of it can be forced. All of it can be received."),
+    ],
+    application: [
+      "Choose one fixed moment in your day, however short, to be with Jesus in prayer and Scripture. Keep it for a week.",
+      "Carry one verse from [[JHN.15]] with you and return to it at midday.",
+      "Ask a friend where they have seen growth in you this year.",
+    ],
+    questions: [
+      "When do you feel closest to Christ? When do you drift?",
+      "Where are you straining to produce something only God can grow?",
+      "Which part of the Spirit’s fruit do you long for most?",
+    ],
+    prayer:
+      "Lord Jesus, You are the vine, and apart from You I can do nothing. Keep me close today. Let Your words live in me, and grow what You want to grow, in Your time. Amen.",
+  },
+  {
+    ...demo,
+    slug: "the-towel-and-the-basin",
+    title: "The Towel and the Basin",
+    subtitle: "What love did on the night before the cross",
+    description: "Jesus knew exactly who He was, and He knelt to wash feet. Love can be as practical as that.",
+    cover: { photo: "serve" },
+    author: "elena-marsh",
+    categories: ["love", "christian-living"],
+    publishedAt: "2026-11-14",
+    scripture: scripture("JHN.13.12-15"),
+    reflection: [
+      p("Roads were dusty and feet were dirty. Washing them was work for the lowest person in the house. On this night nobody had offered, so Jesus got up from supper, wrapped a towel around His waist and poured the water Himself ([[JHN.13.4-5]])."),
+      p("John tells us what was in His mind. Jesus knew that the Father had given all things into His hands ([[JHN.13.3]]). He did not serve because He had forgotten His greatness. He served out of it."),
+      p("He washed all of them. Peter, who would deny Him, had clean feet that night. So did Judas. Love like that does not first ask who deserves it."),
+      p("Then Jesus turns the moment into a pattern: as I have done to you, so you should do. Most of us will never be asked for something dramatic. We will be asked to wash up, to drive someone to an appointment, to listen to the same story again. The basin is usually nearer than we think."),
+    ],
+    application: [
+      "Do one unglamorous job today that is not yours, and do not mention it.",
+      "Think of someone who is hard to love, and find one practical kindness to offer.",
+      "If serving is difficult to receive, as it was for Peter ([[JHN.13.8]]), let someone help you this week.",
+    ],
+    questions: [
+      "What tasks do you quietly consider beneath you?",
+      "Why might it be important that Jesus knew who He was before He served?",
+      "Who has washed your feet, in one way or another? Have you thanked them?",
+    ],
+    prayer:
+      "Lord Jesus, You took the lowest place for us. Free me from needing to be noticed. Open my eyes to the small needs near me, and give me joy in meeting them. Amen.",
+  },
+  {
+    ...demo,
+    slug: "faith-at-the-kitchen-table",
+    title: "Faith at the Kitchen Table",
+    subtitle: "Passing on what we love in ordinary moments",
+    description: "Deuteronomy 6 puts faith into sitting, walking, lying down and getting up: the places where families already are.",
+    cover: { photo: "share" },
+    author: "elena-marsh",
+    categories: ["family", "biblical-wisdom"],
+    publishedAt: "2026-11-07",
+    scripture: scripture("DEU.6.4-7"),
+    reflection: [
+      p("When Jesus was asked for the greatest commandment, He reached for these words ([[MRK.12.29-30]]). Love God with everything you are. It is the centre of Israel’s faith and the centre of ours."),
+      p("What follows is surprisingly homely. The words are first to be on the parents’ own hearts, and only then to be taught to the children. And the classroom is ordinary life: sitting at home, walking along the road, going to bed, getting up."),
+      p("That takes away some of the pressure. You do not need a perfect programme or all the answers. Children learn what we love by watching what we return to, what we say when we are sorry, and whom we thank when the food is on the table."),
+      p("Families come in many shapes, and not every home is safe or whole. Timothy learnt faith from his grandmother Lois and his mother Eunice ([[2TI.1.5]]). Others learn it from a neighbour or a church family. Whoever is at your table, the invitation is the same."),
+    ],
+    application: [
+      "Choose one everyday moment, such as a meal or a journey, and add one short prayer of thanks.",
+      "Ask someone in your family what they would like you to pray about, and then pray.",
+      "If you got something wrong at home this week, say sorry. It teaches grace better than a lecture.",
+    ],
+    questions: [
+      "Who first showed you what loving God looks like?",
+      "What do the people closest to you learn about God from your ordinary days?",
+      "Which daily moment could become a small habit of faith?",
+    ],
+    prayer:
+      "Lord our God, teach me to love You with all my heart, soul and strength. Let Your words live in me before I speak them to others. Bless those at my table, and those who eat alone tonight. In Jesus’ name, amen.",
+  },
+  {
+    ...demo,
+    slug: "remember-to-give-thanks",
+    title: "Remember to Give Thanks",
+    subtitle: "David talks to his own soul",
+    description: "Praise does not always come by itself. In Psalm 103, David reminds his soul of what God has done.",
+    cover: { photo: "worship" },
+    author: "miriam-vale",
+    categories: ["worship", "grace"],
+    publishedAt: "2026-10-31",
+    scripture: scripture("PSA.103.1-5"),
+    reflection: [
+      p("The psalm opens with a man talking to himself. David tells his own soul to praise the Lord, as you might nudge a friend who has drifted off. Even he needed reminding."),
+      p("The reason he gives is memory. Do not forget, he says, and then he starts a list: sins forgiven, a life redeemed, love and mercy like a crown. Gratitude fades when blessings stay general. It comes back when we name them one by one."),
+      p("Look at where the list begins. Forgiveness is first. Later in the psalm David measures it: as far as the east is from the west ([[PSA.103.12]]). Worship grows out of grace received."),
+      quote("PSA.103.8"),
+      p("David is not denying that life is hard or short. He says that our days are like grass ([[PSA.103.15]]). He praises God with his eyes open, because the love he is singing about lasts longer than the grass does."),
+    ],
+    application: [
+      "Write your own list of benefits. Aim for ten, and make them specific.",
+      "Read [[PSA.103]] aloud, as if you were speaking to your own soul.",
+      "Thank one person today who has been a sign of God’s kindness to you.",
+    ],
+    questions: [
+      "What makes you forget God’s goodness?",
+      "Which of the gifts in these five verses do you most need to remember today?",
+      "How might worship look different if it began with what God has done?",
+    ],
+    prayer:
+      "Father, I forget so quickly. Bring Your kindness back to my mind, and turn my remembering into praise. Thank You for forgiving me in Christ. Amen.",
+  },
+];

@@ -1,6 +1,7 @@
 import createMiddleware from "next-intl/middleware";
 import { NextResponse, type NextRequest } from "next/server";
 import { routing } from "./i18n/routing";
+import { isMissingContent } from "@/lib/content/repository";
 import { checkBiblePath } from "./lib/bible/address";
 import { isGuestOnlyPath, isProtectedPath } from "./lib/auth/redirects";
 import { updateSession } from "./lib/supabase/proxy";
@@ -18,6 +19,7 @@ const localePrefix = new RegExp(`^/(${routing.locales.join("|")})(?=/|$)`);
  * 4. Bible addresses: a book or chapter that does not exist gets a real 404,
  *    and the default translation's long address leads to the short one. The
  *    page cannot do this itself, because its shell is sent with status 200.
+ *    Devotionals, articles, categories and authors work the same way.
  */
 export default async function proxy(request: NextRequest) {
   const response = handleI18nRouting(request);
@@ -28,6 +30,8 @@ export default async function proxy(request: NextRequest) {
   if (bible?.redirect) {
     return NextResponse.redirect(new URL(`${localeInPath}${bible.redirect}${request.nextUrl.search}`, request.url));
   }
+
+  const missingPage = Boolean(bible?.missing) || isMissingContent(request.nextUrl.pathname.slice(localeInPath.length));
 
   const { userId } = await updateSession(request, response);
 
@@ -43,7 +47,7 @@ export default async function proxy(request: NextRequest) {
     target = new URL(`${prefix}${accountRoutes.dashboard}`, request.url);
   }
   if (!target) {
-    if (!bible?.missing) return response;
+    if (!missingPage) return response;
     // The catch-all page for unknown addresses, which answers with a real 404.
     const missing = new URL(`${localeInPath || `/${routing.defaultLocale}`}/missing-passage`, request.url);
     return NextResponse.rewrite(missing, { headers: response.headers });
