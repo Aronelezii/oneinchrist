@@ -52,7 +52,7 @@
       },
       "grow": {
         "title": "Grow in Faith",
-        "description": "Devotionals and articles to read now, and the Bible study plans, discipleship journeys and courses One in Christ is planning."
+        "description": "Devotionals, articles and Bible reading plans to use now, and the Bible studies, discipleship journeys and courses One in Christ is planning."
       },
       "churches": {
         "title": "Churches & Ministries",
@@ -233,6 +233,14 @@
       "articles": {
         "title": "Articles",
         "description": "Christian articles on the Bible, theology, church history, prayer and following Jesus in everyday life."
+      },
+      "readingPlans": {
+        "title": "Bible Reading Plans",
+        "description": "Bible reading plans with a passage for every day: the New Testament in 90 days, the whole Bible in a year, the Psalms, the Gospels and more."
+      },
+      "myReadingPlans": {
+        "title": "My Reading Plans",
+        "description": "Your Bible reading plans, progress and reminders on this device."
       }
     }
   },
@@ -291,6 +299,8 @@
     "growMenu": {
       "grow": "Grow in Faith",
       "growDescription": "Resources for every stage of faith",
+      "readingPlans": "Reading Plans",
+      "readingPlansDescription": "The Bible, a little every day",
       "devotionals": "Devotionals",
       "devotionalsDescription": "Short reflections on Scripture",
       "articles": "Articles",
@@ -495,7 +505,7 @@
       "features": {
         "bible": {
           "title": "Bible Reading",
-          "description": "Read and search the whole Bible, highlight verses and keep private notes. Available now."
+          "description": "Read and search the whole Bible, follow a reading plan, highlight verses and keep private notes. Available now."
         },
         "devotionals": {
           "title": "Daily Devotionals",
@@ -1249,12 +1259,12 @@
     "hero": {
       "eyebrow": "Grow in Faith",
       "title": "Grow a little every day.",
-      "description": "Devotionals and articles to read today, with more on the way for Christians at every stage — rooted in Scripture and practical for everyday life."
+      "description": "Devotionals, articles and Bible reading plans for today, with more on the way for Christians at every stage — rooted in Scripture and practical for everyday life."
     },
     "status": {
       "badge": "Partly available",
       "title": "Some of this is still planned",
-      "body": "Devotionals and articles are open to everyone. Study plans, journeys, courses and guides are in development and not yet available."
+      "body": "Devotionals, articles and Bible reading plans are open to everyone. Bible studies, journeys, courses and guides are in development and not yet available."
     },
     "intro": {
       "title": "Faith is a journey",
@@ -1268,8 +1278,8 @@
       "description": "What else Grow in Faith is being designed to include.",
       "items": {
         "plans": {
-          "title": "Bible study plans",
-          "description": "Structured studies through books of the Bible and key themes of the Christian faith."
+          "title": "Bible studies",
+          "description": "Guided studies of books of the Bible and key themes of the Christian faith, with notes and teaching."
         },
         "journeys": {
           "title": "Discipleship journeys",
@@ -1329,6 +1339,11 @@
       "description": "A short devotional for today, or an article when you have a little longer.",
       "devotionals": "All devotionals",
       "articles": "All articles"
+    },
+    "plans": {
+      "title": "Bible reading plans",
+      "description": "Choose a plan and read a little every day. Your progress stays on your device.",
+      "all": "All reading plans"
     }
   },
   "ChurchesPage": {
@@ -1766,9 +1781,14 @@
         "badge": "Future phase",
         "grow": {
           "title": "Grow in Faith",
-          "description": "Devotionals, study plans and discipleship journeys for every stage of faith.",
+          "description": "Bible studies, courses and discipleship journeys for every stage of faith.",
           "link": "Preview Grow in Faith"
         }
+      },
+      "plans": {
+        "title": "Bible reading plans",
+        "empty": "Read the Bible a little every day. Choose a plan, and your progress will appear here.",
+        "cta": "Find a reading plan"
       },
       "bible": {
         "continue": "Continue reading",
@@ -3166,6 +3186,342 @@
       "everything": "{total, plural, one {# piece} other {# pieces}} to read",
       "noneTitle": "Nothing matched your search",
       "noneText": "Try fewer or different words, or remove a filter. Looking for a verse? <bible>Search the Bible</bible> instead."
+    }
+  },
+  "PlanProgress": {
+    "actions": {
+      "start": "Start reading",
+      "continue": "Continue with day {day}",
+      "finished": "Plan completed",
+      "save": "Save for later",
+      "saved": "Saved"
+    },
+    "menu": {
+      "label": "Options for {title}",
+      "cancel": "Cancel",
+      "restart": {
+        "action": "Begin again",
+        "title": "Begin this plan again?",
+        "text": "All completed days of “{title}” will be cleared, and you start at day 1. Your reflections stay."
+      },
+      "remove": {
+        "action": "Remove plan",
+        "title": "Remove this plan?",
+        "text": "“{title}” and its completed days will be removed from your plans on this device. Your reflections stay."
+      }
+    },
+    "figures": {
+      "completed": "Days completed",
+      "remaining": "Days remaining",
+      "current": "Current day",
+      "streak": "Days in a row"
+    },
+    "calendar": {
+      "previous": "Previous month",
+      "next": "Next month",
+      "caption": "{month}: you read on {count, plural, =0 {no days} one {# day} other {# days}}",
+      "read": "{count, plural, one {# reading completed} other {# readings completed}}",
+      "summary": "{count, plural, =0 {No readings completed this month.} one {You read on # day this month.} other {You read on # days this month.}}"
+    },
+    "card": {
+      "title": "Your progress",
+      "started": "Started on {date}",
+      "percent": "{percent, number}%",
+      "notStarted": "Start the plan to keep track of the days you have read. You can read at your own pace: a missed day is not a problem, you simply continue where you were.",
+      "onDevice": "Your progress is kept on this device only, not in your account. It is lost if you clear your browser data."
+    },
+    "schedule": {
+      "day": "Day",
+      "done": "completed",
+      "next": "Next",
+      "minutes": "{minutes} min",
+      "part": "Days {from} to {to}",
+      "partDone": "{done} of {total} read"
+    },
+    "daily": {
+      "dayOf": "Day {day} of {total}",
+      "progress": "Progress through the plan",
+      "textSize": "Text size",
+      "ready": "Finished reading?",
+      "readyText": "Mark this day as completed when you have read it. There is no hurry.",
+      "complete": "Mark as completed",
+      "completed": "Day {day} is completed",
+      "completedText": "{completed} of {total} days completed. Come back tomorrow, or read on if you like.",
+      "completedAll": "All {total} days completed.",
+      "goTo": "Go to day {day}",
+      "undo": "Mark as not completed",
+      "notStored": "Your browser is not keeping data, so your progress will be lost when you close the page."
+    },
+    "reflection": {
+      "title": "My reflection",
+      "about": "Only you can see this. It is kept in this browser on this device, not in your account.",
+      "label": "Your reflection on this reading",
+      "placeholder": "What stood out to you? What would you like to pray?",
+      "save": "Save reflection",
+      "delete": "Delete",
+      "saved": "Saved on this device.",
+      "deleted": "Reflection deleted.",
+      "notStored": "Your browser is not keeping data, so this text will be lost when you close the page."
+    },
+    "completion": {
+      "title": "You have read it all",
+      "text": "You came to the end of this plan. Thank God for what you have read, and take your time before you begin something new.",
+      "facts": {
+        "days": "Days completed",
+        "finishedOn": "Completed on",
+        "startedOn": "Started on",
+        "dates": "Dates you read on",
+        "coverage": "Read from"
+      },
+      "share": "Share this plan",
+      "shareNote": "Only the plan is shared, not your progress or reflections.",
+      "shareText": "I have just finished this Bible reading plan: {title}",
+      "copied": "Link to the plan copied.",
+      "failed": "That did not work. Please try again.",
+      "next": "When you are ready for more",
+      "nextText": "Other plans you may enjoy."
+    },
+    "dashboard": {
+      "yours": "Your reading plans",
+      "open": "All my plans and reminders",
+      "noneActive": "You are not following a plan at the moment.",
+      "active": "Active plans",
+      "activeEmptyTitle": "No active plans",
+      "activeEmptyText": "Start a reading plan and it will appear here, with the day you have reached.",
+      "find": "Find a reading plan",
+      "currentDay": "Day {day} of {total}",
+      "progressOf": "Progress in {title}",
+      "doneAndLeft": "{completed, plural, one {# day} other {# days}} completed, {remaining} to go",
+      "figures": "Your reading in figures",
+      "figuresNote": "These figures are only for you. What matters is not how many days you read, but whom you meet when you do.",
+      "figure": {
+        "readings": "Readings completed",
+        "dates": "Days with reading",
+        "streak": "Days in a row",
+        "plans": "Plans completed"
+      },
+      "calendar": "Calendar",
+      "history": "Reading history",
+      "historyEmpty": "Readings you complete will be listed here.",
+      "historyEntry": "{title}, day {day}",
+      "historyAll": "Show all {count}",
+      "completed": "Completed plans",
+      "completedEmpty": "Plans you finish will be listed here.",
+      "completedOn": "Completed on {date}",
+      "saved": "Saved plans",
+      "savedEmpty": "Save a plan to find it here later.",
+      "unsave": "Remove {title} from saved plans",
+      "days": "{count, plural, one {# day} other {# days}}"
+    },
+    "reminders": {
+      "title": "Reading reminders",
+      "noticeTitle": "Reminders are not sent yet",
+      "noticeText": "You can choose your settings now, and they are kept on this device. One in Christ cannot send reminders at the moment. Until it can, an alarm on your phone works well.",
+      "enabled": "Remind me to read",
+      "enabledHint": "Takes effect when reminders become available.",
+      "when": "When to remind me",
+      "time": "Preferred reading time",
+      "timeZone": "Time zone",
+      "deviceZone": "Same as this device ({zone})",
+      "deviceZoneUnknown": "Same as this device",
+      "frequency": "How often",
+      "frequencies": {
+        "daily": "Every day",
+        "weekdays": "Monday to Friday",
+        "custom": "Chosen days"
+      },
+      "days": "Days of the week",
+      "noDays": "Choose at least one day.",
+      "save": "Save settings",
+      "saved": "Settings saved on this device.",
+      "notStored": "Your browser is not keeping data, so these settings will be lost when you close the page."
+    }
+  },
+  "Plans": {
+    "name": "Bible reading plans",
+    "hero": {
+      "eyebrow": "Bible reading plans",
+      "title": "The Bible, a little every day",
+      "description": "A reading plan tells you what to read today, so that all you have to do is begin. Choose one week with Jesus, a month in the Psalms or a year through the whole Bible.",
+      "browse": "Browse all plans",
+      "mine": "My reading plans"
+    },
+    "intro": {
+      "title": "How a reading plan works",
+      "text": "You do not need an account, and you cannot fall behind. The plan waits for you.",
+      "steps": {
+        "choose": {
+          "title": "Choose a plan",
+          "text": "Look at how long it takes and how much there is to read each day. If you are new to the Bible, begin with a short one."
+        },
+        "read": {
+          "title": "Read today’s passage",
+          "text": "Each day opens in the Bible reader. Afterwards there are questions to think about and a place for your own thoughts."
+        },
+        "continue": {
+          "title": "Continue where you were",
+          "text": "Mark the days you have read. If you miss a day, you simply go on from there. Your progress stays on your device."
+        }
+      }
+    },
+    "sections": {
+      "featured": {
+        "title": "Featured plans",
+        "text": "Good places to begin."
+      },
+      "browse": {
+        "title": "Find a plan",
+        "text": "All plans, or only those of one kind."
+      },
+      "popular": {
+        "title": "Popular plans",
+        "text": "Chosen by the editors. We do not count what visitors read."
+      },
+      "kinds": {
+        "title": "Plans for every reader",
+        "text": "By experience, by part of the Bible and by subject."
+      }
+    },
+    "shelves": {
+      "beginner": {
+        "title": "For beginners",
+        "text": "Clear readings to start with.",
+        "more": "All beginner plans"
+      },
+      "short": {
+        "title": "Short daily readings",
+        "text": "Three weeks or less, with a few minutes a day.",
+        "more": "All plans"
+      },
+      "old": {
+        "title": "Old Testament",
+        "text": "The Bible that Jesus read.",
+        "more": "All Old Testament plans"
+      },
+      "new": {
+        "title": "New Testament",
+        "text": "Jesus and the first churches.",
+        "more": "All New Testament plans"
+      },
+      "complete": {
+        "title": "The full Bible",
+        "text": "From the first page to the last.",
+        "more": "All complete Bible plans"
+      },
+      "topical": {
+        "title": "By subject",
+        "text": "Faith, prayer, forgiveness, hope and the seasons of the year.",
+        "more": "All plans"
+      },
+      "recent": {
+        "title": "Recently added",
+        "text": "The newest plans.",
+        "more": "All plans"
+      }
+    },
+    "categories": {
+      "label": "Plan categories",
+      "all": "All plans"
+    },
+    "search": {
+      "label": "Search reading plans",
+      "submit": "Search",
+      "results": "{total, plural, =0 {No plans} one {# plan} other {# plans}} for “{query}”",
+      "count": "{total, plural, one {# plan} other {# plans}}",
+      "clear": "Clear search",
+      "noneTitle": "No plans found",
+      "noneText": "Try another word, such as the name of a book of the Bible, or look through all plans."
+    },
+    "experience": {
+      "sequential": "From beginning to end",
+      "chronological": "In order of events",
+      "thematic": "By theme",
+      "gospel": "With Jesus in the Gospels",
+      "book": "Book by book",
+      "family": "For families",
+      "short": "Short daily readings"
+    },
+    "coverage": {
+      "bible": "Whole Bible",
+      "old": "Whole Old Testament",
+      "new": "Whole New Testament",
+      "count": "{count, plural, one {# book} other {# books}} of the Bible"
+    },
+    "facts": {
+      "duration": "{count, plural, one {# day} other {# days}}",
+      "readings": "{count, plural, one {# daily reading} other {# daily readings}}",
+      "minutes": "About {minutes} min a day",
+      "difficulty": {
+        "easy": "Easy",
+        "moderate": "Moderate",
+        "challenging": "Challenging"
+      }
+    },
+    "details": {
+      "about": "About this plan",
+      "audience": "Who it is for",
+      "learn": "What you will learn",
+      "objectives": "What you will do",
+      "how": "How to read",
+      "books": "{count, plural, one {Book} other {Books}} of the Bible in this plan",
+      "schedule": "Reading schedule",
+      "scheduleText": "You can open any day, in any order. Reading times are estimates.",
+      "more": "Other plans you may enjoy"
+    },
+    "daily": {
+      "day": "Day {day}",
+      "minutes": "About {minutes} {minutes, plural, one {minute} other {minutes}} to read",
+      "passages": "Today’s reading",
+      "open": "Open in the Bible reader",
+      "questions": "To think about",
+      "navigation": "Days of this plan",
+      "previous": "Previous: day {day}",
+      "next": "Next: day {day}",
+      "schedule": "See the whole schedule",
+      "metaTitle": "Day {day}: {plan}",
+      "metaDescription": "Day {day} of the Bible reading plan {plan}: {passages}."
+    },
+    "mine": {
+      "eyebrow": "Bible reading plans",
+      "title": "My reading plans",
+      "description": "Where you are in your plans, what you have read and what you saved. All of this is kept on this device only, not in your account.",
+      "all": "All reading plans"
+    },
+    "sample": {
+      "planTitle": "This is a demonstration plan",
+      "planText": "The passages have been checked against the text of the Bible, but no editor, pastor or theologian has reviewed the schedule, the order of readings or the questions yet.",
+      "listTitle": "These are demonstration plans",
+      "listText": "Plans marked “Sample” show how this section works. Their passages have been checked against the text of the Bible, but the schedules and questions have not had an editorial review."
+    },
+    "groups": {
+      "title": "Reading together",
+      "text": "One day, families, friends and churches will be able to follow a plan together here. This is planned and not available yet.",
+      "items": {
+        "plan": {
+          "title": "Shared plans",
+          "description": "Choose one plan for the whole group."
+        },
+        "schedule": {
+          "title": "A common schedule",
+          "description": "Agree on a starting date and the days on which you read."
+        },
+        "progress": {
+          "title": "Group progress",
+          "description": "See where the group is, shown only as a total."
+        },
+        "members": {
+          "title": "Group members",
+          "description": "Invite people, and decide yourself whether they see your progress."
+        },
+        "reflections": {
+          "title": "Shared reflections",
+          "description": "Share a thought about the day’s reading with your group."
+        },
+        "statistics": {
+          "title": "Completed together",
+          "description": "Look back on what you have read as a group, without rankings."
+        }
+      }
     }
   }
 }

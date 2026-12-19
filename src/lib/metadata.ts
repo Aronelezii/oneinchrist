@@ -4,6 +4,7 @@ import { getPathname } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
 import type { publicBibleRoutes } from "@/lib/bible/paths";
 import type { contentRoutes } from "@/lib/content/paths";
+import type { planRoutes } from "@/lib/plans/paths";
 import { siteConfig, type AppRoute } from "@/lib/site";
 
 export type PageKey =
@@ -19,6 +20,7 @@ export type PageKey =
   | "bibleTranslations"
   | "devotionals"
   | "articles"
+  | "readingPlans"
   | "grow"
   | "churches"
   | "about"
@@ -45,7 +47,7 @@ export async function buildPageMetadata({
 }: {
   locale: AppLocale;
   page: PageKey;
-  href: AppRoute | (typeof publicBibleRoutes)[number] | (typeof contentRoutes)[keyof typeof contentRoutes];
+  href: AppRoute | (typeof publicBibleRoutes)[number] | (typeof contentRoutes)[keyof typeof contentRoutes] | typeof planRoutes.home;
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "Metadata" });
   return describePage({
@@ -180,7 +182,8 @@ export type PrivatePageKey =
   | "bibleHighlights"
   | "bibleNotes"
   | "bibleHistory"
-  | "bibleProgress";
+  | "bibleProgress"
+  | "myReadingPlans";
 
 export async function buildPrivatePageMetadata({
   locale,

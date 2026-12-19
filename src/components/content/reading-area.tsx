@@ -9,14 +9,14 @@ import { cn } from "@/lib/utils";
 import { updateDevice, useReadingDevice } from "./reading-store";
 
 /** Text sizes, as a multiple of the normal one. */
-const scales = [0.9, 1, 1.15, 1.3];
+export const textScales = [0.9, 1, 1.15, 1.3];
 
 const toolClass =
   "inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-full px-2.5 font-heading text-sm font-semibold text-navy transition-colors hover:bg-navy/5 disabled:opacity-35 disabled:hover:bg-transparent";
 
-/** Shares the page's address, or copies it where there is no share sheet. */
-async function sharePage(title: string): Promise<"copied" | "failed" | null> {
-  const url = window.location.href.split("#")[0];
+/** Shares the page’s address (or another one), or copies it where there is no share sheet. */
+export async function sharePage(title: string, address?: string): Promise<"copied" | "failed" | null> {
+  const url = address ?? window.location.href.split("#")[0];
   try {
     if (typeof navigator.share === "function") {
       await navigator.share({ title, url });
@@ -45,7 +45,7 @@ export function ReadingArea({ item, children }: { item: SavedItem; children: Rea
   const resize = (step: number) => {
     const textSize = Math.min(deviceLimits.maxTextSize, Math.max(0, device.textSize + step));
     updateDevice((d) => ({ ...d, textSize }));
-    setStatus(t("tools.sizeStatus", { percent: Math.round(scales[textSize] * 100) }));
+    setStatus(t("tools.sizeStatus", { percent: Math.round(textScales[textSize] * 100) }));
   };
   const toggleSaved = () => {
     const kept = updateDevice((d) => withSaved(d, item, !saved));
@@ -57,7 +57,7 @@ export function ReadingArea({ item, children }: { item: SavedItem; children: Rea
   };
 
   return (
-    <div ref={text} style={{ "--reading-scale": scales[device.textSize], "--reader-accent": "var(--color-gold)" } as React.CSSProperties}>
+    <div ref={text} style={{ "--reading-scale": textScales[device.textSize], "--reader-accent": "var(--color-gold)" } as React.CSSProperties}>
       <div className="sticky top-18 z-30 border-b border-line bg-white/95 backdrop-blur-sm print:hidden">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-1 px-3 sm:px-8">
           <p className="hidden min-w-0 flex-1 truncate font-heading text-sm font-semibold text-slate md:block">{item.title}</p>

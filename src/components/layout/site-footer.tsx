@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import { Logo } from "@/components/brand/logo";
 import { Link } from "@/i18n/navigation";
 import { contentRoutes } from "@/lib/content/paths";
+import { planRoutes } from "@/lib/plans/paths";
 import { authRoutes, routes, siteConfig } from "@/lib/site";
 
 export function SiteFooter({ year }: { year: number }) {
@@ -17,6 +18,7 @@ export function SiteFooter({ year }: { year: number }) {
         { href: routes.community, label: tNav("community") },
         { href: routes.bible, label: tNav("bible") },
         { href: routes.grow, label: tNav("grow") },
+        { href: planRoutes.home, label: tNav("growMenu.readingPlans") },
         { href: contentRoutes.devotionals, label: tNav("growMenu.devotionals") },
         { href: contentRoutes.articles, label: tNav("growMenu.articles") },
         { href: routes.churches, label: tNav("churches") },

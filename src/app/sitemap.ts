@@ -7,6 +7,8 @@ import { activeTranslations } from "@/lib/bible/translations";
 import { authorPath, categoryPath, contentPath, contentRoutes } from "@/lib/content/paths";
 import { getAuthors, getCategories, getLatest } from "@/lib/content/repository";
 import { absoluteUrl } from "@/lib/metadata";
+import { planCategoryPath, planPath, planRoutes } from "@/lib/plans/paths";
+import { getPlanCategories, getPlans } from "@/lib/plans/repository";
 import { routes, socialRoutes } from "@/lib/site";
 
 const priorities: Partial<Record<string, number>> = {
@@ -39,6 +41,16 @@ async function publishedContent() {
   ];
 }
 
+/** Reviewed reading plans, and the categories that have one. */
+async function publishedPlans() {
+  const [plans, categories] = await Promise.all([getPlans(), getPlanCategories()]);
+  const published = plans.filter((p) => p.status === "published");
+  return [
+    ...published.map((p) => planPath(p.slug)),
+    ...categories.filter((c) => published.some((p) => p.categories.includes(c.slug))).map((c) => planCategoryPath(c.slug)),
+  ];
+}
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const passages = activeTranslations.flatMap(({ id }) =>
     books.flatMap((book) => [
@@ -54,6 +66,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     contentRoutes.devotionals,
     contentRoutes.articles,
     ...(await publishedContent()),
+    planRoutes.home,
+    ...(await publishedPlans()),
     ...passages,
   ];
   return pages.flatMap((href) =>

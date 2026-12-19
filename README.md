@@ -1,8 +1,8 @@
-# One in Christ — Phase 6
+# One in Christ — Phase 8
 
 **One Gospel. One Community. One Mission.**
 
-The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. **Phase 5 adds the Bible reading platform:** the whole Bible in a licensed translation, navigation by book and chapter, search, a comfortable reader, private highlights, bookmarks and notes, reading history and progress, a verse of the day, and sharing to the community. **Phase 6 extends the Bible section:** short addresses for every book and chapter, popular books and passages, Scripture collections, search suggestions, a scroll indicator in the reader, and recent chapters and favourite books kept in the browser. Groups, messaging, prayer requests, video and live streams are not built yet.
+The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. **Phase 5 adds the Bible reading platform:** the whole Bible in a licensed translation, navigation by book and chapter, search, a comfortable reader, private highlights, bookmarks and notes, reading history and progress, a verse of the day, and sharing to the community. **Phase 6 extends the Bible section:** short addresses for every book and chapter, popular books and passages, Scripture collections, search suggestions, a scroll indicator in the reader, and recent chapters and favourite books kept in the browser. **Phase 7 adds devotionals and articles**, and **Phase 8 adds Bible reading plans:** 16 demonstration plans with a page for every day, progress, a calendar, reflections and reminder settings, kept in the browser. Groups, messaging, prayer requests, video and live streams are not built yet.
 
 ## Tech stack
 
@@ -65,7 +65,12 @@ npm run check:links -- http://localhost:3000
 | `/bible/search` | Search by word, phrase, reference or book name |
 | `/bible/translations` | Translations with license, source and credit line |
 | `/bible/bookmarks`, `/bible/highlights`, `/bible/notes`, `/bible/history`, `/bible/progress` | Your own study data (sign-in required, private to you) |
-| `/grow` | Grow in Faith: latest devotionals and articles, and the planned study plans, journeys and courses |
+| `/grow` | Grow in Faith: latest devotionals and articles, featured reading plans, and the planned studies, journeys and courses |
+| `/reading-plans` | Bible reading plans: featured, popular, search, categories, and plans for every kind of reader |
+| `/reading-plans/category/[slug]` | Plans in one of 15 categories, with search |
+| `/reading-plans/[slug]` | One plan: description, audience, books, objectives, your progress and the whole schedule |
+| `/reading-plans/[slug]/day/[day]` | One day: passages with links to the reader, questions, reflection, mark as completed |
+| `/reading-plans/my-plans` | Active, completed and saved plans, figures, calendar, history and reminder settings |
 | `/devotionals`, `/articles` | Landing pages: today’s devotional, featured, latest, popular, categories, browse all |
 | `/devotionals/[slug]`, `/articles/[slug]` | Reading pages with text size, progress, saving, notes, copying and sharing |
 | `/devotionals/category/[slug]`, `/articles/category/[slug]` | Everything in one category |
@@ -130,6 +135,7 @@ src/
       bible/[...passage]/     Book and chapter pages (the reader)
       community/              Social network
       grow/  churches/        Planned-feature preview pages
+      reading-plans/          Plans, their days, categories and the reader’s own plans
       about/  mission/  statement-of-faith/  contact/
       privacy/  terms/        Draft legal pages
       opengraph-image.tsx     Generated social sharing card
@@ -144,6 +150,7 @@ src/
     preview/    Preview-page blocks: planned-feature grid, intro split, value list,
                 discipleship journey and church profile mockups
     content/    Devotionals and articles: cards, reading tools, notes, landing pages
+    plans/      Reading plans: cards, schedule, daily reading, progress, calendar, reminders
     bible/      Reader, verse menu, reading settings, notes, lists, verse of the day
     contact/    Contact form (client-side validation)
     auth/       Auth page shell and forms
@@ -163,7 +170,8 @@ src/
     bible/      Canon, versification, references, translation registry, text provider,
                 search, verse of the day, study queries and Server Actions
     content/    Models, repository (the only data access), references, device storage
-  content/      Sample devotionals, articles, categories and authors
+    plans/      Models, repository, passages, schedules, progress calculations, group types
+  content/      Sample devotionals, articles, categories, authors and reading plans
   types/        next-intl type augmentation (typed message keys)
   proxy.ts      Locale routing, Supabase session refresh, protected-route redirects
 data/bible/     Bible text, one folder per translation (read-only, made by the import script)
@@ -209,6 +217,27 @@ scripts/check-links.mjs  scripts/import-bible.mjs
 - Covers point to the photo registry. Uploaded covers need a Storage bucket and an entry in `next.config.ts`.
 
 **Personal features.** Saved pieces, notes and text size are kept in `localStorage` through `src/components/content/reading-store.ts`, for visitors and members alike, and the interface says that they are on this device only. To keep them in accounts, replace its reads and writes with Server Actions and private tables, as the Bible section does.
+
+## Bible reading plans
+
+**Models** are in `src/lib/plans/types.ts`. A `ReadingPlan` has its texts, cover, experience, difficulty, categories and `days`. A `ReadingDay` has a number, an optional title, `passages` (book, first and last chapter, optional verses) and optional questions. Duration, reading time, coverage and the list of books are calculated from the days, never typed by hand.
+
+**Schedules** are in `src/content/plans/`. Plans on selected passages list them by hand with `schedule()`. Plans through whole books use `spread()`, which divides the chapters over the days so that each day has about the same number of verses. A passage that does not exist stops the build. Tests check every schedule against the bundled Bible text, and that a plan for the whole Bible or a Testament has every chapter once.
+
+**Demonstration content.** All 16 plans have `status: "demo"`: labelled, `noindex` and left out of the sitemap. After an editorial review, set `status: "published"`.
+
+**Progress** is calculated in `src/lib/plans/progress.ts` from the days the reader marked as completed and the date of each:
+
+- Percent = completed ÷ total days, with one decimal (24 of 90 is 26.7%). It shows 100% only when every day is done.
+- The current day is the first day that is not completed, whatever the date, so nobody falls behind.
+- The streak counts calendar days in a row with a completed reading, up to today or yesterday, so it does not break before today is over. Dates are those of the reader’s own time zone.
+
+**Moving to Supabase.** Two files change:
+
+- `src/lib/plans/repository.ts` reads the plans. Rewrite its functions as queries. `isMissingPlan` runs in the proxy and needs a quick lookup there.
+- `src/components/plans/plan-store.ts` keeps the reader’s data (`PlanDevice`) in `localStorage`. Replace its reads and writes with Server Actions and private tables: one row per plan started (member, plan, start date), one per completed day (member, plan, day, date), and tables for saved plans, reflections and reminder settings. Then add `/reading-plans/my-plans` to the protected paths.
+
+**Reminders** are settings only, and the page says that nothing is sent. Sending needs a scheduled job that reads the time, days and time zone, and an email or push service. **Reading together** is prepared as types in `src/lib/plans/groups.ts` and shown as planned.
 
 ## SEO
 
@@ -380,7 +409,7 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 
 **Render.** `render.yaml` is a Render Blueprint for a Node web service (`npm ci && npm run build`, then `npm start`). In the Render dashboard choose **New → Blueprint**, select the GitHub repository and fill in the environment variables it asks for. Set `NEXT_PUBLIC_SITE_URL` to the service address (for example `https://oneinchrist.onrender.com`). Without Supabase variables the public site works, and account and community pages say they are not connected yet. After adding a custom domain, update `NEXT_PUBLIC_SITE_URL` and the Supabase redirect URLs, then redeploy.
 
-## Not yet implemented (by design, up to Phase 7)
+## Not yet implemented (by design, up to Phase 8)
 
 - Messaging, groups, video, prayer requests and live streams.
 - Email notifications. Notifications are in-app only; the email preferences are saved for later.
@@ -391,7 +420,8 @@ The app is a standard Next.js app and deploys to Vercel or any Node.js host with
 - Social sign-in (Google, Apple), multi-factor authentication and data export.
 - A member directory. People search in Explore finds members by name or username, never private profiles; the “discoverable” setting still controls only search-engine indexing.
 - Submitting the contact form. The form validates input but states clearly that nothing is sent.
-- Studies, reading plans, and the church and ministry network. The Grow and Churches pages describe them as planned.
+- Reading plans in the member’s account (they stay on the device), sending reading reminders, and reading a plan as a group.
+- Studies, and the church and ministry network. The Grow and Churches pages describe them as planned.
 - More Bible translations. Each needs a confirmed license (see [Translations and licensing](#translations-and-licensing)).
 - Translations other than English. The preferred-language setting is saved for when they arrive.
 - Official social media links: add them to `siteConfig.social` when the accounts exist.

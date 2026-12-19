@@ -17,6 +17,7 @@ import { Suspense } from "react";
 import { AccountPage, Panel, PanelSkeleton } from "@/components/account/account-ui";
 import { ContinueReadingPanel } from "@/components/bible/continue-reading-panel";
 import { DailyVerse } from "@/components/bible/daily-verse";
+import { ContinuePlan } from "@/components/plans/reading-plan-dashboard";
 import { UserAvatar } from "@/components/account/user-avatar";
 import { FormAlert } from "@/components/forms/form-alert";
 import { ButtonLink } from "@/components/shared/button-link";
@@ -24,6 +25,9 @@ import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { requireAccount, type Account } from "@/lib/auth/session";
 import { buildPrivatePageMetadata } from "@/lib/metadata";
+import { planRoutes } from "@/lib/plans/paths";
+import { getPlans } from "@/lib/plans/repository";
+import { summaryOf } from "@/lib/plans/types";
 import { avatarUrl } from "@/lib/supabase/env";
 import { accountRoutes, memberProfilePath, routes, socialRoutes } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -44,11 +48,12 @@ function completionItems({ profile, settings }: Account) {
 }
 
 async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/dashboard">["searchParams"] }) {
-  const [account, query, t, format] = await Promise.all([
+  const [account, query, t, format, plans] = await Promise.all([
     requireAccount(accountRoutes.dashboard),
     searchParams,
     getTranslations("Account"),
     getFormatter(),
+    getPlans(),
   ]);
   const { profile, settings, roles, user } = account;
   const firstName = profile.full_name.split(/\s+/)[0] ?? profile.full_name;
@@ -170,6 +175,20 @@ async function Dashboard({ searchParams }: { searchParams: PageProps<"/[locale]/
           <DailyVerse />
         </div>
         <ContinueReadingPanel userId={user.id} />
+
+        <div className="lg:col-span-3">
+          <ContinuePlan
+            plans={plans.map(summaryOf)}
+            fallback={
+              <Panel title={t("dashboard.plans.title")}>
+                <p className="leading-7 text-slate">{t("dashboard.plans.empty")}</p>
+                <ButtonLink href={planRoutes.home} variant="outline" size="default" arrow className="mt-5">
+                  {t("dashboard.plans.cta")}
+                </ButtonLink>
+              </Panel>
+            }
+          />
+        </div>
 
         <Panel title={t("dashboard.account.title")} className="lg:col-span-3">
           <dl className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

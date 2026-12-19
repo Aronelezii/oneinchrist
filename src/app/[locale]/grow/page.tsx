@@ -6,6 +6,7 @@ import { IntroSplit } from "@/components/preview/intro-split";
 import { JourneyPreview } from "@/components/preview/journey-preview";
 import { PlannedFeatureGrid } from "@/components/preview/planned-feature-grid";
 import { PreviewPageHeader } from "@/components/preview/preview-page-header";
+import { ReadingPlanGrid } from "@/components/plans/plan-card";
 import { ButtonLink } from "@/components/shared/button-link";
 import { Container } from "@/components/shared/container";
 import { CtaBand } from "@/components/shared/cta-band";
@@ -15,6 +16,8 @@ import type { AppLocale } from "@/i18n/routing";
 import { contentRoutes } from "@/lib/content/paths";
 import { getFeatured, getLatest } from "@/lib/content/repository";
 import { buildPageMetadata } from "@/lib/metadata";
+import { planRoutes } from "@/lib/plans/paths";
+import { getFeaturedPlans } from "@/lib/plans/repository";
 import { routes } from "@/lib/site";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/grow">): Promise<Metadata> {
@@ -32,11 +35,12 @@ const features = [
 const stages = ["exploring", "new", "growing", "leading"] as const;
 
 export default async function GrowPage() {
-  const [t, tCommon, devotionals, articles] = await Promise.all([
+  const [t, tCommon, devotionals, articles, plans] = await Promise.all([
     getTranslations("GrowPage"),
     getTranslations("Common"),
     getLatest("devotional", 2),
     getFeatured("article"),
+    getFeaturedPlans(3),
   ]);
 
   return (
@@ -61,7 +65,19 @@ export default async function GrowPage() {
         </Container>
       </Section>
 
-      <Section tone="canvas" className="pt-0 sm:pt-0 lg:pt-0">
+      <Section tone="white">
+        <Container>
+          <SectionHeading title={t("plans.title")} description={t("plans.description")} />
+          <div className="mt-12">
+            <ReadingPlanGrid plans={plans} />
+          </div>
+          <ButtonLink href={planRoutes.home} size="default" arrow className="mt-8">
+            {t("plans.all")}
+          </ButtonLink>
+        </Container>
+      </Section>
+
+      <Section tone="canvas">
         <Container>
           <SectionHeading title={t("features.title")} description={t("features.description")} />
           <PlannedFeatureGrid
