@@ -13,6 +13,7 @@ export function SubmitButton({
   variant,
   size = "lg",
   pending: forcedPending,
+  disabled = false,
 }: {
   children: React.ReactNode;
   pendingLabel: string;
@@ -20,6 +21,8 @@ export function SubmitButton({
   variant?: React.ComponentProps<typeof Button>["variant"];
   size?: React.ComponentProps<typeof Button>["size"];
   pending?: boolean;
+  /** Disabled without a spinner, e.g. during a resend cooldown. */
+  disabled?: boolean;
 }) {
   const status = useFormStatus();
   const pending = forcedPending ?? status.pending;
@@ -28,8 +31,8 @@ export function SubmitButton({
       type="submit"
       size={size}
       variant={variant}
-      disabled={pending}
-      aria-disabled={pending || undefined}
+      disabled={pending || disabled}
+      aria-disabled={pending || disabled || undefined}
       className={cn("disabled:opacity-80", className)}
     >
       {pending && <LoaderCircle aria-hidden="true" className="size-4.5 animate-spin" />}

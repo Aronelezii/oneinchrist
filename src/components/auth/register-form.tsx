@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useActionState, useState } from "react";
 import { FormField, inputClass } from "@/components/forms/form-field";
+import { NameFields } from "@/components/forms/name-fields";
 import { PasswordChecklist } from "@/components/forms/password-checklist";
 import { PasswordInput } from "@/components/forms/password-input";
 import { SubmitButton } from "@/components/forms/submit-button";
@@ -15,8 +16,18 @@ import { authRoutes, routes } from "@/lib/site";
 import { registerSchema } from "@/lib/validation/auth";
 import { ConsentCheckbox } from "./consent-checkbox";
 import { FormError } from "./form-error";
+import { PasswordStrengthIndicator } from "./password-strength-indicator";
 
 const linkClass = "font-semibold text-blue underline underline-offset-4";
+
+function fillTimeZone(input: HTMLInputElement | null) {
+  if (!input || input.value) return;
+  try {
+    input.value = Intl.DateTimeFormat().resolvedOptions().timeZone ?? "";
+  } catch {
+    // Leave it empty; the account starts in UTC and can be changed later.
+  }
+}
 
 export function RegisterForm() {
   const t = useTranslations("Auth");
@@ -31,20 +42,14 @@ export function RegisterForm() {
     <form action={action} onSubmit={validation.onSubmit} noValidate className="space-y-6">
       <FormError error={state.formError} hasFieldErrors={validation.hasErrors} />
 
-      <FormField label={t("register.fullName")} error={errors.fullName} required>
-        {(props) => (
-          <Input
-            {...props}
-            name="fullName"
-            autoComplete="name"
-            maxLength={80}
-            defaultValue={state.values?.fullName}
-            placeholder={t("register.fullNamePlaceholder")}
-            onChange={() => validation.clear("fullName")}
-            className={inputClass}
-          />
-        )}
-      </FormField>
+      {/* The device's time zone, filled in by the browser; the server falls back to UTC. */}
+      <input type="hidden" name="timezone" defaultValue="" ref={fillTimeZone} />
+
+      <NameFields
+        errors={errors}
+        defaults={{ firstName: state.values?.firstName, lastName: state.values?.lastName }}
+        onClear={validation.clear}
+      />
 
       <FormField label={t("common.email")} error={errors.email} required>
         {(props) => (
@@ -68,7 +73,12 @@ export function RegisterForm() {
         label={t("register.password")}
         error={errors.password}
         required
-        hint={<PasswordChecklist password={password} />}
+        hint={
+          <div className="space-y-3">
+            <PasswordStrengthIndicator password={password} />
+            <PasswordChecklist password={password} />
+          </div>
+        }
       >
         {(props) => (
           <PasswordInput

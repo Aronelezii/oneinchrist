@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { LogoutButton } from "@/components/auth/logout-button";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 import { settingsSections } from "./settings-sections";
@@ -24,7 +25,6 @@ export function SettingsNav() {
                   current
                     ? "bg-navy text-white"
                     : "text-ink/75 hover:bg-white hover:text-navy",
-                  key === "account" && !current && "text-destructive/90 hover:text-destructive",
                 )}
               >
                 <Icon aria-hidden="true" className="size-4.5" />
@@ -34,6 +34,10 @@ export function SettingsNav() {
           );
         })}
       </ul>
+      <LogoutButton
+        formClassName="mt-4 hidden border-t border-line pt-4 lg:block"
+        className="h-11 w-full rounded-xl px-3.5 text-ink/75 hover:bg-white hover:text-navy"
+      />
     </nav>
   );
 }

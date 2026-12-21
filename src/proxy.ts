@@ -9,6 +9,9 @@ import { updateSession } from "./lib/supabase/proxy";
 import { accountRoutes, authRoutes } from "./lib/site";
 
 const handleI18nRouting = createMiddleware(routing);
+
+const hadSessionCookie = (request: NextRequest) =>
+  request.cookies.getAll().some((c) => /^sb-.+-auth-token(\.\d+)?$/.test(c.name));
 const localePrefix = new RegExp(`^/(${routing.locales.join("|")})(?=/|$)`);
 
 /**
@@ -46,6 +49,9 @@ export default async function proxy(request: NextRequest) {
   if (!userId && isProtectedPath(path)) {
     target = new URL(`${prefix}${authRoutes.login}`, request.url);
     target.searchParams.set("next", `${path}${search}`);
+    // Auth cookies were sent but no longer hold a valid session: it expired
+    // or was revoked (for example by "sign out everywhere").
+    if (hadSessionCookie(request)) target.searchParams.set("status", "session-expired");
   } else if (userId && isGuestOnlyPath(path)) {
     target = new URL(`${prefix}${accountRoutes.dashboard}`, request.url);
   }

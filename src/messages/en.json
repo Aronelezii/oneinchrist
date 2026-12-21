@@ -115,8 +115,8 @@
         "description": "Change your password and manage sessions."
       },
       "settingsAccount": {
-        "title": "Delete account",
-        "description": "Permanently delete your One in Christ account."
+        "title": "Account settings",
+        "description": "Your personal information and account details."
       },
       "memberProfile": {
         "title": "Member profile",
@@ -1436,7 +1436,11 @@
     "termsRequired": "Please agree to the Terms of Service to continue.",
     "privacyRequired": "Please agree to the Privacy Policy to continue.",
     "nameRequired": "Please enter your name.",
-    "nameTooLong": "Please use 80 characters or fewer.",
+    "firstNameRequired": "Please enter your first name.",
+    "lastNameRequired": "Please enter your last name.",
+    "nameTooLong": "Please use {nameMax} characters or fewer.",
+    "nameInvalid": "Please remove unusual characters from this name.",
+    "timezoneInvalid": "Please choose a time zone from the list.",
     "usernameRequired": "Please choose a username.",
     "usernameFormat": "Use 3–30 lowercase letters, numbers or underscores, starting and ending with a letter or number.",
     "usernameReserved": "This username is reserved. Please choose another.",
@@ -1471,7 +1475,10 @@
       "wrongPassword": "That password is incorrect.",
       "usernameTaken": "This username is already taken.",
       "uploadFailed": "That couldn’t be saved. Please try again.",
-      "deleteUnavailable": "Account deletion is temporarily unavailable. Please try again later."
+      "deleteUnavailable": "Account deletion is temporarily unavailable. Please try again later.",
+      "network": "We couldn’t reach the server. Check your internet connection and try again.",
+      "emailUnchanged": "That’s already your email address.",
+      "recoveryRequired": "For your security, open the reset link from your email again, or change your password in Settings → Security."
     },
     "notConfigured": {
       "title": "Accounts aren’t switched on yet",
@@ -1517,6 +1524,10 @@
         "accountDeleted": {
           "title": "Your account has been deleted",
           "body": "Thank you for being part of One in Christ. You’re always welcome back."
+        },
+        "sessionExpired": {
+          "title": "Your session has ended",
+          "body": "For your security, please log in again to continue."
         }
       }
     },
@@ -1524,8 +1535,6 @@
       "eyebrow": "Join One in Christ",
       "title": "Create your account",
       "description": "It’s free, and we only ask for what we need.",
-      "fullName": "Full name",
-      "fullNamePlaceholder": "Your name",
       "password": "Password",
       "confirmPassword": "Confirm password",
       "acceptTerms": "I agree to the <link>Terms of Service</link>.",
@@ -1564,8 +1573,15 @@
         "body": "Check your spam or promotions folder, or send a new link.",
         "submit": "Send a new link",
         "submitting": "Sending…",
-        "success": "If an unverified account exists for this address, a new verification link is on its way."
-      }
+        "success": "If an unverified account exists for this address, a new verification link is on its way.",
+        "cooldown": "You can send another link in {seconds, plural, one {# second} other {# seconds}}."
+      },
+      "status": {
+        "label": "Verification status",
+        "pending": "Waiting for verification",
+        "verified": "Verified"
+      },
+      "backToLogin": "Return to log in"
     },
     "forgot": {
       "eyebrow": "Account recovery",
@@ -1596,6 +1612,31 @@
         "body": "Request a new link to reset your password.",
         "cta": "Request a new link"
       }
+    },
+    "names": {
+      "firstName": "First name",
+      "lastName": "Last name"
+    },
+    "passwordStrength": {
+      "label": "Password strength",
+      "levels": {
+        "empty": "Not entered yet",
+        "weak": "Weak",
+        "fair": "Fair",
+        "good": "Good",
+        "strong": "Strong"
+      },
+      "hint": "Longer passphrases are stronger — try a few unrelated words."
+    },
+    "logout": {
+      "label": "Log out",
+      "pending": "Logging out…"
+    },
+    "errorBoundary": {
+      "title": "Something went wrong",
+      "body": "We couldn’t complete that request. Your details are safe — please try again.",
+      "retry": "Try again",
+      "home": "Go to the home page"
     }
   },
   "Account": {
@@ -1651,7 +1692,6 @@
       }
     },
     "profileForm": {
-      "fullName": "Full name",
       "username": "Username",
       "usernameHint": "Your profile address will be {url}",
       "usernameChecking": "Checking availability…",
@@ -1840,23 +1880,23 @@
         "language": "Language",
         "notifications": "Notifications",
         "security": "Security",
-        "account": "Delete account",
+        "account": "Account",
         "safety": "Safety"
       },
       "overview": {
-        "profile": "Your photo, name, username, bio and location.",
+        "profile": "Your public profile: username, bio and location.",
         "privacy": "Who can see your profile, and what they see.",
         "language": "The language you’d like to use.",
         "notifications": "How One in Christ may contact you.",
         "security": "Your password and signed-in devices.",
-        "account": "Permanently delete your account.",
+        "account": "Your name, photo, email, language, time zone — and account deletion.",
         "safety": "Blocked and muted members, and moderation decisions."
       },
       "profile": {
         "title": "Profile",
-        "description": "This information appears on your profile, according to your privacy settings.",
-        "photoTitle": "Profile photo",
-        "detailsTitle": "Profile details"
+        "description": "What other members see on your profile.",
+        "detailsTitle": "Profile details",
+        "accountHint": "Your name and profile picture are in <link>Account settings</link>."
       },
       "privacy": {
         "title": "Privacy",
@@ -1892,7 +1932,7 @@
         "title": "Security",
         "description": "Keep your account safe.",
         "emailTitle": "Email address",
-        "emailNote": "Your email is used to sign in and is never shown on your profile. Changing it isn’t available yet; please use the contact page if you need help.",
+        "emailNote": "Your email is used to sign in and is never shown on your profile. You can change it in Settings → Account.",
         "passwordTitle": "Change password",
         "passwordDescription": "You’ll stay signed in on this device. Other devices will be signed out.",
         "currentPassword": "Current password",
@@ -1903,11 +1943,41 @@
         "success": "Your password has been changed, and your other devices have been signed out.",
         "sessionsTitle": "Sign out everywhere",
         "sessionsBody": "Sign out of One in Christ on every device, including this one. Useful if you’ve used a shared or lost device.",
-        "sessionsCta": "Sign out of all devices"
+        "sessionsCta": "Sign out of all devices",
+        "emailLink": "Change email address"
       },
       "account": {
-        "title": "Delete account",
-        "description": "Permanently delete your One in Christ account and profile.",
+        "title": "Account",
+        "description": "Your personal information, sign-in email and account details.",
+        "personalTitle": "Personal information",
+        "personalDescription": "Your name is shown on your profile and posts. Your time zone is used for reading plans and reminders.",
+        "photoTitle": "Profile picture",
+        "timezone": "Time zone",
+        "timezoneHint": "Detected from your device when you joined. Currently {time} there.",
+        "language": "Preferred language",
+        "emailTitle": "Email address",
+        "emailCurrent": "Current address",
+        "emailNote": "Used to sign in and never shown on your profile. To change it, enter the new address and your password. We’ll send a confirmation link; the change only happens once it’s confirmed.",
+        "emailNew": "New email address",
+        "emailPassword": "Your password",
+        "emailSubmit": "Change email",
+        "emailSubmitting": "Sending confirmation…",
+        "emailSuccess": "Check {email} for a confirmation link. If secure email change is on, you’ll also get a link at your current address — open both to finish.",
+        "emailChanged": {
+          "title": "Email confirmation received",
+          "body": "If you were asked to confirm from both addresses, make sure you’ve opened both links. Your sign-in email below updates once the change is complete."
+        },
+        "detailsTitle": "Account details",
+        "createdAt": "Account created",
+        "status": "Account status",
+        "statuses": {
+          "active": "Active",
+          "suspended": "Suspended",
+          "deactivated": "Deactivated"
+        },
+        "userId": "Account ID",
+        "dangerTitle": "Delete account",
+        "dangerDescription": "Permanently delete your One in Christ account and profile.",
         "warningTitle": "This can’t be undone",
         "consequences": [
           "Your profile, username, profile photo, settings and preferences will be permanently deleted.",

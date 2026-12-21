@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { useActionState, useState } from "react";
 import { FormField } from "@/components/forms/form-field";
 import { PasswordChecklist } from "@/components/forms/password-checklist";
+import { PasswordStrengthIndicator } from "./password-strength-indicator";
 import { PasswordInput } from "@/components/forms/password-input";
 import { SubmitButton } from "@/components/forms/submit-button";
 import { mergeErrors, useClientValidation } from "@/components/forms/use-client-validation";
@@ -22,7 +23,13 @@ export function ResetPasswordForm() {
   return (
     <form action={action} onSubmit={validation.onSubmit} noValidate className="space-y-6">
       <FormError error={state.formError} hasFieldErrors={validation.hasErrors} />
-      <FormField label={t("password")} error={errors.password} hint={<PasswordChecklist password={password} />}>
+      <FormField label={t("password")} error={errors.password} hint={
+          <div className="space-y-3">
+            <PasswordStrengthIndicator password={password} />
+            <PasswordChecklist password={password} />
+          </div>
+        }
+      >
         {(props) => (
           <PasswordInput
             {...props}

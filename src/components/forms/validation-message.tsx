@@ -2,7 +2,7 @@
 
 import { CircleAlert } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { passwordPolicy, DELETE_CONFIRMATION_WORD } from "@/lib/validation/auth";
+import { nameRules, passwordPolicy, DELETE_CONFIRMATION_WORD } from "@/lib/validation/auth";
 import { bioLimit } from "@/lib/validation/profile";
 import type { ValidationKey } from "@/lib/validation/shared";
 
@@ -10,6 +10,7 @@ export const validationArgs = {
   min: passwordPolicy.min,
   max: passwordPolicy.max,
   bioMax: bioLimit,
+  nameMax: nameRules.max,
   word: DELETE_CONFIRMATION_WORD,
 };
 

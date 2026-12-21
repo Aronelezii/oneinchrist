@@ -1,0 +1,218 @@
+{
+  "Validation": {
+    "required": "Kjo fushë është e detyrueshme.",
+    "emailInvalid": "Shkruani një adresë email të vlefshme, p.sh. emri@shembull.com.",
+    "emailTooLong": "Kjo adresë email është shumë e gjatë.",
+    "passwordTooShort": "Përdorni të paktën {min} karaktere.",
+    "passwordTooLong": "Përdorni jo më shumë se {max} karaktere.",
+    "passwordLetter": "Përfshini të paktën një shkronjë.",
+    "passwordNumber": "Përfshini të paktën një numër.",
+    "passwordMismatch": "Fjalëkalimet nuk përputhen.",
+    "passwordSame": "Zgjidhni një fjalëkalim të ndryshëm nga ai aktual.",
+    "termsRequired": "Ju lutemi pranoni Kushtet e Shërbimit për të vazhduar.",
+    "privacyRequired": "Ju lutemi pranoni Politikën e Privatësisë për të vazhduar.",
+    "nameRequired": "Ju lutemi shkruani emrin tuaj.",
+    "firstNameRequired": "Ju lutemi shkruani emrin tuaj.",
+    "lastNameRequired": "Ju lutemi shkruani mbiemrin tuaj.",
+    "nameTooLong": "Ju lutemi përdorni {nameMax} karaktere ose më pak.",
+    "nameInvalid": "Ju lutemi hiqni karakteret e pazakonta nga ky emër.",
+    "timezoneInvalid": "Ju lutemi zgjidhni një zonë kohore nga lista.",
+    "usernameRequired": "Ju lutemi zgjidhni një emër përdoruesi.",
+    "usernameFormat": "Përdorni 3–30 shkronja të vogla, numra ose nënvija, duke filluar dhe mbaruar me shkronjë ose numër.",
+    "usernameReserved": "Ky emër përdoruesi është i rezervuar. Ju lutemi zgjidhni një tjetër.",
+    "usernameTaken": "Ky emër përdoruesi është i zënë.",
+    "bioTooLong": "Ju lutemi mbajeni përshkrimin në {bioMax} karaktere ose më pak.",
+    "countryInvalid": "Ju lutemi zgjidhni një shtet nga lista.",
+    "cityTooLong": "Ju lutemi përdorni 80 karaktere ose më pak.",
+    "languageInvalid": "Ju lutemi zgjidhni një gjuhë nga lista.",
+    "visibilityInvalid": "Ju lutemi zgjidhni kush mund ta shohë profilin tuaj.",
+    "interestInvalid": "Ju lutemi zgjidhni nga interesat e listuara.",
+    "deleteConfirmation": "Shkruani {word} me shkronja të mëdha për ta konfirmuar.",
+    "summary": "Ju lutemi korrigjoni fushat e theksuara."
+  },
+  "Auth": {
+    "common": {
+      "email": "Adresa email",
+      "emailPlaceholder": "emri@shembull.com",
+      "password": "Fjalëkalimi",
+      "showPassword": "Shfaq fjalëkalimin",
+      "hidePassword": "Fshih fjalëkalimin",
+      "backToLogin": "Kthehu te hyrja"
+    },
+    "errors": {
+      "generic": "Diçka shkoi keq. Ju lutemi provoni përsëri pas pak.",
+      "notConfigured": "Llogaritë nuk janë ende të disponueshme në këtë faqe. Ju lutemi kthehuni së shpejti.",
+      "invalidCredentials": "Adresa email ose fjalëkalimi është i pasaktë.",
+      "emailNotConfirmed": "Ju lutemi verifikoni adresën tuaj email para se të hyni.",
+      "rateLimited": "Shumë përpjekje. Ju lutemi prisni disa minuta dhe provoni përsëri.",
+      "weakPassword": "Ju lutemi zgjidhni një fjalëkalim më të fortë.",
+      "samePassword": "Zgjidhni një fjalëkalim të ndryshëm nga ai aktual.",
+      "sessionExpired": "Sesioni juaj ka skaduar. Ju lutemi hyni përsëri.",
+      "wrongPassword": "Ky fjalëkalim është i pasaktë.",
+      "usernameTaken": "Ky emër përdoruesi është i zënë.",
+      "uploadFailed": "Ndryshimi nuk u ruajt. Ju lutemi provoni përsëri.",
+      "deleteUnavailable": "Fshirja e llogarisë nuk është e mundur për momentin. Ju lutemi provoni më vonë.",
+      "network": "Nuk arritëm të lidhemi me serverin. Kontrolloni lidhjen me internetin dhe provoni përsëri.",
+      "emailUnchanged": "Kjo është tashmë adresa juaj email.",
+      "recoveryRequired": "Për sigurinë tuaj, hapni përsëri lidhjen e rivendosjes nga emaili, ose ndryshoni fjalëkalimin te Cilësimet → Siguria."
+    },
+    "notConfigured": {
+      "title": "Llogaritë nuk janë aktivizuar ende",
+      "body": "Ky version i One in Christ nuk është i lidhur me shërbimin e llogarive, prandaj regjistrimi dhe hyrja nuk janë të disponueshme. Pjesa tjetër e faqes funksionon si zakonisht."
+    },
+    "shell": {
+      "title": "Një Ungjill. Një Bashkësi. Një Mision.",
+      "body": "Llogaria juaj është vendi juaj në një bashkësi globale në rritje – për të eksploruar besimin, për t’u rritur në Fjalën e Perëndisë dhe, ndërsa vijnë veçori të reja, për t’u lidhur me besimtarë anembanë botës.",
+      "points": [
+        "Anëtarësimi është falas",
+        "Emaili juaj nuk shfaqet kurrë publikisht",
+        "Ju zgjidhni kush e sheh profilin tuaj"
+      ]
+    },
+    "passwordRules": {
+      "title": "Fjalëkalimi juaj duhet të ketë",
+      "length": "{min}–{max} karaktere",
+      "letter": "Të paktën një shkronjë",
+      "number": "Të paktën një numër",
+      "met": "plotësuar",
+      "notMet": "ende i paplotësuar"
+    },
+    "login": {
+      "eyebrow": "Mirë se u kthyet",
+      "title": "Hyr",
+      "description": "Gëzohemi që ju shohim përsëri.",
+      "remember": "Më mbaj të identifikuar në këtë pajisje",
+      "forgot": "Keni harruar fjalëkalimin?",
+      "submit": "Hyr",
+      "submitting": "Duke hyrë…",
+      "noAccount": "I ri në One in Christ?",
+      "register": "Krijo një llogari",
+      "resend": "Ridërgo emailin e verifikimit",
+      "status": {
+        "passwordUpdated": {
+          "title": "Fjalëkalimi juaj u përditësua",
+          "body": "Për sigurinë tuaj, jeni nxjerrë nga të gjitha pajisjet. Hyni me fjalëkalimin e ri."
+        },
+        "signedOutEverywhere": {
+          "title": "Jeni nxjerrë nga të gjitha pajisjet",
+          "body": "Hyni përsëri për të vazhduar."
+        },
+        "accountDeleted": {
+          "title": "Llogaria juaj u fshi",
+          "body": "Faleminderit që ishit pjesë e One in Christ. Jeni gjithmonë të mirëpritur të ktheheni."
+        },
+        "sessionExpired": {
+          "title": "Sesioni juaj ka përfunduar",
+          "body": "Për sigurinë tuaj, ju lutemi hyni përsëri për të vazhduar."
+        }
+      }
+    },
+    "register": {
+      "eyebrow": "Bashkohuni me One in Christ",
+      "title": "Krijoni llogarinë tuaj",
+      "description": "Është falas dhe kërkojmë vetëm atë që na nevojitet.",
+      "password": "Fjalëkalimi",
+      "confirmPassword": "Konfirmoni fjalëkalimin",
+      "acceptTerms": "Pranoj <link>Kushtet e Shërbimit</link>.",
+      "acceptPrivacy": "E kam lexuar dhe e pranoj <link>Politikën e Privatësisë</link>.",
+      "legalNote": "Të dy dokumentet janë drafte në shqyrtim ligjor. Do t’ju njoftojmë para se të ndryshojnë.",
+      "submit": "Krijo llogarinë",
+      "submitting": "Duke krijuar llogarinë…",
+      "hasAccount": "Keni tashmë një llogari?",
+      "login": "Hyr"
+    },
+    "verify": {
+      "eyebrow": "Edhe një hap",
+      "title": "Verifikoni adresën tuaj email",
+      "sent": {
+        "title": "Kontrolloni emailin tuaj",
+        "body": "Nëse kjo adresë mund të përdoret për një llogari të re, i kemi dërguar një lidhje verifikimi. Hapni lidhjen për të aktivizuar llogarinë.",
+        "sentTo": "Dërguar te {email}",
+        "steps": [
+          "Hapni emailin nga One in Christ.",
+          "Zgjidhni lidhjen e verifikimit.",
+          "Do të ktheheni këtu për të krijuar profilin tuaj."
+        ],
+        "already": "Jeni regjistruar tashmë me këtë adresë? <login>Hyni</login> ose <reset>rivendosni fjalëkalimin</reset>."
+      },
+      "verified": {
+        "title": "Emaili juaj u verifikua",
+        "body": "Faleminderit – llogaria juaj është aktive. Le të krijojmë profilin tuaj.",
+        "cta": "Krijo profilin tim"
+      },
+      "invalid": {
+        "title": "Kjo lidhje është e pavlefshme ose ka skaduar",
+        "body": "Lidhjet e verifikimit mund të përdoren vetëm një herë dhe skadojnë pas njëfarë kohe. Kërkoni një lidhje të re më poshtë."
+      },
+      "resend": {
+        "title": "Nuk e morët?",
+        "body": "Kontrolloni dosjen e postës së padëshiruar ose të promovimeve, ose dërgoni një lidhje të re.",
+        "submit": "Dërgo një lidhje të re",
+        "submitting": "Duke dërguar…",
+        "success": "Nëse ekziston një llogari e paverifikuar për këtë adresë, një lidhje e re verifikimi është rrugës.",
+        "cooldown": "Mund të dërgoni një lidhje tjetër pas {seconds, plural, one {# sekonde} other {# sekondash}}."
+      },
+      "status": {
+        "label": "Statusi i verifikimit",
+        "pending": "Në pritje të verifikimit",
+        "verified": "I verifikuar"
+      },
+      "backToLogin": "Kthehu te hyrja"
+    },
+    "forgot": {
+      "eyebrow": "Rikuperimi i llogarisë",
+      "title": "Rivendosni fjalëkalimin",
+      "description": "Shkruani adresën email të llogarisë dhe do t’ju dërgojmë një lidhje për të zgjedhur një fjalëkalim të ri.",
+      "submit": "Dërgo lidhjen e rivendosjes",
+      "submitting": "Duke dërguar…",
+      "success": {
+        "title": "Kontrolloni emailin tuaj",
+        "body": "Nëse ekziston një llogari për këtë adresë, së shpejti do të merrni një lidhje për rivendosjen e fjalëkalimit."
+      },
+      "expired": {
+        "title": "Kjo lidhje rivendosjeje ka skaduar",
+        "body": "Lidhjet e rivendosjes mund të përdoren vetëm një herë dhe skadojnë pas njëfarë kohe. Kërkoni një të re më poshtë."
+      },
+      "remembered": "E kujtuat fjalëkalimin?"
+    },
+    "reset": {
+      "eyebrow": "Rikuperimi i llogarisë",
+      "title": "Zgjidhni një fjalëkalim të ri",
+      "description": "Fjalëkalimi i ri zëvendëson të vjetrin dhe do të nxirreni nga të gjitha pajisjet.",
+      "password": "Fjalëkalimi i ri",
+      "confirmPassword": "Konfirmoni fjalëkalimin e ri",
+      "submit": "Përditëso fjalëkalimin",
+      "submitting": "Duke përditësuar…",
+      "invalid": {
+        "title": "Kjo lidhje rivendosjeje është e pavlefshme ose ka skaduar",
+        "body": "Kërkoni një lidhje të re për të rivendosur fjalëkalimin.",
+        "cta": "Kërko një lidhje të re"
+      }
+    },
+    "names": {
+      "firstName": "Emri",
+      "lastName": "Mbiemri"
+    },
+    "passwordStrength": {
+      "label": "Forca e fjalëkalimit",
+      "levels": {
+        "empty": "Ende i pashkruar",
+        "weak": "I dobët",
+        "fair": "Mesatar",
+        "good": "I mirë",
+        "strong": "I fortë"
+      },
+      "hint": "Frazat më të gjata janë më të forta – provoni disa fjalë që nuk lidhen me njëra-tjetrën."
+    },
+    "logout": {
+      "label": "Dil",
+      "pending": "Duke dalë…"
+    },
+    "errorBoundary": {
+      "title": "Diçka shkoi keq",
+      "body": "Nuk arritëm ta përfundojmë kërkesën. Të dhënat tuaja janë të sigurta – ju lutemi provoni përsëri.",
+      "retry": "Provo përsëri",
+      "home": "Shko te faqja kryesore"
+    }
+  }
+}

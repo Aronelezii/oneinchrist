@@ -8,6 +8,7 @@ export type Json = string | number | boolean | null | { [key: string]: Json | un
 
 export type AppRole = "member" | "church_leader" | "ministry" | "moderator" | "admin" | "super_admin";
 export type ProfileVisibility = "public" | "members" | "private";
+export type AccountStatus = "active" | "suspended" | "deactivated";
 export type PostCategory =
   | "faith"
   | "testimonies"
@@ -306,7 +307,14 @@ export type Database = {
         Row: {
           id: string;
           username: string | null;
+          /** Derived from first_name and last_name by a trigger. */
           full_name: string;
+          first_name: string;
+          last_name: string | null;
+          /** IANA time zone, validated by the database. */
+          timezone: string;
+          /** Read-only for users. */
+          account_status: AccountStatus;
           avatar_path: string | null;
           bio: string | null;
           country: string | null;
@@ -324,7 +332,9 @@ export type Database = {
         Insert: never;
         Update: {
           username?: string | null;
-          full_name?: string;
+          first_name?: string;
+          last_name?: string | null;
+          timezone?: string;
           avatar_path?: string | null;
           bio?: string | null;
           country?: string | null;

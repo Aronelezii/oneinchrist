@@ -5,7 +5,6 @@ import { settingsSections } from "@/components/account/settings-sections";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { buildPrivatePageMetadata } from "@/lib/metadata";
-import { cn } from "@/lib/utils";
 import { SettingsHeader } from "./settings-header";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/settings">): Promise<Metadata> {
@@ -26,12 +25,7 @@ export default function SettingsOverviewPage() {
               href={href}
               className="group flex h-full items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-soft transition-shadow hover:shadow-lift sm:p-6"
             >
-              <span
-                className={cn(
-                  "flex size-11 shrink-0 items-center justify-center rounded-xl",
-                  key === "account" ? "bg-destructive/8 text-destructive" : "bg-navy/6 text-navy",
-                )}
-              >
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-navy/6 text-navy">
                 <Icon aria-hidden="true" className="size-5" />
               </span>
               <span className="min-w-0 flex-1">

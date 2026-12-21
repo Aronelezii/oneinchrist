@@ -1,8 +1,8 @@
-# One in Christ — Phase 8
+# One in Christ — Phase 9
 
 **One Gospel. One Community. One Mission.**
 
-The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. **Phase 5 adds the Bible reading platform:** the whole Bible in a licensed translation, navigation by book and chapter, search, a comfortable reader, private highlights, bookmarks and notes, reading history and progress, a verse of the day, and sharing to the community. **Phase 6 extends the Bible section:** short addresses for every book and chapter, popular books and passages, Scripture collections, search suggestions, a scroll indicator in the reader, and recent chapters and favourite books kept in the browser. **Phase 7 adds devotionals and articles**, and **Phase 8 adds Bible reading plans:** 16 demonstration plans with a page for every day, progress, a calendar, reflections and reminder settings, kept in the browser. Groups, messaging, prayer requests, video and live streams are not built yet.
+The website for One in Christ, a Christian digital platform that helps people discover Jesus Christ, grow in faith, connect with other believers, and share the Gospel. Phases 1 and 2 built the public website and preview pages for planned features. **Phase 3 adds user accounts:** registration with email verification, sign-in, password reset, profiles with photos, privacy settings, onboarding, a personal dashboard, account settings and account deletion, backed by Supabase Auth, Postgres (with Row Level Security) and Storage. **Phase 4 adds the Christian social network:** a community feed, posts with photos and Bible verses, comments and replies, likes, follows, bookmarks, hashtags, search, notifications, blocking and muting, reporting, a moderation dashboard with an audit trail, and appeals. **Phase 5 adds the Bible reading platform:** the whole Bible in a licensed translation, navigation by book and chapter, search, a comfortable reader, private highlights, bookmarks and notes, reading history and progress, a verse of the day, and sharing to the community. **Phase 6 extends the Bible section:** short addresses for every book and chapter, popular books and passages, Scripture collections, search suggestions, a scroll indicator in the reader, and recent chapters and favourite books kept in the browser. **Phase 7 adds devotionals and articles**, and **Phase 8 adds Bible reading plans:** 16 demonstration plans with a page for every day, progress, a calendar, reflections and reminder settings, kept in the browser. **Phase 9 completes authentication and accounts:** first and last name at sign-up, time zone and account status on every profile, a full Account settings page (personal information, photo, language, time zone, verified email change, account details), a password strength meter, a resend cooldown, recovery-only password resets, expired-session messages, and sign-in screens prepared in Albanian and Swedish. Groups, messaging, prayer requests, video and live streams are not built yet.
 
 ## Tech stack
 
@@ -88,7 +88,8 @@ npm run check:links -- http://localhost:3000
 | `/onboarding` | Four steps: Welcome, Profile (photo, name, username, bio), optional Interests, Finish |
 | `/dashboard` | Welcome, profile completion, quick links, account info, clearly labelled upcoming features |
 | `/profile` | Your own profile as others may see it |
-| `/settings` and `/settings/profile`, `privacy`, `safety`, `language`, `notifications`, `security`, `account` | Account settings, including password change, sign out everywhere and account deletion |
+| `/settings/account` | Personal information (first and last name, time zone, preferred language), profile picture, email change (verified by Supabase), account created date and status, account deletion |
+| `/settings` and `/settings/profile`, `privacy`, `safety`, `language`, `notifications`, `security` | Public profile, privacy, safety, language, notifications, password change and sign out everywhere |
 | `/u/<username>` | Old Phase 3 profile address; permanently redirects to `/profile/<username>` |
 | `/auth/confirm` | Route handler for links in authentication emails |
 
@@ -113,7 +114,8 @@ Account and private community pages (create, bookmarks, following, notifications
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | In production | The site's public base URL, with no trailing slash. It is used for canonical URLs, Open Graph tags, `sitemap.xml`, `robots.txt` and the links in authentication emails. It defaults to `http://localhost:3000`. **No official domain has been chosen yet.** |
 | `NEXT_PUBLIC_SUPABASE_URL` | For accounts | Supabase project URL. |
-| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | For accounts | Supabase publishable (anon) key. It is public by design; Row Level Security protects the data. |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | For accounts | Supabase publishable key (`sb_publishable_…`). It is public by design; Row Level Security protects the data. |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Alternative | The legacy anon key, read only if the publishable key is not set. |
 | `SUPABASE_SECRET_KEY` | For account deletion | Supabase secret (service-role) key. **Server only**: it is read only in `src/lib/supabase/admin.ts` (marked `server-only`) and used only to delete an account after re-authentication. Never prefix it with `NEXT_PUBLIC_`. Without it, deletion shows an “unavailable” message. |
 
 | `DAILY_VERSE_TIMEZONE` | No | IANA time zone, such as `Europe/Stockholm`, in which the verse of the day changes at midnight. Default: `UTC`. |
@@ -276,13 +278,19 @@ select id, 'super_admin' from auth.users where email = 'person@example.org';
 
 After that, roles are changed with `public.set_user_role(target, role, grant)` by staff, following the hierarchy below. There is no screen for managing roles yet. Give someone the `moderator` role to let them use `/admin/moderation`.
 
+**Phase 9 migration.** `20261221000100_profile_identity.sql` adds `first_name`, `last_name`, `timezone` and `account_status` to `profiles`, splits existing full names into first and last name, and replaces `handle_new_user` so sign-up stores the names and the browser's time zone (unknown zones become UTC; roles and status are never read from sign-up data). Users may update only their names and time zone; `full_name` follows automatically.
+
+**Password resets** only work right after following a recovery link: `/auth/confirm` sets a 15-minute, httpOnly `oic_recovery` cookie bound to the user, and both `/reset-password` and its Server Action require it. An ordinary signed-in session changes its password in Settings → Security, with the current password.
+
+**Translations.** `src/messages/sq.json` and `sv.json` contain the `Auth` and `Validation` namespaces in Albanian and Swedish (a test keeps their keys and arguments identical to English). Other text falls back to English. The languages are not switched on in `src/i18n/config.ts` yet, and the translations should be reviewed by native speakers first.
+
 **Community migrations.** `20261214000100_social.sql` creates the community tables, functions and policies, and `20261214000200_post_media_storage.sql` creates the private `post-media` bucket. The first one enables the `pg_trgm` extension (in the `extensions` schema, as on Supabase) for people search.
 
 ## Database
 
 | Table | Contents | Access (Row Level Security) |
 | --- | --- | --- |
-| `profiles` | id (= auth user), full_name, username (unique, 3–30 `a-z 0-9 _`, reserved names blocked), avatar_path, bio (≤ 280), country (ISO code), city, consent and onboarding timestamps | Owner reads and updates only the editable columns; staff can read. Others see profiles only through `get_public_profile` |
+| `profiles` | id (= auth user), first_name, last_name, full_name (derived from them by a trigger, not writable by users), timezone (IANA, checked against the database's zone list), account_status (`active` / `suspended` / `deactivated`, never writable by users), username (unique, 3–30 `a-z 0-9 _`, reserved names blocked), avatar_path, bio (≤ 280), country (ISO code), city, consent and onboarding timestamps | Owner reads and updates only the editable columns; staff can read. Others see profiles only through `get_public_profile` |
 | `user_settings` | profile_visibility (`public` / `members` / `private`, default `members`), show_bio, show_country, discoverable (default off), email and in-app notification preferences, preferred_language, interests | Owner only |
 | `user_roles` | user_id, role, granted_by | Owner and staff can read; **no one can write directly**, only through `set_user_role` |
 | `notifications` | user_id, type, actor, post, comment, moderation action, title, body, internal link, is_read, read_at | Owner reads, marks read and deletes; created **only by database triggers**, never by users (see below) |

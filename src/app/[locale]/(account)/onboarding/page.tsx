@@ -18,6 +18,8 @@ async function Onboarding() {
   return (
     <OnboardingFlow
       initial={{
+        firstName: profile.first_name,
+        lastName: profile.last_name,
         fullName: profile.full_name,
         username: profile.username,
         bio: profile.bio,

@@ -1,6 +1,8 @@
 import type { EmailOtpType } from "@supabase/supabase-js";
+import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import type { NextRequest } from "next/server";
+import { RECOVERY_COOKIE, recoveryCookieOptions } from "@/lib/auth/recovery";
 import { safeNextPath } from "@/lib/auth/redirects";
 import { isSupabaseConfigured } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
@@ -12,7 +14,8 @@ const otpTypes: readonly EmailOtpType[] = ["signup", "email", "recovery", "email
  * Handles links in Supabase emails (verification, password recovery and
  * email change). Supports the recommended token-hash links
  * (`?token_hash=…&type=…`, see supabase/templates) and the default PKCE
- * links (`?code=…`).
+ * links (`?code=…`). The token is checked by Supabase on the server; nothing
+ * in the URL is trusted as proof of verification.
  */
 export async function GET(request: NextRequest) {
   const params = request.nextUrl.searchParams;
@@ -23,24 +26,27 @@ export async function GET(request: NextRequest) {
   const next = safeNextPath(params.get("next"), "");
   const isRecovery = type === "recovery" || next === authRoutes.resetPassword;
 
-  let failed = !isSupabaseConfigured();
-  if (!failed) {
+  let userId: string | null = null;
+  if (isSupabaseConfigured()) {
     const supabase = await createClient();
     if (tokenHash && type) {
-      const { error } = await supabase.auth.verifyOtp({ type, token_hash: tokenHash });
-      failed = Boolean(error);
+      const { data, error } = await supabase.auth.verifyOtp({ type, token_hash: tokenHash });
+      if (!error) userId = data.user?.id ?? null;
     } else if (code) {
-      const { error } = await supabase.auth.exchangeCodeForSession(code);
-      failed = Boolean(error);
-    } else {
-      failed = true;
+      const { data, error } = await supabase.auth.exchangeCodeForSession(code);
+      if (!error) userId = data.user?.id ?? null;
     }
   }
 
-  if (failed) {
+  if (!userId) {
     redirect(isRecovery ? `${authRoutes.forgotPassword}?status=expired` : `${authRoutes.verifyEmail}?status=invalid`);
   }
-  if (isRecovery) redirect(authRoutes.resetPassword);
-  if (type === "email_change") redirect(`${accountRoutes.settingsSecurity}?status=email-changed`);
+  if (isRecovery) {
+    // Allow /reset-password for this user, for a short time, in this browser.
+    (await cookies()).set(RECOVERY_COOKIE, userId, recoveryCookieOptions);
+    redirect(authRoutes.resetPassword);
+  }
+  if (type === "email_change") redirect(`${accountRoutes.settingsAccount}?status=email-changed`);
+  // The verify page checks the session itself before saying "verified".
   redirect(next || `${authRoutes.verifyEmail}?status=verified`);
 }

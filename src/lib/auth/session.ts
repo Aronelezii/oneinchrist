@@ -32,6 +32,18 @@ export const getSessionUser = cache(async (): Promise<SessionUser | null> => {
   return { id: data.claims.sub, email: typeof data.claims.email === "string" ? data.claims.email : "" };
 });
 
+/**
+ * Email verification state of the signed-in user, read from Supabase Auth
+ * (getUser asks the auth server), never from the URL or the browser.
+ */
+export async function getEmailVerification(): Promise<{ signedIn: boolean; verified: boolean }> {
+  if (!isSupabaseConfigured()) return { signedIn: false, verified: false };
+  const supabase = await createClient();
+  const { data, error } = await supabase.auth.getUser();
+  if (error || !data.user) return { signedIn: false, verified: false };
+  return { signedIn: true, verified: Boolean(data.user.email_confirmed_at) };
+}
+
 async function redirectToLogin(nextPath?: string): Promise<never> {
   const locale = await getLocale();
   const query = nextPath ? `?next=${encodeURIComponent(nextPath)}` : "";

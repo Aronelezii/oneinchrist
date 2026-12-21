@@ -14,13 +14,14 @@ import { POST_MEDIA_BUCKET } from "@/lib/social/queries";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { avatarUrl, getSupabaseEnv, SESSION_MODE_COOKIE } from "@/lib/supabase/env";
 import { createClient } from "@/lib/supabase/server";
-import { accountRoutes, authRoutes } from "@/lib/site";
-import { changePasswordSchema, deleteAccountSchema } from "@/lib/validation/auth";
+import { accountRoutes, authConfirmPath, authRoutes, siteConfig } from "@/lib/site";
+import { changeEmailSchema, changePasswordSchema, deleteAccountSchema } from "@/lib/validation/auth";
 import {
   interestsSchema,
   languageSchema,
   notificationsSchema,
   onboardingProfileSchema,
+  personalInfoSchema,
   privacySchema,
   profileSchema,
   usernameSchema,
@@ -86,23 +87,23 @@ async function verifyPassword(user: { id: string; email: string }, password: str
 // -----------------------------------------------------------------------------
 // Profile
 // -----------------------------------------------------------------------------
-export type ProfileField = "fullName" | "username" | "bio" | "country" | "city";
+export type ProfileField = "username" | "bio" | "country" | "city";
 
 export async function updateProfileAction(_prev: FormState<ProfileField>, formData: FormData): Promise<FormState<ProfileField>> {
   const user = await requireUser(accountRoutes.settingsProfile);
   const raw = formToObject(formData);
   const values = Object.fromEntries(
-    (["fullName", "username", "bio", "country", "city"] as const).map((k) => [k, String(raw[k] ?? "")]),
+    (["username", "bio", "country", "city"] as const).map((k) => [k, String(raw[k] ?? "")]),
   ) as Record<ProfileField, string>;
 
   const parsed = profileSchema.safeParse(raw);
   if (!parsed.success) return invalid(toFieldErrors(parsed.error), values);
 
   const supabase = await createClient();
-  const { fullName, username, bio, country, city } = parsed.data;
+  const { username, bio, country, city } = parsed.data;
   const { error } = await supabase
     .from("profiles")
-    .update({ full_name: fullName, username, bio, country, city })
+    .update({ username, bio, country, city })
     .eq("id", user.id);
 
   if (error) {
@@ -111,6 +112,75 @@ export async function updateProfileAction(_prev: FormState<ProfileField>, formDa
   }
   refresh();
   return success();
+}
+
+// -----------------------------------------------------------------------------
+// Personal information (settings → Account)
+// -----------------------------------------------------------------------------
+export type PersonalInfoField = "firstName" | "lastName" | "timezone" | "preferredLanguage";
+
+export async function updatePersonalInfoAction(
+  _prev: FormState<PersonalInfoField>,
+  formData: FormData,
+): Promise<FormState<PersonalInfoField>> {
+  const user = await requireUser(accountRoutes.settingsAccount);
+  const raw = formToObject(formData);
+  const values = Object.fromEntries(
+    (["firstName", "lastName", "timezone", "preferredLanguage"] as const).map((k) => [k, String(raw[k] ?? "")]),
+  ) as Record<PersonalInfoField, string>;
+
+  const parsed = personalInfoSchema.safeParse(raw);
+  if (!parsed.success) return invalid(toFieldErrors(parsed.error), values);
+
+  // Only these columns can be written; RLS limits the update to the user's
+  // own row, and the database refuses unknown time zones.
+  const supabase = await createClient();
+  const { firstName, lastName, timezone, preferredLanguage } = parsed.data;
+  const [profile, settings] = await Promise.all([
+    supabase.from("profiles").update({ first_name: firstName, last_name: lastName, timezone }).eq("id", user.id),
+    supabase.from("user_settings").update({ preferred_language: preferredLanguage }).eq("user_id", user.id),
+  ]);
+  if (profile.error?.code === "23514" && profile.error.message.includes("zone")) {
+    return invalid({ timezone: "timezoneInvalid" }, values);
+  }
+  if (profile.error || settings.error) return errorState("generic", values);
+  refresh();
+  return success();
+}
+
+// -----------------------------------------------------------------------------
+// Email address change (Supabase's verified email-change flow)
+// -----------------------------------------------------------------------------
+export type ChangeEmailField = "email" | "currentPassword";
+
+export async function changeEmailAction(
+  _prev: FormState<ChangeEmailField>,
+  formData: FormData,
+): Promise<FormState<ChangeEmailField>> {
+  const user = await requireUser(accountRoutes.settingsAccount);
+  const raw = formToObject(formData);
+  const values = { email: String(raw.email ?? "") };
+  const parsed = changeEmailSchema.safeParse(raw);
+  if (!parsed.success) return invalid(toFieldErrors(parsed.error), values);
+  if (parsed.data.email === user.email.toLowerCase()) return errorState("emailUnchanged", values);
+  if (!(await rateLimit("change-email", { limit: 3, windowMs: 10 * 60_000 })).ok) return errorState("rateLimited", values);
+
+  // The person at the keyboard must know the password. The change is made on
+  // that freshly authenticated session, which Supabase also requires when
+  // "Secure email change" is on.
+  const fresh = await reauthenticate(user, parsed.data.currentPassword);
+  if (!fresh) return errorState("wrongPassword", values);
+  const { error } = await fresh.auth.updateUser(
+    { email: parsed.data.email },
+    { emailRedirectTo: `${siteConfig.url}${authConfirmPath}` },
+  );
+  await fresh.auth.signOut({ scope: "local" });
+  // An address already used by another account is reported like success, so
+  // this form cannot be used to find out who has an account.
+  if (error && error.code !== "email_exists" && error.code !== "user_already_exists") {
+    return errorState(authErrorKey(error), values);
+  }
+  return { status: "success", values: { email: parsed.data.email }, submittedAt: Date.now() };
 }
 
 /** Live username availability check for the profile and onboarding forms. */
@@ -243,7 +313,7 @@ export async function updateLanguageAction(_prev: FormState, formData: FormData)
 // -----------------------------------------------------------------------------
 // Onboarding
 // -----------------------------------------------------------------------------
-export type OnboardingField = "fullName" | "username" | "bio";
+export type OnboardingField = "firstName" | "lastName" | "username" | "bio";
 
 export async function saveOnboardingProfileAction(
   _prev: FormState<OnboardingField>,
@@ -252,7 +322,8 @@ export async function saveOnboardingProfileAction(
   const user = await requireUser(accountRoutes.onboarding);
   const raw = formToObject(formData);
   const values = {
-    fullName: String(raw.fullName ?? ""),
+    firstName: String(raw.firstName ?? ""),
+    lastName: String(raw.lastName ?? ""),
     username: String(raw.username ?? ""),
     bio: String(raw.bio ?? ""),
   };
@@ -262,7 +333,12 @@ export async function saveOnboardingProfileAction(
   const supabase = await createClient();
   const { error } = await supabase
     .from("profiles")
-    .update({ full_name: parsed.data.fullName, username: parsed.data.username, bio: parsed.data.bio })
+    .update({
+      first_name: parsed.data.firstName,
+      last_name: parsed.data.lastName,
+      username: parsed.data.username,
+      bio: parsed.data.bio,
+    })
     .eq("id", user.id);
   if (error) {
     const fieldError = usernameDbError(error);

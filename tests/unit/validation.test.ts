@@ -25,7 +25,8 @@ const errorsOf = (schema: { safeParse: (v: unknown) => { success: boolean; error
 };
 
 const validRegistration = {
-  fullName: "Maria Svensson",
+  firstName: "Maria",
+  lastName: "Svensson",
   email: "  Maria@Example.COM ",
   password: "faithful2day",
   confirmPassword: "faithful2day",
@@ -58,7 +59,10 @@ describe("registerSchema", () => {
 
   it("rejects malformed emails and blank names", () => {
     expect(errorsOf(registerSchema, { ...validRegistration, email: "not-an-email" }).email).toBe("emailInvalid");
-    expect(errorsOf(registerSchema, { ...validRegistration, fullName: "   " }).fullName).toBe("nameRequired");
+    expect(errorsOf(registerSchema, { ...validRegistration, firstName: "   " }).firstName).toBe("firstNameRequired");
+    expect(errorsOf(registerSchema, { ...validRegistration, lastName: "" }).lastName).toBe("lastNameRequired");
+    expect(errorsOf(registerSchema, { ...validRegistration, lastName: "x".repeat(41) }).lastName).toBe("nameTooLong");
+    expect(errorsOf(registerSchema, { ...validRegistration, firstName: "Ma\u0000ria" }).firstName).toBe("nameInvalid");
   });
 });
 
@@ -121,10 +125,10 @@ describe("usernameSchema", () => {
 });
 
 describe("profileSchema", () => {
-  const valid = { fullName: "Maria", username: "maria", bio: "", country: "", city: "" };
+  const valid = { username: "maria", bio: "", country: "", city: "" };
 
   it("turns empty optional fields into null", () => {
-    expect(profileSchema.parse(valid)).toEqual({ fullName: "Maria", username: "maria", bio: null, country: null, city: null });
+    expect(profileSchema.parse(valid)).toEqual({ username: "maria", bio: null, country: null, city: null });
   });
 
   it("validates country codes and lengths", () => {

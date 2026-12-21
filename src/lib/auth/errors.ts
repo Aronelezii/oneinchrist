@@ -2,8 +2,13 @@ import type { AuthError } from "@supabase/supabase-js";
 import type { AuthErrorKey } from "./form-state";
 
 /** Map Supabase Auth errors to user-facing message keys. Never echo raw messages. */
-export function authErrorKey(error: Pick<AuthError, "code" | "status"> | null | undefined): AuthErrorKey {
+export function authErrorKey(
+  error: (Pick<AuthError, "code" | "status"> & { name?: string }) | null | undefined,
+): AuthErrorKey {
   if (!error) return "generic";
+  // supabase-js reports an unreachable server as a retryable fetch error
+  // with status 0 (offline, DNS failure, timeout).
+  if (error.name === "AuthRetryableFetchError" || error.status === 0) return "network";
   switch (error.code) {
     case "invalid_credentials":
       return "invalidCredentials";

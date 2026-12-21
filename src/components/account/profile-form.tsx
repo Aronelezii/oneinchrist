@@ -16,7 +16,6 @@ import { bioLimit, profileSchema } from "@/lib/validation/profile";
 import { UsernameInput } from "./username-input";
 
 export type ProfileFormValues = {
-  fullName: string;
   username: string | null;
   bio: string | null;
   country: string | null;
@@ -49,21 +48,7 @@ export function ProfileForm({ initial, countries }: { initial: ProfileFormValues
         </FormAlert>
       )}
 
-      <div className="grid gap-6 sm:grid-cols-2">
-        <FormField label={t("profileForm.fullName")} error={errors.fullName} required>
-          {(props) => (
-            <Input
-              {...props}
-              name="fullName"
-              autoComplete="name"
-              maxLength={80}
-              defaultValue={values?.fullName ?? initial.fullName}
-              onChange={() => validation.clear("fullName")}
-              className={inputClass}
-            />
-          )}
-        </FormField>
-
+      <div className="max-w-md">
         <FormField
           label={t("profileForm.username")}
           error={errors.username}

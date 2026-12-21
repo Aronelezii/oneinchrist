@@ -15,11 +15,11 @@ import {
 import { useTranslations } from "next-intl";
 import { useActionState, useEffect, useRef, useState } from "react";
 import { FormError } from "@/components/auth/form-error";
-import { FormField, inputClass } from "@/components/forms/form-field";
+import { FormField } from "@/components/forms/form-field";
+import { NameFields } from "@/components/forms/name-fields";
 import { SubmitButton } from "@/components/forms/submit-button";
 import { mergeErrors, useClientValidation } from "@/components/forms/use-client-validation";
 import { Button, buttonVariants } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Link } from "@/i18n/navigation";
 import {
@@ -46,6 +46,8 @@ const interestIcons = {
 } as const;
 
 type Initial = {
+  firstName: string;
+  lastName: string | null;
   fullName: string;
   username: string | null;
   bio: string | null;
@@ -69,7 +71,7 @@ export function OnboardingFlow({ initial }: { initial: Initial }) {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [step]);
 
-  const firstName = initial.fullName.split(/\s+/)[0] ?? initial.fullName;
+  const firstName = initial.firstName;
 
   return (
     <div className="mx-auto max-w-2xl">
@@ -206,19 +208,14 @@ function ProfileStep({
       </div>
       <form action={action} onSubmit={validation.onSubmit} noValidate className="mt-8 space-y-6">
         <FormError error={state.formError} hasFieldErrors={validation.hasErrors} />
-        <FormField label={t("profileForm.fullName")} error={errors.fullName} required>
-          {(props) => (
-            <Input
-              {...props}
-              name="fullName"
-              autoComplete="name"
-              maxLength={80}
-              defaultValue={state.values?.fullName ?? initial.fullName}
-              onChange={() => validation.clear("fullName")}
-              className={inputClass}
-            />
-          )}
-        </FormField>
+        <NameFields
+          errors={errors}
+          defaults={{
+            firstName: state.values?.firstName ?? initial.firstName,
+            lastName: state.values?.lastName ?? initial.lastName,
+          }}
+          onClear={validation.clear}
+        />
         <FormField label={t("profileForm.username")} error={errors.username} required>
           {(props) => (
             <UsernameInput

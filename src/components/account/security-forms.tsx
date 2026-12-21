@@ -4,6 +4,7 @@ import { LogOut } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useActionState, useState } from "react";
 import { FormError } from "@/components/auth/form-error";
+import { PasswordStrengthIndicator } from "@/components/auth/password-strength-indicator";
 import { FormAlert } from "@/components/forms/form-alert";
 import { FormField } from "@/components/forms/form-field";
 import { PasswordChecklist } from "@/components/forms/password-checklist";
@@ -34,7 +35,13 @@ export function ChangePasswordForm() {
           <PasswordInput {...props} name="currentPassword" autoComplete="current-password" onChange={() => validation.clear("currentPassword")} />
         )}
       </FormField>
-      <FormField label={t("newPassword")} error={errors.password} hint={<PasswordChecklist password={password} />}>
+      <FormField label={t("newPassword")} error={errors.password} hint={
+          <div className="space-y-3">
+            <PasswordStrengthIndicator password={password} />
+            <PasswordChecklist password={password} />
+          </div>
+        }
+      >
         {(props) => (
           <PasswordInput
             {...props}

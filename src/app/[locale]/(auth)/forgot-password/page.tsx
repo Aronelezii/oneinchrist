@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
-import { AuthShell } from "@/components/auth/auth-shell";
-import { EmailRequestForm } from "@/components/auth/email-request-form";
+import { AuthLayout } from "@/components/auth/auth-layout";
+import { ForgotPasswordForm } from "@/components/auth/forgot-password-form";
 import { NotConfiguredNotice } from "@/components/auth/not-configured-notice";
 import { FormAlert } from "@/components/forms/form-alert";
 import { Link } from "@/i18n/navigation";
@@ -31,24 +31,18 @@ export default function ForgotPasswordPage({ searchParams }: PageProps<"/[locale
   const t = useTranslations("Auth.forgot");
   const tCommon = useTranslations("Auth.common");
   return (
-    <AuthShell eyebrow={t("eyebrow")} title={t("title")} description={t("description")}>
+    <AuthLayout eyebrow={t("eyebrow")} title={t("title")} description={t("description")}>
       <NotConfiguredNotice className="mb-6" />
       <Suspense fallback={null}>
         <ExpiredNotice searchParams={searchParams} />
       </Suspense>
-      <EmailRequestForm
-        kind="reset"
-        submitLabel={t("submit")}
-        pendingLabel={t("submitting")}
-        successTitle={t("success.title")}
-        successBody={t("success.body")}
-      />
+      <ForgotPasswordForm />
       <p className="mt-6 text-center text-[0.95rem] text-slate">
         {t("remembered")}{" "}
         <Link href={authRoutes.login} className="font-semibold text-blue underline-offset-4 hover:underline">
           {tCommon("backToLogin")}
         </Link>
       </p>
-    </AuthShell>
+    </AuthLayout>
   );
 }

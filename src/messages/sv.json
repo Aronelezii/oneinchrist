@@ -1,0 +1,218 @@
+{
+  "Validation": {
+    "required": "Fältet är obligatoriskt.",
+    "emailInvalid": "Ange en giltig e-postadress, till exempel namn@exempel.se.",
+    "emailTooLong": "E-postadressen är för lång.",
+    "passwordTooShort": "Använd minst {min} tecken.",
+    "passwordTooLong": "Använd högst {max} tecken.",
+    "passwordLetter": "Ta med minst en bokstav.",
+    "passwordNumber": "Ta med minst en siffra.",
+    "passwordMismatch": "Lösenorden matchar inte.",
+    "passwordSame": "Välj ett lösenord som skiljer sig från ditt nuvarande.",
+    "termsRequired": "Godkänn användarvillkoren för att fortsätta.",
+    "privacyRequired": "Godkänn integritetspolicyn för att fortsätta.",
+    "nameRequired": "Ange ditt namn.",
+    "firstNameRequired": "Ange ditt förnamn.",
+    "lastNameRequired": "Ange ditt efternamn.",
+    "nameTooLong": "Använd högst {nameMax} tecken.",
+    "nameInvalid": "Ta bort ovanliga tecken från namnet.",
+    "timezoneInvalid": "Välj en tidszon i listan.",
+    "usernameRequired": "Välj ett användarnamn.",
+    "usernameFormat": "Använd 3–30 gemena bokstäver, siffror eller understreck. Börja och sluta med en bokstav eller siffra.",
+    "usernameReserved": "Användarnamnet är reserverat. Välj ett annat.",
+    "usernameTaken": "Användarnamnet är redan upptaget.",
+    "bioTooLong": "Håll din presentation till högst {bioMax} tecken.",
+    "countryInvalid": "Välj ett land i listan.",
+    "cityTooLong": "Använd högst 80 tecken.",
+    "languageInvalid": "Välj ett språk i listan.",
+    "visibilityInvalid": "Välj vem som kan se din profil.",
+    "interestInvalid": "Välj bland intressena i listan.",
+    "deleteConfirmation": "Skriv {word} med versaler för att bekräfta.",
+    "summary": "Rätta de markerade fälten."
+  },
+  "Auth": {
+    "common": {
+      "email": "E-postadress",
+      "emailPlaceholder": "namn@exempel.se",
+      "password": "Lösenord",
+      "showPassword": "Visa lösenord",
+      "hidePassword": "Dölj lösenord",
+      "backToLogin": "Tillbaka till inloggningen"
+    },
+    "errors": {
+      "generic": "Något gick fel. Försök igen om en stund.",
+      "notConfigured": "Konton är inte tillgängliga på webbplatsen ännu. Titta in igen snart.",
+      "invalidCredentials": "E-postadressen eller lösenordet är fel.",
+      "emailNotConfirmed": "Bekräfta din e-postadress innan du loggar in.",
+      "rateLimited": "För många försök. Vänta några minuter och försök igen.",
+      "weakPassword": "Välj ett starkare lösenord.",
+      "samePassword": "Välj ett lösenord som skiljer sig från ditt nuvarande.",
+      "sessionExpired": "Din session har gått ut. Logga in igen.",
+      "wrongPassword": "Lösenordet är fel.",
+      "usernameTaken": "Användarnamnet är redan upptaget.",
+      "uploadFailed": "Det gick inte att spara. Försök igen.",
+      "deleteUnavailable": "Det går inte att radera konton just nu. Försök igen senare.",
+      "network": "Vi kunde inte nå servern. Kontrollera din internetanslutning och försök igen.",
+      "emailUnchanged": "Det är redan din e-postadress.",
+      "recoveryRequired": "Av säkerhetsskäl behöver du öppna återställningslänken i e-postmeddelandet igen, eller byta lösenord under Inställningar → Säkerhet."
+    },
+    "notConfigured": {
+      "title": "Konton är inte aktiverade ännu",
+      "body": "Den här versionen av One in Christ är inte ansluten till kontotjänsten, så det går inte att registrera sig eller logga in. Resten av webbplatsen fungerar som vanligt."
+    },
+    "shell": {
+      "title": "Ett evangelium. En gemenskap. Ett uppdrag.",
+      "body": "Ditt konto är din plats i en växande världsvid gemenskap – för att utforska tron, växa i Guds ord och, i takt med att nya funktioner kommer, möta troende runt om i världen.",
+      "points": [
+        "Gratis att gå med",
+        "Din e-postadress visas aldrig offentligt",
+        "Du väljer vem som ser din profil"
+      ]
+    },
+    "passwordRules": {
+      "title": "Ditt lösenord behöver",
+      "length": "{min}–{max} tecken",
+      "letter": "Minst en bokstav",
+      "number": "Minst en siffra",
+      "met": "uppfyllt",
+      "notMet": "inte uppfyllt ännu"
+    },
+    "login": {
+      "eyebrow": "Välkommen tillbaka",
+      "title": "Logga in",
+      "description": "Roligt att se dig igen.",
+      "remember": "Håll mig inloggad på den här enheten",
+      "forgot": "Glömt lösenordet?",
+      "submit": "Logga in",
+      "submitting": "Loggar in…",
+      "noAccount": "Ny på One in Christ?",
+      "register": "Skapa ett konto",
+      "resend": "Skicka verifieringsmejlet igen",
+      "status": {
+        "passwordUpdated": {
+          "title": "Ditt lösenord har uppdaterats",
+          "body": "Av säkerhetsskäl har du loggats ut överallt. Logga in med ditt nya lösenord."
+        },
+        "signedOutEverywhere": {
+          "title": "Du har loggats ut på alla enheter",
+          "body": "Logga in igen för att fortsätta."
+        },
+        "accountDeleted": {
+          "title": "Ditt konto har raderats",
+          "body": "Tack för att du har varit en del av One in Christ. Du är alltid välkommen tillbaka."
+        },
+        "sessionExpired": {
+          "title": "Din session har avslutats",
+          "body": "Av säkerhetsskäl behöver du logga in igen för att fortsätta."
+        }
+      }
+    },
+    "register": {
+      "eyebrow": "Gå med i One in Christ",
+      "title": "Skapa ditt konto",
+      "description": "Det är gratis, och vi frågar bara efter det vi behöver.",
+      "password": "Lösenord",
+      "confirmPassword": "Bekräfta lösenordet",
+      "acceptTerms": "Jag godkänner <link>användarvillkoren</link>.",
+      "acceptPrivacy": "Jag har läst och godkänner <link>integritetspolicyn</link>.",
+      "legalNote": "Båda dokumenten är utkast under juridisk granskning. Vi meddelar dig innan de ändras.",
+      "submit": "Skapa konto",
+      "submitting": "Skapar ditt konto…",
+      "hasAccount": "Har du redan ett konto?",
+      "login": "Logga in"
+    },
+    "verify": {
+      "eyebrow": "Ett steg kvar",
+      "title": "Bekräfta din e-postadress",
+      "sent": {
+        "title": "Kolla din e-post",
+        "body": "Om adressen kan användas för ett nytt konto har vi skickat en verifieringslänk till den. Öppna länken för att aktivera ditt konto.",
+        "sentTo": "Skickat till {email}",
+        "steps": [
+          "Öppna mejlet från One in Christ.",
+          "Välj verifieringslänken.",
+          "Du kommer tillbaka hit för att skapa din profil."
+        ],
+        "already": "Redan registrerad med den här adressen? <login>Logga in</login> eller <reset>återställ ditt lösenord</reset>."
+      },
+      "verified": {
+        "title": "Din e-postadress är bekräftad",
+        "body": "Tack – ditt konto är aktivt. Nu skapar vi din profil.",
+        "cta": "Skapa min profil"
+      },
+      "invalid": {
+        "title": "Länken är ogiltig eller har gått ut",
+        "body": "Verifieringslänkar kan bara användas en gång och slutar gälla efter en tid. Begär en ny länk nedan."
+      },
+      "resend": {
+        "title": "Fick du inget mejl?",
+        "body": "Titta i skräppost- eller kampanjmappen, eller skicka en ny länk.",
+        "submit": "Skicka en ny länk",
+        "submitting": "Skickar…",
+        "success": "Om det finns ett obekräftat konto för adressen är en ny verifieringslänk på väg.",
+        "cooldown": "Du kan skicka en ny länk om {seconds, plural, one {# sekund} other {# sekunder}}."
+      },
+      "status": {
+        "label": "Verifieringsstatus",
+        "pending": "Väntar på bekräftelse",
+        "verified": "Bekräftad"
+      },
+      "backToLogin": "Tillbaka till inloggningen"
+    },
+    "forgot": {
+      "eyebrow": "Återställ konto",
+      "title": "Återställ ditt lösenord",
+      "description": "Ange e-postadressen till ditt konto så skickar vi en länk där du kan välja ett nytt lösenord.",
+      "submit": "Skicka återställningslänk",
+      "submitting": "Skickar…",
+      "success": {
+        "title": "Kolla din e-post",
+        "body": "Om det finns ett konto för adressen får du snart en länk för att återställa lösenordet."
+      },
+      "expired": {
+        "title": "Återställningslänken har gått ut",
+        "body": "Återställningslänkar kan bara användas en gång och slutar gälla efter en tid. Begär en ny nedan."
+      },
+      "remembered": "Kom du ihåg lösenordet?"
+    },
+    "reset": {
+      "eyebrow": "Återställ konto",
+      "title": "Välj ett nytt lösenord",
+      "description": "Det nya lösenordet ersätter det gamla, och du loggas ut på alla enheter.",
+      "password": "Nytt lösenord",
+      "confirmPassword": "Bekräfta det nya lösenordet",
+      "submit": "Uppdatera lösenord",
+      "submitting": "Uppdaterar…",
+      "invalid": {
+        "title": "Återställningslänken är ogiltig eller har gått ut",
+        "body": "Begär en ny länk för att återställa ditt lösenord.",
+        "cta": "Begär en ny länk"
+      }
+    },
+    "names": {
+      "firstName": "Förnamn",
+      "lastName": "Efternamn"
+    },
+    "passwordStrength": {
+      "label": "Lösenordets styrka",
+      "levels": {
+        "empty": "Inte angivet ännu",
+        "weak": "Svagt",
+        "fair": "Godtagbart",
+        "good": "Bra",
+        "strong": "Starkt"
+      },
+      "hint": "Längre lösenfraser är starkare – prova några ord som inte hör ihop."
+    },
+    "logout": {
+      "label": "Logga ut",
+      "pending": "Loggar ut…"
+    },
+    "errorBoundary": {
+      "title": "Något gick fel",
+      "body": "Vi kunde inte slutföra begäran. Dina uppgifter är säkra – försök igen.",
+      "retry": "Försök igen",
+      "home": "Till startsidan"
+    }
+  }
+}

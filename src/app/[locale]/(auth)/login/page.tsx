@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
-import { AuthShell } from "@/components/auth/auth-shell";
+import { AuthLayout } from "@/components/auth/auth-layout";
 import { LoginForm } from "@/components/auth/login-form";
 import { NotConfiguredNotice } from "@/components/auth/not-configured-notice";
 import { FormAlert } from "@/components/forms/form-alert";
@@ -19,6 +19,7 @@ const statuses = {
   "password-updated": "passwordUpdated",
   "signed-out-everywhere": "signedOutEverywhere",
   "account-deleted": "accountDeleted",
+  "session-expired": "sessionExpired",
 } as const;
 
 async function LoginContent({ searchParams }: { searchParams: PageProps<"/[locale]/login">["searchParams"] }) {
@@ -30,7 +31,11 @@ async function LoginContent({ searchParams }: { searchParams: PageProps<"/[local
   return (
     <>
       {statusKey && (
-        <FormAlert tone="success" title={t(`${statusKey}.title`)} className="mb-6">
+        <FormAlert
+          tone={statusKey === "sessionExpired" ? "info" : "success"}
+          title={t(`${statusKey}.title`)}
+          className="mb-6"
+        >
           {t(`${statusKey}.body`)}
         </FormAlert>
       )}
@@ -42,11 +47,11 @@ async function LoginContent({ searchParams }: { searchParams: PageProps<"/[local
 export default function LoginPage({ searchParams }: PageProps<"/[locale]/login">) {
   const t = useTranslations("Auth.login");
   return (
-    <AuthShell eyebrow={t("eyebrow")} title={t("title")} description={t("description")}>
+    <AuthLayout eyebrow={t("eyebrow")} title={t("title")} description={t("description")}>
       <NotConfiguredNotice className="mb-6" />
       <Suspense fallback={<LoginForm />}>
         <LoginContent searchParams={searchParams} />
       </Suspense>
-    </AuthShell>
+    </AuthLayout>
   );
 }

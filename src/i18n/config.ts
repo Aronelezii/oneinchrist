@@ -2,7 +2,9 @@
  * Central locale registry.
  *
  * To activate a language: translate `src/messages/<code>.json` completely,
- * then set `enabled: true` below. Nothing else needs to change — routing,
+ * then set `enabled: true` below. Until then a file may be partial; missing
+ * keys fall back to English (see request.ts). Albanian (sq) and Swedish (sv)
+ * already cover sign-in, registration and validation messages. Nothing else needs to change — routing,
  * the language selector, sitemap and metadata all read from this list.
  */
 export type LocaleDefinition = {

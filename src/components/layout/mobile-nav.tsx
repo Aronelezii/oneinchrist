@@ -1,6 +1,6 @@
 "use client";
 
-import { Bell, LayoutDashboard, LogOut, Menu, Settings, UserRound } from "lucide-react";
+import { Bell, LayoutDashboard, Menu, Settings, UserRound } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Fragment, useState } from "react";
 import { UserAvatar } from "@/components/account/user-avatar";
@@ -15,7 +15,7 @@ import {
 } from "@/components/ui/sheet";
 import { Link } from "@/i18n/navigation";
 import { aboutNav, growNav, primaryNav } from "@/lib/navigation-items";
-import { signOutAction } from "@/lib/auth/actions";
+import { LogoutButton } from "@/components/auth/logout-button";
 import { accountRoutes, authRoutes, routes, socialRoutes } from "@/lib/site";
 import type { HeaderAccount } from "./account-menu";
 import { cn } from "@/lib/utils";
@@ -105,12 +105,10 @@ export function MobileNav({ account }: { account?: HeaderAccount | null }) {
                   </NavLink>
                 ))}
               </nav>
-              <form action={signOutAction} className="mt-3">
-                <button type="submit" className={cn(buttonVariants({ variant: "outline", size: "lg" }), "w-full")}>
-                  <LogOut aria-hidden="true" />
-                  {t("accountMenu.logout")}
-                </button>
-              </form>
+              <LogoutButton
+                formClassName="mt-3"
+                className={cn(buttonVariants({ variant: "outline", size: "lg" }), "w-full")}
+              />
             </div>
           ) : (
             <div className="grid gap-2.5">

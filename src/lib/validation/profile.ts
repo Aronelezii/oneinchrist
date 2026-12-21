@@ -2,7 +2,7 @@ import { z } from "zod";
 import { availableLanguageCodes } from "@/i18n/config";
 import { isCountryCode } from "./countries";
 import type { ValidationKey } from "./shared";
-import { fullNameSchema } from "./auth";
+import { firstNameSchema, lastNameSchema, timeZoneSchema } from "./auth";
 
 const msg = (key: ValidationKey) => ({ error: key });
 
@@ -49,8 +49,8 @@ export const languageSchema = z
   .string(msg("languageInvalid"))
   .refine((v) => (availableLanguageCodes as readonly string[]).includes(v), msg("languageInvalid"));
 
+/** Public profile (settings → Profile). Names live in account settings. */
 export const profileSchema = z.object({
-  fullName: fullNameSchema,
   username: usernameSchema,
   bio: bioSchema,
   country: countrySchema,
@@ -58,9 +58,18 @@ export const profileSchema = z.object({
 });
 
 export const onboardingProfileSchema = z.object({
-  fullName: fullNameSchema,
+  firstName: firstNameSchema,
+  lastName: lastNameSchema,
   username: usernameSchema,
   bio: bioSchema,
+});
+
+/** Personal information (settings → Account). */
+export const personalInfoSchema = z.object({
+  firstName: firstNameSchema,
+  lastName: lastNameSchema,
+  timezone: timeZoneSchema,
+  preferredLanguage: languageSchema,
 });
 
 export const visibilityOptions = ["public", "members", "private"] as const;

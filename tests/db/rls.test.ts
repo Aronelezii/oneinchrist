@@ -80,7 +80,7 @@ describe("profiles", () => {
 
   it("does not let users modify another user's profile", async () => {
     await actAs(db, alice);
-    const result = await attempt(db, "update profiles set full_name = 'Hacked' where id = $1", [bob]);
+    const result = await attempt(db, "update profiles set first_name = 'Hacked' where id = $1", [bob]);
     expect(result).toMatchObject({ ok: true, affected: 0 });
     await actAs(db, "owner");
     const { rows } = await db.query("select full_name from profiles where id = $1", [bob]);

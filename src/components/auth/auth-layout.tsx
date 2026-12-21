@@ -2,10 +2,13 @@ import { Check } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { LogoMark } from "@/components/brand/logo-mark";
 import { Container } from "@/components/shared/container";
-import { Eyebrow } from "@/components/shared/eyebrow";
+import { AuthCard } from "./auth-card";
 
-/** Two-panel frame for sign-in and sign-up pages. */
-export function AuthShell({
+/**
+ * Two-panel frame for sign-in and sign-up pages: a brand panel with a verse
+ * (large screens only) beside the form card.
+ */
+export function AuthLayout({
   eyebrow,
   title,
   description,
@@ -49,12 +52,9 @@ export function AuthShell({
         </aside>
 
         <section className="lg:col-span-7">
-          <div className="mx-auto max-w-xl rounded-2xl border border-line bg-white p-6 shadow-soft sm:p-10">
-            <Eyebrow>{eyebrow}</Eyebrow>
-            <h1 className="mt-4 text-3xl font-extrabold text-navy sm:text-[2.1rem]">{title}</h1>
-            {description && <p className="mt-3 text-[1.05rem] leading-7 text-slate">{description}</p>}
-            <div className="mt-8">{children}</div>
-          </div>
+          <AuthCard eyebrow={eyebrow} title={title} description={description}>
+            {children}
+          </AuthCard>
         </section>
       </Container>
     </div>
