@@ -10,6 +10,7 @@ import { Notice } from "@/components/shared/notice";
 import { Photo } from "@/components/shared/photo";
 import { EmptyState } from "@/components/social/empty-state";
 import { Button } from "@/components/ui/button";
+import { defaultLocale } from "@/i18n/config";
 import { getPathname, Link } from "@/i18n/navigation";
 import { searchLimits } from "@/lib/bible/search-text";
 import { pageParam } from "@/lib/bible/validation";
@@ -158,9 +159,12 @@ export async function PlanResults({ category, searchParams }: { category?: strin
 /** Says that a plan, or a list of them, has not been checked by an editor. */
 export function PlanSampleNotice({ subject, className }: { subject: "plan" | "list"; className?: string }) {
   const t = useTranslations("Plans.sample");
+  const tCommon = useTranslations("Common");
+  const locale = useLocale();
   return (
     <Notice title={t(`${subject}Title`)} className={className}>
       {t(`${subject}Text`)}
+      {locale !== defaultLocale && <p className="mt-2">{tCommon("englishOnly")}</p>}
     </Notice>
   );
 }

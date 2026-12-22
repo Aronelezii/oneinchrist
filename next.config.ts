@@ -45,7 +45,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/u/:username", destination: "/profile/:username", permanent: true },
-      { source: "/:locale(en)/u/:username", destination: "/profile/:username", permanent: true },
+      { source: "/en/u/:username", destination: "/profile/:username", permanent: true },
+      { source: "/:locale(sq|sv)/u/:username", destination: "/:locale/profile/:username", permanent: true },
     ];
   },
   turbopack: {

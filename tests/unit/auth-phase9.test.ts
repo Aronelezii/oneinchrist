@@ -14,7 +14,8 @@ const messages = (locale: string) =>
 function leaves(tree: unknown, prefix = ""): Map<string, string[]> {
   const out = new Map<string, string[]>();
   if (typeof tree === "string") {
-    const args = [...tree.matchAll(/\{(\w+)/g)].map((m) => m[1]).sort();
+    // {name} and {name, type}, but not the words of a plural branch: one {post}.
+    const args = [...tree.matchAll(/(?<!(?:=\d+|zero|one|two|few|many|other) )\{(\w+)(?=[,}])/g)].map((m) => m[1]).sort();
     const tags = [...tree.matchAll(/<(\w+)>/g)].map((m) => `<${m[1]}>`).sort();
     out.set(prefix, [...args, ...tags]);
   } else if (Array.isArray(tree)) {
@@ -27,19 +28,17 @@ function leaves(tree: unknown, prefix = ""): Map<string, string[]> {
   return out;
 }
 
-describe("authentication translations", () => {
+describe("translations", () => {
   const en = messages("en");
   for (const locale of ["sq", "sv"]) {
-    for (const namespace of ["Auth", "Validation"]) {
-      it(`${locale} covers every ${namespace} message with the same arguments`, () => {
-        const translated = messages(locale)[namespace];
-        expect(Object.fromEntries(leaves(translated))).toEqual(Object.fromEntries(leaves(en[namespace])));
-      });
-    }
+    it(`${locale} covers every message with the same arguments`, () => {
+      expect(Object.fromEntries(leaves(messages(locale)))).toEqual(Object.fromEntries(leaves(en)));
+    });
   }
 
-  it("falls back to English for namespaces a translation does not have yet", () => {
-    const merged = mergeMessages(en, messages("sv")) as Record<string, Record<string, Record<string, string>>>;
+  it("falls back to English for messages a translation does not have", () => {
+    const partial = { Auth: messages("sv").Auth };
+    const merged = mergeMessages(en, partial as typeof en) as Record<string, Record<string, Record<string, string>>>;
     expect(merged.Auth.login.title).toBe("Logga in");
     expect(merged.Home).toEqual(en.Home);
   });

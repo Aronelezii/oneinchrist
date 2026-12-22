@@ -1,4 +1,1350 @@
 {
+  "Metadata": {
+    "siteName": "One in Christ",
+    "titleTemplate": "%s · One in Christ",
+    "defaultTitle": "One in Christ – Një Ungjill. Një Bashkësi. Një Mision.",
+    "defaultDescription": "One in Christ është një bashkësi e krishterë globale, e krijuar për t’i ndihmuar njerëzit të zbulojnë Ungjillin, të rriten përmes Fjalës së Perëndisë, të lidhen me besimtarë dhe të ndajnë shpresën e Jezu Krishtit.",
+    "ogImageAlt": "One in Christ – Një Ungjill. Një Bashkësi. Një Mision.",
+    "pages": {
+      "home": {
+        "title": "One in Christ – Zbuloni Jezusin. Rrituni në besim. Ndani dashurinë e Tij.",
+        "description": "Një bashkësi e krishterë globale që i ndihmon njerëzit të zbulojnë Ungjillin, të rriten përmes Fjalës së Perëndisë, të lidhen me besimtarë dhe të ndajnë shpresën e Jezu Krishtit."
+      },
+      "discoverJesus": {
+        "title": "Zbuloni kush është Jezusi",
+        "description": "Një hyrje e qartë dhe mikpritëse për Jezu Krishtin, Ungjillin dhe çfarë do të thotë ta ndjekësh Atë – për këdo që ka pyetje për besimin."
+      },
+      "about": {
+        "title": "Rreth nesh",
+        "description": "Çfarë është One in Christ, pse ekziston, kujt i shërben dhe përkushtimi i tij ndaj Shkrimit dhe bashkësisë së krishterë."
+      },
+      "mission": {
+        "title": "Misioni ynë",
+        "description": "One in Christ ekziston për ungjillizim, dishepullim, shoqëri të krishterë dhe shërbim – për ta bërë Ungjillin të arritshëm në çdo kulturë dhe brez."
+      },
+      "statementOfFaith": {
+        "title": "Deklarata e besimit",
+        "description": "Bindjet kryesore të krishtera që formësojnë One in Christ: Shkrimi, Trinia, Jezu Krishti, shpëtimi me hir nëpërmjet besimit, Kisha dhe kthimi i Krishtit."
+      },
+      "contact": {
+        "title": "Kontakt",
+        "description": "Na kontaktoni për pyetje të përgjithshme, bashkëpunime me kisha dhe shërbesa ose ndihmë teknike."
+      },
+      "privacy": {
+        "title": "Politika e Privatësisë",
+        "description": "Si i trajton One in Christ të dhënat personale. Draft në pritje të shqyrtimit ligjor."
+      },
+      "terms": {
+        "title": "Kushtet e Shërbimit",
+        "description": "Kushtet për përdorimin e One in Christ. Draft në pritje të shqyrtimit ligjor."
+      },
+      "notFound": {
+        "title": "Faqja nuk u gjet",
+        "description": "Faqja që kërkoni nuk u gjet."
+      },
+      "community": {
+        "title": "Bashkësia",
+        "description": "Bashkësia One in Christ: dëshmi të krishtera, vargje biblike, inkurajim dhe biseda. Ndani, ndiqni besimtarë të tjerë dhe rrituni së bashku në Krishtin."
+      },
+      "bible": {
+        "title": "Bibla",
+        "description": "Lexoni dhe kërkoni në të gjithë Biblën falas në internet, në përkthimin anglisht World English Bible, me një varg për çdo ditë."
+      },
+      "grow": {
+        "title": "Rrituni në besim",
+        "description": "Përkushtime, artikuj dhe plane leximi të Biblës për t’u përdorur tani, si edhe studimet biblike, udhëtimet e dishepullimit dhe kurset që po planifikon One in Christ."
+      },
+      "churches": {
+        "title": "Kisha dhe shërbesa",
+        "description": "Rrjeti i planifikuar i One in Christ ku kishat, shërbesat dhe misionarët mund të ndajnë punën e tyre dhe të lidhen me besimtarë në mbarë botën."
+      },
+      "login": {
+        "title": "Hyr",
+        "description": "Hyni në llogarinë tuaj në One in Christ."
+      },
+      "register": {
+        "title": "Krijo një llogari",
+        "description": "Krijoni një llogari falas në One in Christ."
+      },
+      "verifyEmail": {
+        "title": "Verifikoni emailin",
+        "description": "Verifikoni adresën email të llogarisë suaj në One in Christ."
+      },
+      "forgotPassword": {
+        "title": "Keni harruar fjalëkalimin",
+        "description": "Kërkoni një lidhje për të rivendosur fjalëkalimin tuaj."
+      },
+      "resetPassword": {
+        "title": "Zgjidhni një fjalëkalim të ri",
+        "description": "Vendosni një fjalëkalim të ri për llogarinë tuaj në One in Christ."
+      },
+      "onboarding": {
+        "title": "Mirë se vini",
+        "description": "Konfiguroni llogarinë tuaj në One in Christ."
+      },
+      "dashboard": {
+        "title": "Paneli",
+        "description": "Paneli juaj në One in Christ."
+      },
+      "profile": {
+        "title": "Profili im",
+        "description": "Profili juaj në One in Christ."
+      },
+      "settings": {
+        "title": "Cilësimet",
+        "description": "Menaxhoni llogarinë tuaj në One in Christ."
+      },
+      "settingsProfile": {
+        "title": "Cilësimet e profilit",
+        "description": "Ndryshoni profilin tuaj në One in Christ."
+      },
+      "settingsPrivacy": {
+        "title": "Cilësimet e privatësisë",
+        "description": "Zgjidhni kush mund ta shohë profilin tuaj në One in Christ."
+      },
+      "settingsLanguage": {
+        "title": "Cilësimet e gjuhës",
+        "description": "Zgjidhni gjuhën që parapëlqeni."
+      },
+      "settingsNotifications": {
+        "title": "Cilësimet e njoftimeve",
+        "description": "Zgjidhni si mund t’ju kontaktojë One in Christ."
+      },
+      "settingsSecurity": {
+        "title": "Cilësimet e sigurisë",
+        "description": "Ndryshoni fjalëkalimin dhe menaxhoni sesionet."
+      },
+      "settingsAccount": {
+        "title": "Cilësimet e llogarisë",
+        "description": "Të dhënat tuaja personale dhe të dhënat e llogarisë."
+      },
+      "memberProfile": {
+        "title": "Profili i anëtarit",
+        "description": "Një anëtar i One in Christ."
+      },
+      "settingsSafety": {
+        "title": "Cilësimet e mbrojtjes",
+        "description": "Menaxhoni anëtarët e bllokuar dhe të heshtur, si edhe vendimet e moderimit."
+      },
+      "feed": {
+        "title": "Postimet më të fundit",
+        "description": "Postimet më të reja në bashkësinë One in Christ."
+      },
+      "following": {
+        "title": "Që ndiqni",
+        "description": "Postime nga njerëzit që ndiqni."
+      },
+      "create": {
+        "title": "Krijo një postim",
+        "description": "Ndani një dëshmi, një varg biblik ose një fjalë inkurajimi."
+      },
+      "explore": {
+        "title": "Eksploroni bashkësinë",
+        "description": "Gjeni dëshmi, vargje biblike, inkurajim, biseda dhe anëtarë për të ndjekur."
+      },
+      "bookmarks": {
+        "title": "Të ruajturat",
+        "description": "Postimet që keni ruajtur."
+      },
+      "notifications": {
+        "title": "Njoftimet",
+        "description": "Njoftimet tuaja në One in Christ."
+      },
+      "moderation": {
+        "title": "Moderimi",
+        "description": "Shqyrtoni raportimet dhe ankesat."
+      },
+      "post": {
+        "title": "Postim",
+        "description": "Një postim në bashkësinë One in Christ."
+      },
+      "editPost": {
+        "title": "Ndrysho postimin",
+        "description": "Ndryshoni postimin tuaj."
+      },
+      "hashtag": {
+        "title": "Hashtag",
+        "description": "Postime me një hashtag në bashkësinë One in Christ."
+      },
+      "followers": {
+        "title": "Ndjekësit",
+        "description": "Anëtarët që e ndjekin këtë anëtar."
+      },
+      "followingList": {
+        "title": "Ndjek",
+        "description": "Anëtarët që ndjek ky anëtar."
+      },
+      "search": {
+        "title": "Kërko",
+        "description": "Kërkoni në bashkësinë One in Christ."
+      },
+      "guidelines": {
+        "title": "Udhëzimet e bashkësisë",
+        "description": "Çfarë mirëpresim, çfarë nuk lejohet dhe si funksionojnë moderimi dhe ankesat në bashkësinë One in Christ."
+      },
+      "bibleBooks": {
+        "title": "Të gjithë librat e Biblës",
+        "description": "Të 66 librat e Biblës, me çdo kapitull."
+      },
+      "bibleOldTestament": {
+        "title": "Dhiata e Vjetër",
+        "description": "Lexoni 39 librat e Dhiatës së Vjetër, nga Zanafilla te Malakia."
+      },
+      "bibleNewTestament": {
+        "title": "Dhiata e Re",
+        "description": "Lexoni 27 librat e Dhiatës së Re, nga Mateu te Zbulesa."
+      },
+      "bibleSearch": {
+        "title": "Kërkoni në Bibël",
+        "description": "Kërkoni në Bibël sipas referencës, fjalës ose frazës."
+      },
+      "bibleTranslations": {
+        "title": "Përkthimet e Biblës",
+        "description": "Përkthimet e Biblës që gjenden në One in Christ, me licencat dhe burimet e tyre."
+      },
+      "bibleBookmarks": {
+        "title": "Vargjet e ruajtura",
+        "description": "Vargjet që keni ruajtur."
+      },
+      "bibleHighlights": {
+        "title": "Vargjet e theksuara",
+        "description": "Vargjet që keni theksuar."
+      },
+      "bibleNotes": {
+        "title": "Shënimet e mia biblike",
+        "description": "Shënimet tuaja private për Biblën."
+      },
+      "bibleHistory": {
+        "title": "Historiku i leximit të Biblës",
+        "description": "Kapitujt që keni hapur."
+      },
+      "bibleProgress": {
+        "title": "Ecuria e leximit të Biblës",
+        "description": "Kapitujt që keni shënuar si të lexuar ose të përfunduar."
+      },
+      "bibleCollections": {
+        "title": "Përmbledhje vargjesh",
+        "description": "Vargje biblike për shpresën, paqen, faljen, guximin, dashurinë dhe lutjen."
+      },
+      "devotionals": {
+        "title": "Përkushtime",
+        "description": "Përkushtime të shkurtra të krishtera me një pjesë nga Bibla, një reflektim, pyetje dhe një lutje."
+      },
+      "articles": {
+        "title": "Artikuj",
+        "description": "Artikuj të krishterë për Biblën, teologjinë, historinë e kishës, lutjen dhe ndjekjen e Jezusit në jetën e përditshme."
+      },
+      "readingPlans": {
+        "title": "Plane leximi të Biblës",
+        "description": "Plane leximi me një pjesë për çdo ditë: Dhiata e Re në 90 ditë, e gjithë Bibla në një vit, Psalmet, Ungjijtë e më shumë."
+      },
+      "myReadingPlans": {
+        "title": "Planet e mia të leximit",
+        "description": "Planet tuaja të leximit të Biblës, ecuria dhe kujtesat në këtë pajisje."
+      }
+    }
+  },
+  "Common": {
+    "skipToContent": "Kalo te përmbajtja kryesore",
+    "tagline": "Një Ungjill. Një Bashkësi. Një Mision.",
+    "comingSoon": "Së shpejti",
+    "inDevelopment": "Në zhvillim",
+    "draft": "Draft",
+    "learnMore": "Mësoni më shumë",
+    "readMore": "Lexoni më shumë",
+    "backToTop": "Kthehu në krye",
+    "scriptureAttribution": "Citimet biblike janë në anglisht, nga World English Bible (WEB), që është në domenin publik. Po kërkojmë një përkthim shqip që kemi të drejtë ta botojmë.",
+    "translationAbbr": "WEB, anglisht",
+    "photoBy": "Foto: {name} / Unsplash",
+    "planned": "E planifikuar",
+    "plannedFeature": "Veçori e planifikuar",
+    "englishOnly": "Vetë tekstet janë për momentin vetëm në anglisht."
+  },
+  "Navigation": {
+    "mainLabel": "Menyja kryesore",
+    "home": "Kreu",
+    "discoverJesus": "Zbuloni Jezusin",
+    "community": "Bashkësia",
+    "bible": "Bibla",
+    "grow": "Rritja",
+    "about": "Rreth nesh",
+    "aboutMenu": {
+      "trigger": "Rreth nesh",
+      "about": "Rreth One in Christ",
+      "aboutDescription": "Kush jemi dhe pse ekzistojmë",
+      "mission": "Misioni ynë",
+      "missionDescription": "Ungjillizim, dishepullim, shoqëri, shërbim",
+      "statementOfFaith": "Deklarata e besimit",
+      "statementOfFaithDescription": "Çfarë besojmë",
+      "contact": "Kontakt",
+      "contactDescription": "Pyetje dhe bashkëpunime"
+    },
+    "openMenu": "Hap menynë",
+    "closeMenu": "Mbyll menynë",
+    "menuTitle": "Menyja",
+    "homeLink": "One in Christ – kreu",
+    "churches": "Kishat",
+    "cta": "Zbuloni Jezusin",
+    "login": "Hyr",
+    "register": "Krijo llogari",
+    "accountSection": "Llogaria juaj",
+    "accountMenu": {
+      "label": "Menyja e llogarisë",
+      "signedInAs": "Keni hyrë si",
+      "dashboard": "Paneli",
+      "profile": "Profili im",
+      "notifications": "Njoftimet",
+      "settings": "Cilësimet",
+      "logout": "Dil"
+    },
+    "growMenu": {
+      "grow": "Rrituni në besim",
+      "growDescription": "Burime për çdo fazë të besimit",
+      "readingPlans": "Plane leximi",
+      "readingPlansDescription": "Bibla, pak çdo ditë",
+      "devotionals": "Përkushtime",
+      "devotionalsDescription": "Reflektime të shkurtra mbi Shkrimin",
+      "articles": "Artikuj",
+      "articlesDescription": "Lexime më të gjata për Biblën dhe besimin"
+    }
+  },
+  "LanguageSwitcher": {
+    "label": "Gjuha",
+    "change": "Ndrysho gjuhën. Gjuha aktuale: {language}",
+    "available": "Në dispozicion tani",
+    "planned": "Së shpejti",
+    "note": "Gjuhë të tjera po përgatiten me përkthime të kujdesshme dhe të plota."
+  },
+  "Footer": {
+    "mission": "Ndihmojmë njerëzit të zbulojnë Jezu Krishtin, të rriten në marrëdhënien me Perëndinë, të lidhen me besimtarë të tjerë dhe ta ndajnë Ungjillin me botën.",
+    "explore": "Eksploroni",
+    "organization": "Organizata",
+    "legal": "Ligjore",
+    "privacy": "Politika e Privatësisë",
+    "terms": "Kushtet e Shërbimit",
+    "social": "Na ndiqni",
+    "socialNote": "Kanalet tona zyrtare në rrjetet sociale do të njoftohen këtu. Deri atëherë, kini kujdes nga llogaritë që pretendojnë se përfaqësojnë One in Christ.",
+    "copyright": "© {year} One in Christ. Të gjitha të drejtat e rezervuara.",
+    "photoCredits": "Autorët e fotove",
+    "builtWith": "Version paraprak publik",
+    "login": "Hyr",
+    "register": "Krijo një llogari"
+  },
+  "Images": {
+    "hero": "Katër miq duke qeshur së bashku jashtë në dritën e ngrohtë të mbrëmjes",
+    "prayerBible": "Duar të bashkuara në lutje mbi një Bibël të hapur",
+    "mission": "Një grup njerëzish që qëndrojnë së bashku të përqafuar",
+    "discover": "Tre veta të ulur në buzë të një shkëmbi duke biseduar përballë mjegullës",
+    "bibleCoffee": "Një Bibël e hapur pranë një filxhani kafeje mbi një tavolinë druri të ndriçuar nga dielli",
+    "bibleHand": "Një dorë që kthen faqen e një Bible",
+    "community": "Miq që bisedojnë dhe buzëqeshin rreth një tavoline kafeneje",
+    "share": "Katër miq që qeshin dhe përplasin duart mbi kafe",
+    "churches": "Një turmë e larmishme njerëzish të mbledhur brenda",
+    "cross": "Silueta e një kryqi përballë një qielli portokalli të mbrëmjes",
+    "group": "Një grup të rinjsh të ulur së bashku në një stol jashtë",
+    "study": "Njerëz të mbledhur rreth një tavoline druri me Bibla dhe fletore",
+    "serve": "Katër gra që qëndrojnë pranë njëra-tjetrës me kokën ulur",
+    "bibleDesk": "Një Bibël e hapur pranë një telefoni, një fletoreje dhe një stilolapsi mbi tavolinë",
+    "journal": "Një person duke shkruar shënime në një ditar",
+    "churchBuilding": "Një kishë e vogël prej druri, blu e bardhë, poshtë maleve",
+    "worship": "Një grup njerëzish në këmbë me duart e ngritura në adhurim",
+    "filming": "Një person që filmon një kor me telefon",
+    "reader": "Një burrë që lexon dhe mban shënime në tavolinë"
+  },
+  "Scripture": {
+    "john3_16": {
+      "reference": "Gjoni 3:16",
+      "text": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life."
+    },
+    "romans3_23": {
+      "reference": "Romakëve 3:23",
+      "text": "For all have sinned, and fall short of the glory of God."
+    },
+    "romans6_23": {
+      "reference": "Romakëve 6:23",
+      "text": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."
+    },
+    "romans5_8": {
+      "reference": "Romakëve 5:8",
+      "text": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us."
+    },
+    "ephesians2_8_9": {
+      "reference": "Efesianëve 2:8–9",
+      "text": "For by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast."
+    },
+    "john14_6": {
+      "reference": "Gjoni 14:6",
+      "text": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.”"
+    },
+    "matthew11_28": {
+      "reference": "Mateu 11:28",
+      "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.”"
+    },
+    "corinthians15_3_4": {
+      "reference": "1 Korintasve 15:3–4",
+      "text": "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures."
+    },
+    "romans10_9": {
+      "reference": "Romakëve 10:9",
+      "text": "That if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved."
+    },
+    "galatians3_28": {
+      "reference": "Galatasve 3:28",
+      "text": "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus."
+    },
+    "psalm119_105": {
+      "reference": "Psalmet 119:105",
+      "text": "Your word is a lamp to my feet, and a light for my path."
+    },
+    "hebrews10_24_25": {
+      "reference": "Hebrenjve 10:24–25",
+      "text": "Let’s consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching."
+    },
+    "luke19_10": {
+      "reference": "Luka 19:10",
+      "text": "For the Son of Man came to seek and to save that which was lost."
+    },
+    "john1_9": {
+      "reference": "1 Gjonit 1:9",
+      "text": "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness."
+    },
+    "corinthians5_17": {
+      "reference": "2 Korintasve 5:17",
+      "text": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new."
+    }
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Një bashkësi e krishterë globale",
+      "title": "Zbuloni Jezusin. Rrituni në besim. Ndani dashurinë e Tij.",
+      "description": "One in Christ është një bashkësi e krishterë globale, e krijuar për t’i ndihmuar njerëzit të zbulojnë Ungjillin, të rriten përmes Fjalës së Perëndisë, të lidhen me besimtarë dhe të ndajnë shpresën e Jezu Krishtit.",
+      "primaryCta": "Zbuloni Jezusin",
+      "secondaryCta": "Shihni misionin tonë",
+      "pillarsLabel": "Lidhuni · Rrituni · Arrini · Shërbeni",
+      "scriptureLabel": "Nga Fjala e Perëndisë"
+    },
+    "mission": {
+      "eyebrow": "Misioni ynë",
+      "title": "Më shumë se një platformë. Një mision.",
+      "lead": "One in Christ ekziston për një arsye të vetme: që më shumë njerëz ta njohin Jezu Krishtin dhe ta ndjekin Atë së bashku.",
+      "body": "Po ndërtojmë një shtëpi në internet ku Ungjilli është i qartë dhe i arritshëm, ku besimi mund të rritet përmes leximit të rregullt të Fjalës së Perëndisë dhe ku të krishterët nga çdo kulturë, gjuhë e brez mund ta gjejnë njëri-tjetrin. Teknologjia është mjeti. Misioni janë njerëzit.",
+      "points": {
+        "access": {
+          "title": "Ta bëjmë Ungjillin të arritshëm",
+          "description": "Përgjigje të qarta e të sinqerta për këdo që pyet kush është Jezusi – pa pasur nevojë për njohuri paraprake."
+        },
+        "grow": {
+          "title": "T’i ndihmojmë njerëzit të rriten në besim",
+          "description": "Burime me Shkrimin në qendër për çdo fazë, nga pyetjet e para deri te dishepullimi i përjetshëm."
+        },
+        "connect": {
+          "title": "T’i lidhim besimtarët kudo",
+          "description": "Shoqëri që kapërcen kufijtë, kulturat, gjuhët dhe brezat."
+        }
+      },
+      "cta": "Lexoni misionin tonë"
+    },
+    "pillars": {
+      "eyebrow": "Katër shtylla",
+      "title": "Ndërtuar rreth mënyrës si jetohet besimi.",
+      "description": "Gjithçka që ofron One in Christ rritet nga katër angazhime të thjeshta.",
+      "connect": {
+        "name": "Lidhuni",
+        "title": "Një vend ku të përkisni.",
+        "description": "Shoqëri e krishterë, biseda me kuptim dhe inkurajim nga besimtarë që ndajnë besimin tuaj."
+      },
+      "grow": {
+        "name": "Rrituni",
+        "title": "Një vend për t’u rritur në Fjalën e Perëndisë.",
+        "description": "Lexim i Biblës, përkushtime, studime dhe udhëtime dishepullimi që e ndihmojnë besimin të lëshojë rrënjë."
+      },
+      "reach": {
+        "name": "Arrini",
+        "title": "Një vend për të ndarë Ungjillin.",
+        "description": "Dëshmi, burime për ungjillizim dhe mënyra të thjeshta për të ndarë lajmin e mirë të Jezusit."
+      },
+      "serve": {
+        "name": "Shërbeni",
+        "title": "Një vend për të bërë ndryshimin.",
+        "description": "Lidhje me kisha, shërbesa, misione dhe mundësi për të shërbyer vullnetarisht."
+      }
+    },
+    "discover": {
+      "eyebrow": "Zbuloni Jezusin",
+      "title": "Çdokush ka një fillim.",
+      "description": "Nëse po eksploroni krishterimin, keni pyetje për besimin ose thjesht jeni kureshtarë se kush është Jezusi, jeni të mirëpritur këtu.",
+      "note": "Nuk nevojitet përvojë me kishën ose Biblën. Filloni me pyetjen që ka më shumë rëndësi për ju.",
+      "questions": {
+        "who": {
+          "question": "Kush është Jezusi?",
+          "answer": "Një person i vërtetë në histori – dhe, besojnë të krishterët, Perëndia që na është afruar."
+        },
+        "why": {
+          "question": "Pse erdhi Jezusi?",
+          "answer": "Për t’i kthyer njerëzit te Perëndia dhe për të treguar si duket dashuria e Tij."
+        },
+        "gospel": {
+          "question": "Çfarë është Ungjilli?",
+          "answer": "Lajmi i mirë për atë që Perëndia ka bërë për ne nëpërmjet Jezusit."
+        },
+        "salvation": {
+          "question": "Çfarë do të thotë shpëtim?",
+          "answer": "Të falesh, të çlirohesh dhe të hysh në një jetë të re me Perëndinë."
+        },
+        "begin": {
+          "question": "Si mund të filloj ta ndjek Jezusin?",
+          "answer": "Hapa të parë të thjeshtë e të sinqertë – me ritmin tuaj."
+        }
+      },
+      "cta": "Zbuloni Jezusin"
+    },
+    "grow": {
+      "eyebrow": "Rrituni në besim",
+      "title": "Besimi është një udhëtim. Rrituni çdo ditë.",
+      "description": "Po ndërtojmë një qendër rritjeje shpirtërore për çdo fazë të besimit – me rrënjë në Shkrim, praktike për jetën e përditshme dhe e menduar për t’ju ndihmuar të vazhdoni.",
+      "status": "Në zhvillim",
+      "features": {
+        "bible": {
+          "title": "Leximi i Biblës",
+          "description": "Lexoni dhe kërkoni në të gjithë Biblën, ndiqni një plan leximi, theksoni vargje dhe mbani shënime private. Në dispozicion tani."
+        },
+        "devotionals": {
+          "title": "Përkushtime të përditshme",
+          "description": "Reflektime të shkurtra me Shkrimin në qendër, për ta nisur ose mbyllur ditën me Perëndinë. Në dispozicion tani."
+        },
+        "studies": {
+          "title": "Studime biblike",
+          "description": "Studime libër pas libri dhe sipas temës, për individë, miq dhe grupe të vogla."
+        },
+        "discipleship": {
+          "title": "Udhëtime dishepullimi",
+          "description": "Rrugë të udhëhequra për besimtarë të rinj dhe të krishterë në rritje që duan ta ndjekin Jezusin më nga afër."
+        }
+      },
+      "cta": "Eksploroni Rrituni në besim",
+      "bibleCta": "Lexoni Biblën"
+    },
+    "community": {
+      "eyebrow": "Një bashkësi besimi",
+      "title": "Besimi nuk u mendua kurrë të jetohej vetëm.",
+      "description": "One in Christ është një hapësirë shoqërore e krishterë, e ndërtuar për inkurajim dhe jo për zemërim – një vend për të ndarë dëshmi, për të folur sinqerisht, për të inkurajuar njëri-tjetrin dhe për t’u rritur së bashku.",
+      "features": {
+        "conversations": "Biseda të krishtera",
+        "testimonies": "Dëshmi",
+        "encouragement": "Inkurajim",
+        "groups": "Grupe të krishtera",
+        "prayer": "Bashkësi lutjeje"
+      },
+      "preview": {
+        "label": "Pamje paraprake",
+        "disclaimer": "Paraqitje ilustruese e veçorive në zhvillim. Nuk shfaqen postime ose njerëz të vërtetë.",
+        "feed": "Bashkësia",
+        "prayer": "Lutje",
+        "testimony": "Dëshmi",
+        "encouragement": "Inkurajim",
+        "group": "Grup",
+        "groupName": "Grup i vogël",
+        "prayingCount": "Duke u lutur së bashku",
+        "replies": "Përgjigje",
+        "join": "Bashkohu"
+      },
+      "cta": "Vizitoni bashkësinë"
+    },
+    "share": {
+      "eyebrow": "Ndani Ungjillin",
+      "title": "Shpresa është për t’u ndarë.",
+      "description": "Lajmi i mirë i Jezusit ishte gjithmonë për të udhëtuar – nga një njeri te tjetri, përtej rrugës dhe anembanë botës. One in Christ do ta bëjë të thjeshtë të ndani atë që ka rëndësi me njerëzit që doni.",
+      "items": {
+        "verses": "Vargje biblike",
+        "testimonies": "Dëshmi",
+        "gospel": "Shpjegime të Ungjillit",
+        "resources": "Burime të krishtera",
+        "invitations": "Ftesa për studime biblike"
+      },
+      "cta": "Eksploroni misionin"
+    },
+    "churches": {
+      "eyebrow": "Kisha dhe shërbesa",
+      "title": "Së bashku arrijmë më shumë njerëz.",
+      "description": "Po planifikojmë një rrjet që i ndihmon kishat vendore, shërbesat, organizatat e krishtera dhe misionarët të gjenden më lehtë, të mbështeten më lehtë dhe të lidhen më mirë me njëri-tjetrin.",
+      "points": {
+        "churches": "Kisha vendore",
+        "ministries": "Shërbesa",
+        "organizations": "Organizata të krishtera",
+        "missionaries": "Misionarë"
+      },
+      "note": "Rrjeti është në fazën e planifikimit. Do të rendisim partnerë vetëm pasi bashkëpunimi të jetë vendosur zyrtarisht.",
+      "cta": "Eksploroni kishat dhe shërbesat",
+      "secondaryCta": "Mësoni për vizionin tonë"
+    },
+    "finalCta": {
+      "title": "Udhëtimi juaj fillon këtu.",
+      "description": "Zbuloni shpresën e Jezu Krishtit. Rrituni në Fjalën e Perëndisë. Bëhuni pjesë e një bashkësie të ndërtuar mbi besimin, dashurinë dhe Ungjillin.",
+      "primaryCta": "Zbuloni Jezusin",
+      "secondaryCta": "Mësoni për ne"
+    }
+  },
+  "Discover": {
+    "hero": {
+      "eyebrow": "Zbuloni Jezusin",
+      "title": "Zbuloni kush është Jezusi.",
+      "description": "Ndoshta keni pyetje për Perëndinë, besimin, jetën ose qëllimin tuaj. Ndoshta keni dëgjuar për Jezusin, por nuk e keni kuptuar kurrë vërtet kush ishte Ai. Jeni të mirëpritur të eksploroni.",
+      "readingTime": "Rreth 15 minuta lexim",
+      "start": "Filloni leximin"
+    },
+    "toc": {
+      "label": "Në këtë faqe",
+      "reflection": "Një çast për të reflektuar",
+      "prayer": "Një lutje për të filluar",
+      "nextSteps": "Hapat tuaj të ardhshëm"
+    },
+    "intro": {
+      "title": "Para se të filloni",
+      "body": "Nuk keni nevojë të besoni diçka për ta lexuar këtë faqe. Ajo është shkruar për njerëz që janë kureshtarë, dyshues, të lënduar ose që thjesht pyesin veten. Mos u nxitoni. Bëni pyetje të sinqerta. Referencat biblike janë përfshirë që t’i lexoni vetë pjesët origjinale."
+    },
+    "readThePassage": "Lexoni vetë:",
+    "sections": {
+      "who": {
+        "title": "Kush është Jezusi?",
+        "paragraphs": [
+          "Jezusi nga Nazareti ishte një person i vërtetë që jetoi në shekullin e parë në tokën e Izraelit. Historianët – të krishterë dhe jo të krishterë – pajtohen se Ai jetoi, dha mësim, mblodhi ndjekës dhe u dënua me vdekje me kryqëzim nën guvernatorin romak Ponc Pilati.",
+          "Por Bibla pohon diçka shumë më të madhe për Të. Ajo thotë se Jezusi është Biri i Perëndisë: plotësisht Perëndi dhe plotësisht njeri. Në Jezusin, Perëndia që krijoi gjithçka hyri në botën e Tij, jetoi mes nesh dhe na tregoi si është Ai me të vërtetë.",
+          "Jezusi mësonte me një autoritet të pazakontë, mirëpriste njerëz që të tjerët i shpërfillnin, shëronte të sëmurët, falte mëkatet dhe i thërriste njerëzit ta ndiqnin. Ata që e njihnin më mirë arritën të besonin se Ai ishte pikërisht ai që thoshte se ishte."
+        ],
+        "references": "Gjoni 1:1–14 · Kolosianëve 1:15–20 · Marku 2:1–12"
+      },
+      "why": {
+        "title": "Pse erdhi Jezusi?",
+        "paragraphs": [
+          "Bibla mëson se Perëndia i krijoi njerëzit për ta njohur Atë, për t’u dashur prej Tij dhe për të pasqyruar mirësinë e Tij në botë. Por diçka shkoi thellësisht keq. Njerëzimi u largua nga Perëndia, dhe kjo marrëdhënie e prishur prek gjithçka – zemrat tona, marrëdhëniet tona dhe botën përreth nesh.",
+          "Jezusi nuk erdhi për t’u dhënë njerëzve një listë rregullash ose një fe të re për të zbatuar. Ai erdhi me një mision shpëtimi: të kërkonte njerëzit që ishin larg Perëndisë dhe t’i sillte në shtëpi."
+        ],
+        "references": "Luka 19:10 · Marku 10:45 · Gjoni 10:10",
+        "scripture": "luke19_10"
+      },
+      "sin": {
+        "title": "Çfarë është mëkati?",
+        "paragraphs": [
+          "“Mëkat” është një fjalë që shumë njerëz e kanë të vështirë, por kuptimi i saj është i thjeshtë dhe i sinqertë. Mëkat është gjithçka që mendojmë, themi ose bëjmë – ose nuk e bëjmë – që shkon kundër udhëve të mira dhe të dashura të Perëndisë. Në rrënjë, mëkati është zgjedhja për të jetuar pa Perëndinë në qendër.",
+          "Mëkati nuk ka të bëjë vetëm me gabime të dukshme. Ai përfshin krenarinë, egoizmin, pamëshirën dhe mënyrat e heshtura me të cilat e vëmë veten para Perëndisë dhe të tjerëve. Bibla është e qartë se kjo vlen për çdo njeri, jo vetëm për disa.",
+          "Mëkati ka rëndësi sepse na ndan nga Perëndia, që është përsosmërisht i mirë. Nuk mund ta rregullojmë këtë ndarje duke u përpjekur më shumë. Prandaj kemi nevojë për ndihmë nga jashtë vetes sonë."
+        ],
+        "references": "Romakëve 3:23 · Isaia 59:2 · Romakëve 6:23",
+        "scripture": "romans3_23"
+      },
+      "salvation": {
+        "title": "Çfarë është shpëtimi?",
+        "paragraphs": [
+          "Shpëtim do të thotë të çlirohesh nga rreziku. Në Bibël, kjo përshkruan atë që Perëndia bën për njerëzit që i besojnë Jezusit: u fal mëkatin, ua rikthen marrëdhënien me Të, u jep jetë të re dhe u premton jetë të përjetshme me Të.",
+          "Shpëtimi nuk është diçka që e fitojmë duke qenë mjaftueshëm të mirë ose fetarë. Është dhuratë e hirit të Perëndisë – mirësisë së Tij të pamerituar – që merret me anë të besimit, domethënë duke i besuar Jezusit dhe jo vetes."
+        ],
+        "references": "Efesianëve 2:8–9 · Titi 3:4–7 · Gjoni 3:16–17",
+        "scripture": "ephesians2_8_9"
+      },
+      "death": {
+        "title": "Pse vdiq Jezusi?",
+        "paragraphs": [
+          "Vdekja e Jezusit në kryq nuk ishte aksident e as gabim tragjik. Bibla thotë se Jezusi e dha jetën e Tij me dëshirë për ta zgjidhur çështjen e mëkatit një herë e përgjithmonë. Ai mori mbi Vete pasojat që meritonte mëkati ynë, që ne të mund të faleshim dhe të ktheheshim te Perëndia.",
+          "Kryqi tregon dy gjëra njëkohësisht: sa i rëndë është mëkati dhe sa e madhe është dashuria e Perëndisë. Perëndia nuk priti që ne të bëheshim të mirë para se të na donte. Ai na deshi i pari."
+        ],
+        "references": "Romakëve 5:8 · Isaia 53:4–6 · 1 Pjetrit 3:18",
+        "scripture": "romans5_8"
+      },
+      "resurrection": {
+        "title": "Çfarë do të thotë ringjallja?",
+        "paragraphs": [
+          "Krishterimi qëndron ose bie mbi një ngjarje të vetme: ringjalljen e Jezusit. Bibla tregon se, ditën e tretë pasi u kryqëzua dhe u varros, Jezusi u ringjall nga të vdekurit dhe iu shfaq shumë njerëzve – një herë edhe më shumë se pesëqind vetave njëkohësisht.",
+          "Ringjallja ka rëndësi sepse tregon se Jezusi është ai që thoshte se ishte, se vdekja e Tij e zgjidhi vërtet çështjen e mëkatit dhe se vdekja nuk e ka fjalën e fundit. Për shkak se Jezusi jeton, ata që i besojnë marrin pjesë në jetën e Tij të re – tani dhe përgjithmonë."
+        ],
+        "references": "1 Korintasve 15:3–8 · 1 Korintasve 15:17–22 · Gjoni 11:25–26",
+        "scripture": "corinthians15_3_4"
+      },
+      "follow": {
+        "title": "Çfarë do të thotë ta ndjekësh Jezusin?",
+        "paragraphs": [
+          "Ta ndjekësh Jezusin është më shumë se të pajtohesh me ide për Të. Është një marrëdhënie – t’ia besosh Atij jetën dhe të mësosh, ditë pas dite, të jetosh sipas udhës së Tij.",
+          "Do të thotë të largohesh nga mëkati dhe të kthehesh te Perëndia (Bibla e quan këtë pendim), t’i besosh Jezusit për faljen dhe të mësosh prej Tij përmes Biblës, lutjes dhe jetës së përbashkët me të krishterë të tjerë në një kishë vendore.",
+          "Ta ndjekësh Jezusin nuk do të thotë se befas do të bëheni të përsosur. Do të thotë se nuk jeni më vetëm. Perëndia premton të jetë me ju, t’ju ndryshojë me kohë nga brenda dhe të mos ju lëshojë kurrë."
+        ],
+        "references": "Mateu 11:28–30 · Gjoni 14:6 · 2 Korintasve 5:17",
+        "scripture": "matthew11_28"
+      },
+      "begin": {
+        "title": "Si mund të filloj një marrëdhënie me Jezusin?",
+        "paragraphs": [
+          "Të bëhesh i krishterë nuk ka të bëjë me thënien e fjalëve të duhura ose me anëtarësimin në një organizatë. Ka të bëjë me t’iu përgjigjur Jezusit me besim të sinqertë. Bibla e përshkruan thjesht: besoni se Jezusi është Zot dhe se Perëndia e ringjalli nga të vdekurit, dhe vendosni besimin tuaj tek Ai.",
+          "Nëse jeni gati, mund të flisni me Perëndinë pikërisht tani, me fjalët tuaja. Nëse nuk jeni ende gati, edhe kjo është në rregull. Vazhdoni të pyesni, të lexoni dhe të eksploroni. Perëndia është i durueshëm, dhe ju jeni të mirëpritur këtu."
+        ],
+        "references": "Romakëve 10:9–10 · Gjoni 1:12 · 1 Gjonit 1:9",
+        "scripture": "romans10_9"
+      }
+    },
+    "steps": {
+      "title": "Ungjilli në katër hapa",
+      "description": "Një mënyrë e thjeshtë për ta mbajtur mend thelbin e mesazhit të krishterë.",
+      "items": {
+        "created": {
+          "title": "Të krijuar",
+          "description": "Perëndia na krijoi për ta njohur Atë dhe për t’u dashur prej Tij."
+        },
+        "separated": {
+          "title": "Të ndarë",
+          "description": "Mëkati e ka prishur marrëdhënien tonë me Perëndinë."
+        },
+        "rescued": {
+          "title": "Të shpëtuar",
+          "description": "Jezusi vdiq dhe u ringjall për të na kthyer."
+        },
+        "restored": {
+          "title": "Të rivendosur",
+          "description": "Me anë të besimit tek Ai marrim jetë të re."
+        }
+      }
+    },
+    "reflection": {
+      "eyebrow": "Një çast për të reflektuar",
+      "title": "Merrni një çast qetësie.",
+      "description": "Këto pyetje nuk janë provim. Janë thjesht një ftesë për të qenë të sinqertë me veten dhe me Perëndinë.",
+      "questions": [
+        "Çfarë besoni për Jezusin tani?",
+        "Cilat pyetje ose dyshime ju mbeten ende në mendje?",
+        "A ka diçka që ju pengon t’i besoni Atij?",
+        "Si do të dukej sot një hap i vogël drejt Perëndisë?"
+      ]
+    },
+    "prayer": {
+      "eyebrow": "Një lutje për të filluar",
+      "title": "Nëse doni të filloni ta ndiqni Jezusin",
+      "description": "Nuk ka fjalë magjike. Perëndia shikon zemrën. Por nëse ju ndihmon, mund të luteni diçka të tillë, me fjalët tuaja:",
+      "text": [
+        "Perëndi, të falënderoj që më do dhe që më njeh plotësisht.",
+        "E pranoj se kam mëkatuar dhe se kam jetuar sipas udhës sime e jo sipas Tëndes. Më vjen keq.",
+        "Të falënderoj që dërgove Jezusin të vdiste për mëkatet e mia dhe që e ringjalle nga të vdekurit.",
+        "E vendos besimin tim te Jezusi. Të lutem më fal, më bëj të ri dhe më ndihmo të të ndjek që nga sot.",
+        "Amen."
+      ],
+      "note": "Nëse jeni lutur sinqerisht, Bibla premton se Perëndia ju dëgjon dhe ju fal. Ky është fillimi i një udhëtimi për gjithë jetën – dhe nuk keni pse ta bëni vetëm."
+    },
+    "nextSteps": {
+      "eyebrow": "Hapat tuaj të ardhshëm",
+      "title": "Bëni hapin tuaj të parë",
+      "description": "Qoftë se sapo keni filluar ta ndiqni Jezusin ose po eksploroni ende, ja disa mënyra praktike për të vazhduar.",
+      "items": {
+        "read": {
+          "title": "Lexoni Ungjillin e Gjonit",
+          "description": "Filloni me Ungjillin e Gjonit në Bibël. Lexoni një kapitull në ditë dhe pyesni: çfarë më tregon kjo për Jezusin?"
+        },
+        "pray": {
+          "title": "Flisni me Perëndinë çdo ditë",
+          "description": "Lutja është thjesht të flasësh me Perëndinë. Jini të sinqertë. Falënderojeni, bëjini pyetje dhe sillini nevojat tuaja."
+        },
+        "church": {
+          "title": "Gjeni një kishë vendore",
+          "description": "Kërkoni një kishë afër jush që e mëson Biblën qartë dhe i mirëpret të sapoardhurit. Mund të jetë më lehtë ta vizitoni me një mik."
+        },
+        "tell": {
+          "title": "Tregojini dikujt që i besoni",
+          "description": "Ndajini pyetjet ose vendimin tuaj me një mik të krishterë që mund t’ju inkurajojë dhe të lutet me ju."
+        }
+      },
+      "contactTitle": "Keni pyetje? Do të na gëzonte të dëgjonim prej jush.",
+      "contactDescription": "Sistemi ynë i kontaktit hapet së shpejti. Ndërkohë mund të mësoni më shumë për kush jemi dhe çfarë besojmë.",
+      "contactCta": "Na kontaktoni",
+      "faithCta": "Çfarë besojmë"
+    },
+    "start": "Bëni hapin tuaj të parë"
+  },
+  "About": {
+    "hero": {
+      "eyebrow": "Rreth One in Christ",
+      "title": "Një bashkësi globale me Jezusin në qendër.",
+      "description": "One in Christ është një platformë e re digjitale e krishterë, që po ndërtohet për t’i ndihmuar njerëzit të zbulojnë Ungjillin, të rriten në besim dhe të lidhen me besimtarë anembanë botës."
+    },
+    "what": {
+      "title": "Çfarë është One in Christ?",
+      "paragraphs": [
+        "One in Christ është një hapësirë digjitale e krishterë në zhvillim. Me kohë ajo do të bashkojë shoqërinë e krishterë, leximin e Biblës dhe rritjen shpirtërore, burimet për ungjillizim dhe lidhjet me kisha e shërbesa – në një vend të vetëm mikpritës.",
+        "Emri ynë vjen nga mënyra si e përshkruan Bibla Kishën: njerëz nga çdo prejardhje, të bërë një me anë të besimit në Jezu Krishtin."
+      ]
+    },
+    "why": {
+      "title": "Pse ekziston?",
+      "paragraphs": [
+        "Miliona njerëz kërkojnë çdo ditë në internet për kuptim, shpresë dhe përgjigje për Perëndinë. Në të njëjtën kohë, shumë të krishterë ndihen të vetmuar, dhe shumë kisha e shërbesa e kanë të vështirë të arrijnë njerëz përtej mureve të tyre.",
+        "One in Christ ekziston për t’iu përgjigjur të dyja nevojave: ta bëjë Ungjillin të qartë dhe të arritshëm për këdo që kërkon, dhe t’i ndihmojë të krishterët të rriten, të lidhen dhe të shërbejnë së bashku në çdo kulturë e brez."
+      ]
+    },
+    "missionTitle": "Misioni ynë",
+    "mission": "T’i ndihmojmë njerëzit të zbulojnë Jezu Krishtin, të rriten në marrëdhënien me Perëndinë, të lidhen me besimtarë të tjerë dhe ta ndajnë Ungjillin me botën.",
+    "visionTitle": "Vizioni ynë",
+    "vision": "Të ndërtojmë një bashkësi të krishterë digjitale globale, ku kushdo mund të zbulojë Ungjillin, të përjetojë shoqëri të krishterë me kuptim dhe të rritet në besim.",
+    "pillarsTitle": "Katër shtylla",
+    "pillarsDescription": "Lidhuni, Rrituni, Arrini dhe Shërbeni përshkruajnë formën e gjithçkaje që po ndërtojmë.",
+    "serves": {
+      "title": "Kujt i shërbejmë",
+      "description": "One in Christ është për të gjithë – kudo që janë në udhëtimin e tyre.",
+      "groups": {
+        "seekers": "Njerëz që nuk e njohin ende Jezusin",
+        "exploring": "Njerëz që po eksplorojnë krishterimin",
+        "new": "Të krishterë të rinj në besim",
+        "established": "Besimtarë me përvojë",
+        "youth": "Të rinj të krishterë",
+        "leaders": "Pastorë dhe udhëheqës kishash",
+        "creators": "Krijues përmbajtjesh të krishtera",
+        "churches": "Kisha dhe shërbesa",
+        "missionaries": "Misionarë dhe ungjilltarë"
+      }
+    },
+    "commitment": {
+      "title": "Angazhimi ynë",
+      "scripture": {
+        "title": "Të përkushtuar ndaj Shkrimit",
+        "description": "Besojmë se Bibla është Fjala e Perëndisë. Ajo formëson atë që mësojmë, mënyrën si ndërtojmë dhe përmbajtjen që ndajmë."
+      },
+      "community": {
+        "title": "Të përkushtuar ndaj bashkësisë",
+        "description": "Lidhja në internet duhet t’i çojë njerëzit drejt shoqërisë së vërtetë – përfshirë kishat vendore besnike – dhe kurrë të mos e zëvendësojë atë."
+      },
+      "integrity": {
+        "title": "Të përkushtuar ndaj ndershmërisë",
+        "description": "Asnjë manipulim, asnjë pretendim i tepruar, asnjë histori e shpikur. Do të jemi të sinqertë për atë që ekziston dhe atë që po ndërtohet ende."
+      }
+    },
+    "status": {
+      "title": "Ku jemi sot",
+      "description": "Faqja publike, lexuesi i Biblës me kërkim, planet e leximit, përkushtimet dhe artikujt janë të hapura për të gjithë. Llogaritë e anëtarëve dhe bashkësia janë ndërtuar, por ende nuk janë aktivizuar. Grupet, bashkësitë e lutjes dhe rrjeti i kishave janë në zhvillim dhe do të vijnë më vonë."
+    },
+    "credits": {
+      "title": "Autorët e fotove",
+      "description": "Fotografitë në këtë faqe përdoren sipas licencës së Unsplash. Me falënderime për:"
+    },
+    "different": {
+      "title": "Çfarë e bën të ndryshme",
+      "items": {
+        "jesus": {
+          "title": "Me Jezusin në qendër",
+          "description": "Çdo pjesë e platformës ekziston për t’i drejtuar njerëzit te Jezu Krishti – jo te një personalitet, një markë ose një emërtesë e vetme."
+        },
+        "seekers": {
+          "title": "Mikpritëse për kërkuesit",
+          "description": "Përmbajtja është shkruar që ta kuptojë edhe dikush që nuk ka hapur kurrë një Bibël, pa pasur nevojë të njohë fjalorin e kishës."
+        },
+        "whole": {
+          "title": "Një vend për gjithë udhëtimin",
+          "description": "Të zbulosh Jezusin, të lexosh Biblën, të rritesh në besim, të gjesh bashkësi dhe t’u shërbesh të tjerëve shkojnë së bashku."
+        },
+        "global": {
+          "title": "Globale që nga dita e parë",
+          "description": "E ndërtuar për shumë gjuhë dhe kultura, që besimtarët anembanë botës të ndajnë të njëjtën përvojë."
+        },
+        "healthy": {
+          "title": "E menduar për një besim të shëndetshëm",
+          "description": "Asnjë rrjedhë që ushqehet nga zemërimi dhe asnjë dizajn manipulues. Duam që njerëzit të rriten, jo vetëm të lëvizin ekranin."
+        }
+      }
+    },
+    "longTerm": {
+      "title": "Vizioni ynë afatgjatë",
+      "paragraphs": [
+        "Përfytyrojmë një ditë kur kushdo, kudo, në gjuhën e vet, mund ta zbulojë qartë Ungjillin, ta hapë Biblën dhe ta kuptojë, të gjejë inkurajim nga besimtarë të tjerë dhe të lidhet me një kishë vendore besnike.",
+        "Po ndërtojmë drejt këtij vizioni një fazë të kujdesshme pas tjetrës – dhe në çdo hap do të jemi të sinqertë për atë që ekziston sot dhe atë që mbetet për të ardhur."
+      ]
+    }
+  },
+  "Mission": {
+    "hero": {
+      "eyebrow": "Misioni ynë",
+      "title": "Një Ungjill. Një Bashkësi. Një Mision.",
+      "description": "Katër shtylla – Lidhuni, Rrituni, Arrini dhe Shërbeni – formësojnë gjithçka që po ndërton One in Christ. Secila i ka rrënjët në jetën dhe mësimin e Jezusit."
+    },
+    "statement": "T’i ndihmojmë njerëzit të zbulojnë Jezu Krishtin, të rriten në marrëdhënien me Perëndinë, të lidhen me besimtarë anembanë botës dhe ta ndajnë Ungjillin.",
+    "principles": {
+      "title": "Si do ta ndjekim",
+      "items": {
+        "scripture": {
+          "title": "Së pari Shkrimi",
+          "description": "Bibla është themeli ynë dhe autoriteti ynë përfundimtar për besimin dhe jetën."
+        },
+        "people": {
+          "title": "Njerëzit para shifrave",
+          "description": "Nuk do të krijojmë për varësi ose zemërim. Një besim i shëndetshëm ka më shumë rëndësi se koha në faqe."
+        },
+        "unity": {
+          "title": "Unitet në gjërat thelbësore",
+          "description": "Përqendrohemi te thelbi historik i besimit të krishterë dhe tregojmë dashuri aty ku të krishterët besnikë kanë mendime të ndryshme."
+        },
+        "honesty": {
+          "title": "Të sinqertë që në themel",
+          "description": "Asnjë histori e trilluar, asnjë bashkëpunim i shpikur, asnjë pohim i paverifikuar."
+        }
+      }
+    },
+    "cta": {
+      "title": "Filloni me pyetjen më të rëndësishme.",
+      "description": "Gjithçka që bëjmë fillon me Jezusin. Zbuloni kush është Ai.",
+      "primary": "Zbuloni Jezusin",
+      "secondary": "Lexoni Deklaratën tonë të besimit"
+    },
+    "pillars": {
+      "connect": {
+        "number": "01",
+        "name": "Lidhuni",
+        "title": "Një vend ku të përkisni",
+        "subtitle": "Shoqëri e krishterë përtej kulturave",
+        "paragraphs": [
+          "Kisha e hershme iu përkushtua mësimit, shoqërisë, thyerjes së bukës dhe lutjeve. Të krishterët nuk u menduan kurrë ta ndiqnin Jezusin vetëm.",
+          "Do të krijojmë hapësira të shëndetshme për inkurajim, lutje, biseda të sinqerta dhe miqësi – hapësira që i drejtojnë njerëzit te kishat vendore besnike e nuk i zëvendësojnë ato."
+        ],
+        "references": "Veprat e Apostujve 2:42–47 · Hebrenjve 10:24–25 · Gjoni 13:34–35",
+        "link": "Vizitoni bashkësinë"
+      },
+      "grow": {
+        "number": "02",
+        "name": "Rrituni",
+        "title": "Një vend për t’u rritur në Fjalën e Perëndisë",
+        "subtitle": "Dishepullim për çdo fazë të besimit",
+        "paragraphs": [
+          "Të vish në besim është fillim, jo fund. Dishepullimi është udhëtimi i gjithë jetës për të mësuar ta ndjekësh Jezusin – ta njohësh Atë përmes Shkrimit, të flasësh me Të në lutje dhe të formësohesh nga Fryma e Tij.",
+          "Po ndërtojmë plane leximi të Biblës, përkushtime, studime dhe udhëtime të udhëhequra që i ndihmojnë besimtarët e rinj e me përvojë të rriten në mënyrë të qëndrueshme dhe të thellë."
+        ],
+        "references": "Kolosianëve 2:6–7 · 2 Timoteut 3:16–17 · Psalmet 119:105",
+        "link": "Eksploroni Rrituni në besim"
+      },
+      "reach": {
+        "number": "03",
+        "name": "Arrini",
+        "title": "Një vend për të ndarë Ungjillin",
+        "subtitle": "Lajmi i mirë, i qartë dhe i arritshëm",
+        "paragraphs": [
+          "Jezusi u tha ndjekësve të Tij të shkonin e të bënin dishepuj nga të gjitha kombet. Në një botë ku kaq shumë njerëz kërkojnë përgjigje në internet, duam që lajmi i mirë i Jezusit të jetë i lehtë për t’u gjetur, i lehtë për t’u kuptuar dhe pa manipulim ose presion.",
+          "Do të krijojmë hyrje të qarta në besimin e krishterë për njerëz pa përvojë kishtare dhe do t’i pajisim besimtarët me burime për ta ndarë besimin e tyre me butësi dhe respekt."
+        ],
+        "references": "Mateu 28:18–20 · Romakëve 1:16 · 1 Pjetrit 3:15",
+        "link": "Zbuloni Jezusin"
+      },
+      "serve": {
+        "number": "04",
+        "name": "Shërbeni",
+        "title": "Një vend për të bërë ndryshimin",
+        "subtitle": "Forcojmë kishat dhe shërbesat",
+        "paragraphs": [
+          "Jezusi nuk erdhi për t’u shërbyer, por për të shërbyer. Populli i Tij është thirrur ta dojë të afërmin në mënyra praktike – në vend dhe anembanë botës.",
+          "Do t’i ndihmojmë kishat, shërbesat dhe misionarët ta ndajnë punën e tyre dhe të lidhen me njerëz që duan të luten, të japin, të ndihmojnë vullnetarisht dhe të shërbejnë krah tyre."
+        ],
+        "references": "Marku 10:45 · Galatasve 6:9–10 · Efesianëve 4:11–16",
+        "link": "Eksploroni kishat dhe shërbesat"
+      }
+    }
+  },
+  "Faith": {
+    "hero": {
+      "eyebrow": "Deklarata e besimit",
+      "title": "Çfarë besojmë.",
+      "description": "Bindjet themelore të krishterimit historik e biblik që formësojnë One in Christ."
+    },
+    "draftNotice": {
+      "title": "Draft për shqyrtim",
+      "body": "Kjo deklaratë është një draft pune i përgatitur për lexues protestantë. Ajo do të shqyrtohet nga udhëheqës teologjikë të kualifikuar para miratimit zyrtar dhe mund të ndryshojë. Përqendrohet te bindjet e përbashkëta gjerësisht në traditat protestante dhe me qëllim nuk zgjidh çështje për të cilat të krishterët besnikë kanë mendime të ndryshme."
+    },
+    "intro": "Pohojmë me gëzim besimin historik të krishterë, të përmbledhur në Kredon Apostolike dhe në Kredon e Nikesë. Pohimet më poshtë shprehin gjërat thelbësore që mbajmë së bashku.",
+    "articles": {
+      "bible": {
+        "title": "Autoriteti i Shkrimit",
+        "body": "Besojmë se Bibla, e përbërë nga Dhiata e Vjetër dhe Dhiata e Re, është Fjala e frymëzuar e Perëndisë. Ajo është plotësisht e besueshme dhe është autoriteti më i lartë e përfundimtar për besimin dhe jetën e krishterë.",
+        "references": "2 Timoteut 3:16–17 · 2 Pjetrit 1:20–21 · Psalmet 119:105"
+      },
+      "trinity": {
+        "title": "Një Perëndi: Ati, Biri dhe Fryma e Shenjtë",
+        "body": "Besojmë në një Perëndi të vetëm, që ekziston përjetësisht në tri persona – Ati, Biri dhe Fryma e Shenjtë – të barabartë në fuqi e lavdi, një në qenie. Perëndia Atë është Krijuesi i qiellit dhe i tokës, i shenjtë dhe i dashur, që dërgoi Birin e Tij për shpëtimin e botës.",
+        "references": "Ligji i Përtërirë 6:4 · Mateu 28:19 · Zanafilla 1:1 · 2 Korintasve 13:14"
+      },
+      "jesus": {
+        "title": "Jezu Krishti, Zot dhe Shpëtimtar",
+        "body": "Besojmë se Jezu Krishti është Biri i përjetshëm i Perëndisë, plotësisht Perëndi dhe plotësisht njeri. Ai është Zoti i të gjithëve dhe i vetmi Shpëtimtar e Ndërmjetës mes Perëndisë dhe njerëzve.",
+        "references": "Gjoni 1:1–3 · Veprat e Apostujve 4:12 · Filipianëve 2:9–11 · 1 Timoteut 2:5"
+      },
+      "incarnation": {
+        "title": "Mishërimi",
+        "body": "Besojmë se Biri i përjetshëm i Perëndisë u bë vërtet njeri. Ai u ngjiz nga Fryma e Shenjtë, lindi nga virgjëresha Mari dhe jetoi një jetë pa mëkat, duke e zbuluar plotësisht Atin.",
+        "references": "Gjoni 1:14 · Luka 1:30–35 · Hebrenjve 4:15"
+      },
+      "cross": {
+        "title": "Vdekja dhe ringjallja e Jezusit",
+        "body": "Besojmë se Jezusi vdiq në kryq si flijim për mëkatin, u varros dhe u ringjall trupërisht nga të vdekurit ditën e tretë. Ai u ngjit në qiell, ku tani ndërmjetëson për popullin e Tij.",
+        "references": "1 Korintasve 15:3–4 · 1 Pjetrit 2:24 · Hebrenjve 7:25"
+      },
+      "salvation": {
+        "title": "Shpëtimi me hir nëpërmjet besimit",
+        "body": "Besojmë se të gjithë njerëzit kanë mëkatuar dhe kanë nevojë për shpëtim. Shpëtimi është dhurata falas e hirit të Perëndisë, e marrë vetëm me anë të besimit në Jezu Krishtin, dhe nuk fitohet me vepra njerëzore.",
+        "references": "Romakëve 3:23–24 · Efesianëve 2:8–9 · Titi 3:5"
+      },
+      "spirit": {
+        "title": "Vepra e Frymës së Shenjtë",
+        "body": "Besojmë në Frymën e Shenjtë, që e bind botën për mëkatin, u jep jetë të re atyre që besojnë, banon në çdo të krishterë dhe u jep fuqi besimtarëve ta ndjekin Krishtin dhe t’u shërbejnë të tjerëve.",
+        "references": "Gjoni 16:7–13 · Romakëve 8:9–11 · Galatasve 5:22–23"
+      },
+      "church": {
+        "title": "Kisha",
+        "body": "Besojmë se Kisha është trupi i Krishtit, i përbërë nga të gjithë ata që i besojnë Atij nga çdo komb, gjuhë dhe brez. Besimtarët janë thirrur të mblidhen në kisha vendore për adhurim, mësim, shoqëri, lutje dhe mision.",
+        "references": "Efesianëve 4:4–6 · Veprat e Apostujve 2:42 · Zbulesa 7:9"
+      },
+      "discipleship": {
+        "title": "Dishepullimi i krishterë",
+        "body": "Besojmë se çdo i krishterë është thirrur ta ndjekë Jezusin si dishepull – ta dojë Perëndinë me gjithë zemër, shpirt, mendje e forcë dhe të afërmin si veten; të rritet përmes Shkrimit, lutjes dhe shoqërisë; dhe të bëjë dishepuj nga të gjitha kombet me fuqinë e Frymës së Shenjtë.",
+        "references": "Mateu 22:37–39 · Mateu 28:19–20 · Romakëve 12:1–2"
+      },
+      "return": {
+        "title": "Kthimi i Jezu Krishtit",
+        "body": "Besojmë se Jezu Krishti do të kthehet personalisht dhe dukshëm në lavdi. Ai do t’i ringjallë të vdekurit, do ta gjykojë botën me drejtësi dhe do t’i bëjë të gjitha gjërat të reja, dhe populli i Tij do të jetojë me Të përgjithmonë.",
+        "references": "Veprat e Apostujve 1:11 · Gjoni 5:28–29 · Zbulesa 21:1–5"
+      }
+    },
+    "differences": {
+      "title": "Ku të krishterët kanë mendime të ndryshme",
+      "body": "Të krishterët protestantë besnikë kanë bindje të ndryshme për disa çështje – për shembull, mënyrën dhe kohën e pagëzimit, drejtimin e kishës, dhuntitë shpirtërore dhe hollësitë e kohëve të fundit. One in Christ do të përpiqet t’i trajtojë këto dallime me përulësi e dashuri dhe ta inkurajojë çdo besimtar të jetë i përkushtuar ndaj një kishe vendore."
+    },
+    "cta": {
+      "title": "Janë të reja për ju këto ide?",
+      "description": "Udhëzuesi ynë Zbuloni Jezusin e shpjegon thelbin e besimit të krishterë me gjuhë të thjeshtë.",
+      "button": "Zbuloni Jezusin"
+    }
+  },
+  "Contact": {
+    "hero": {
+      "eyebrow": "Kontakt",
+      "title": "Do të na gëzonte të dëgjonim prej jush.",
+      "description": "Pyetje për besimin, ide për bashkëpunim ose mendime për platformën – çdo mesazh ka rëndësi për ne."
+    },
+    "topics": {
+      "title": "Si mund t’ju ndihmojmë?",
+      "general": {
+        "title": "Pyetje të përgjithshme",
+        "description": "Pyetje për One in Christ ose për besimin e krishterë."
+      },
+      "church": {
+        "title": "Bashkëpunim me kisha",
+        "description": "Për pastorë dhe udhëheqës kishash të interesuar për rrjetin e ardhshëm."
+      },
+      "ministry": {
+        "title": "Bashkëpunim me shërbesa",
+        "description": "Për shërbesa, misione dhe organizata të krishtera."
+      },
+      "support": {
+        "title": "Ndihmë teknike",
+        "description": "Raportoni një problem ose jepni mendimin tuaj për faqen."
+      },
+      "other": {
+        "title": "Pyetje të tjera",
+        "description": "Çdo gjë tjetër që doni të na thoni."
+      }
+    },
+    "form": {
+      "title": "Dërgoni një mesazh",
+      "previewBanner": "Dërgimi i mesazheve nuk është ende i mundur. Mund ta plotësoni formularin për të parë si do të funksionojë, por asgjë nuk do të dërgohet ose ruhet.",
+      "name": "Emri i plotë",
+      "namePlaceholder": "Emri juaj",
+      "email": "Adresa email",
+      "emailPlaceholder": "emri@shembull.com",
+      "topic": "Lloji i pyetjes",
+      "topicPlaceholder": "Zgjidhni një temë",
+      "message": "Mesazhi",
+      "messagePlaceholder": "Si mund t’ju ndihmojmë?",
+      "messageHint": "Të paktën {min} karaktere.",
+      "submit": "Dërgo mesazhin",
+      "required": "E detyrueshme",
+      "errorsSummary": "Ju lutemi korrigjoni fushat e theksuara.",
+      "errors": {
+        "nameRequired": "Ju lutemi shkruani emrin tuaj.",
+        "emailRequired": "Ju lutemi shkruani adresën tuaj email.",
+        "emailInvalid": "Ju lutemi shkruani një adresë email të vlefshme, p.sh. emri@shembull.com.",
+        "topicRequired": "Ju lutemi zgjidhni llojin e pyetjes.",
+        "messageTooShort": "Ju lutemi shkruani të paktën {min} karaktere.",
+        "messageTooLong": "Ju lutemi mbajeni mesazhin nën {max} karaktere.",
+        "subjectRequired": "Ju lutemi shkruani një temë."
+      },
+      "notSent": {
+        "title": "Mesazhi juaj nuk u dërgua",
+        "body": "Gjithçka duket e plotë, por sistemi i kontaktit po përgatitet ende, prandaj ky mesazh nuk u dorëzua. Ju lutemi kthehuni së shpejti – asgjë nga sa shkruat nuk u ruajt e as u nda.",
+        "reset": "Pastro formularin"
+      },
+      "subject": "Tema",
+      "subjectPlaceholder": "Për çfarë është mesazhi juaj?"
+    },
+    "aside": {
+      "title": "Para se të shkruani",
+      "faithTitle": "Po eksploroni besimin?",
+      "faithDescription": "Udhëzuesi ynë Zbuloni Jezusin u përgjigjet shumë pyetjeve të zakonshme.",
+      "faithCta": "Zbuloni Jezusin",
+      "partnerTitle": "Për bashkëpunimet",
+      "partnerDescription": "Rrjeti i kishave dhe shërbesave është në fazën e planifikimit. Ende nuk rendisim e as rekomandojmë partnerë.",
+      "responseTitle": "Koha e përgjigjes",
+      "responseDescription": "Kur të hapet sistemi i kontaktit, do të përpiqemi të përgjigjemi sa më shpejt."
+    }
+  },
+  "Legal": {
+    "draftTitle": "Draft – ende jo në fuqi",
+    "draftBody": "Ky dokument është përkthim i një drafti në anglisht. Ai nuk është shqyrtuar nga një jurist dhe duhet të shqyrtohet e të përfundohet para se One in Christ të hapet publikisht. Në formën e tanishme nuk krijon asnjë detyrim ligjor.",
+    "lastUpdated": "Drafti u përgatit: {date}",
+    "privacy": {
+      "eyebrow": "Ligjore",
+      "title": "Politika e Privatësisë",
+      "sections": [
+        {
+          "title": "1. Kush jemi",
+          "body": "One in Christ është një platformë digjitale e krishterë në zhvillim. Subjekti juridik përgjegjës për këtë faqe dhe për llogarinë tuaj, bashkë me të dhënat e kontaktit, do të përmendet këtu para hapjes publike."
+        },
+        {
+          "title": "2. Të dhënat që na jepni",
+          "body": "Kur krijoni një llogari, mbledhim emrin, adresën email dhe fjalëkalimin tuaj (i ruajtur vetëm si hash i sigurt nga ofruesi ynë i identifikimit). Mund të zgjidhni të shtoni emrin e përdoruesit, foton e profilit, një përshkrim të shkurtër, shtetin, qytetin, gjuhën e parapëlqyer dhe interesat. Interesat janë parapëlqime opsionale për përmbajtjen; ato nuk janë deklaratë besimi fetar dhe nuk shfaqen kurrë publikisht. Nëse përdorni lexuesin e Biblës pasi keni hyrë, ruajmë edhe vargjet e ruajtura, theksimet, shënimet, historikun, ecurinë dhe cilësimet e leximit. Ato mund të zbulojnë besimin fetar, prandaj janë private: nuk u shfaqen kurrë anëtarëve të tjerë ose moderatorëve, nuk botohen kurrë dhe nuk përdoren kurrë për analiza ose reklama. Mund t’i fshini shënimet, vargjet e ruajtura, theksimet dhe historikun në çdo kohë te pjesa e Biblës."
+        },
+        {
+          "title": "3. Si i përdorim",
+          "body": "I përdorim të dhënat tuaja për të krijuar dhe mbrojtur llogarinë, për të shfaqur profilin sipas cilësimeve tuaja të privatësisë, për të mbajtur mend parapëlqimet dhe për të dërguar emaile thelbësore të llogarisë, si verifikimi dhe rivendosja e fjalëkalimit. Nuk shesim të dhëna personale dhe nuk përdorim mjete reklamimi ose analize."
+        },
+        {
+          "title": "4. Kush mund ta shohë profilin tuaj",
+          "body": "Ju zgjidhni nëse profili juaj është publik, i dukshëm vetëm për anëtarët që kanë hyrë ose privat, dhe nëse shfaqen përshkrimi e vendndodhja. Adresa juaj email nuk shfaqet kurrë në profil. Profilet e reja janë si parazgjedhje të dukshme vetëm për anëtarët dhe nuk renditen në motorët e kërkimit, përveçse nëse e lejoni."
+        },
+        {
+          "title": "5. Ofruesit e shërbimeve",
+          "body": "Llogaritë, të dhënat dhe fotot e profilit ruhen te Supabase, ofruesi ynë i bazës së të dhënave dhe i identifikimit. Disa fotografi të faqes vijnë nga serverët e imazheve të Unsplash. Këta ofrues përpunojnë të dhëna për llogarinë tonë ose marrin informacion teknik standard, si adresat IP, kur shërbejnë përmbajtje."
+        },
+        {
+          "title": "6. Cookies",
+          "body": "Përdorim vetëm cookies rreptësisht të nevojshme: një për të mbajtur mend gjuhën tuaj (NEXT_LOCALE), cookies të sigurta sesioni që ju mbajnë të identifikuar, një që regjistron nëse zgjodhët të qëndroni të identifikuar dhe një jetëshkurtër që mban mend adresën ku u dërgua një email verifikimi. Asnjë nuk përdoret për gjurmim ose reklama. Cilësimet e leximit të Biblës, librat e preferuar dhe, nëse nuk keni hyrë, kapitujt e fundit që hapët ruhen në hapësirën e vetë shfletuesit. E njëjta gjë vlen për përkushtimet dhe artikujt që ruani, shënimet që shkruani për ta dhe madhësinë e tekstit që zgjidhni aty, qoftë se keni hyrë ose jo. Kapitujt, të preferuarat, tekstet e ruajtura dhe këto shënime nuk na dërgohen kurrë; mund t’i hiqni aty ku shfaqen ose duke fshirë të dhënat e kësaj faqeje në shfletues."
+        },
+        {
+          "title": "7. Ruajtja dhe fshirja",
+          "body": "Mund ta fshini llogarinë në çdo kohë te Cilësimet. Kjo fshin përgjithmonë profilin, foton, cilësimet, rolet dhe gjithçka që keni ruajtur te pjesa e Biblës. Regjistrat e sigurisë të ofruesit tonë të identifikimit dhe kopjet rezervë të bazës së të dhënave mund të mbajnë disa të dhëna për një kohë të kufizuar, dhe mund të mbajmë të dhëna që ligji na detyron t’i mbajmë. Politika përfundimtare do t’i përcaktojë këto afate."
+        },
+        {
+          "title": "8. Të drejtat tuaja",
+          "body": "Në varësi të vendit ku jetoni, mund të keni të drejta sipas ligjeve për mbrojtjen e të dhënave, si GDPR, përfshirë qasjen, korrigjimin, fshirjen dhe kundërshtimin. Mund ta shihni dhe korrigjoni profilin te Cilësimet. Politika përfundimtare do të shpjegojë si ushtrohet çdo e drejtë."
+        },
+        {
+          "title": "9. Fëmijët",
+          "body": "Kjo pjesë do të përcaktojë si i mbron platforma fëmijët dhe të rinjtë, përfshirë kërkesat për moshën minimale, pasi këto të vendosen me këshillim ligjor."
+        },
+        {
+          "title": "10. Kontakt",
+          "body": "Të dhënat e kontaktit për pyetje mbi privatësinë do të jepen këtu para hapjes publike."
+        }
+      ]
+    },
+    "terms": {
+      "eyebrow": "Ligjore",
+      "title": "Kushtet e Shërbimit",
+      "sections": [
+        {
+          "title": "1. Rreth këtyre kushteve",
+          "body": "Ky draft përshkruan rregullat e synuara për përdorimin e One in Christ. Kushtet do të përfundohen me këshilltarë ligjorë para hapjes publike."
+        },
+        {
+          "title": "2. Përdorimi i kësaj faqeje",
+          "body": "Mund ta përdorni këtë faqe për qëllime personale, jotregtare. Ju lutemi mos u përpiqni ta pengoni, ta keqpërdorni ose të fitoni qasje të paautorizuar në faqe ose në sistemet e saj."
+        },
+        {
+          "title": "3. Llogaria juaj",
+          "body": "Duhet të jepni të dhëna të sakta kur krijoni një llogari dhe ta mbani fjalëkalimin të fshehtë. Ju jeni përgjegjës për veprimtarinë në llogarinë tuaj. Ju lutemi mos krijoni llogari për të tjerët pa leje, mos u paraqisni si dikush tjetër dhe mos përdorni një emër përdoruesi fyes ose mashtrues. Mund ta fshini llogarinë në çdo kohë te Cilësimet. Mund të pezullojmë llogari që rrezikojnë të tjerët ose shkelin këto kushte; kushtet përfundimtare do ta përshkruajnë këtë proces."
+        },
+        {
+          "title": "4. Përmbajtja dhe Shkrimi",
+          "body": "Tekstet origjinale në këtë faqe i përkasin One in Christ, përveçse kur thuhet ndryshe. Citimet biblike janë nga World English Bible, që është në domenin publik. Fotografitë përdoren sipas licencës së Unsplash dhe mbeten vepra e fotografëve të tyre."
+        },
+        {
+          "title": "5. Rregullat e bashkësisë",
+          "body": "Bashkësia drejtohet nga udhëzimet tona, që nxitin respektin, sinqeritetin dhe sigurinë, shpjegojnë çfarë nuk lejohet dhe përshkruajnë si funksionojnë vendimet e moderimit dhe ankesat. Mund t’i lexoni te faqja Udhëzimet e bashkësisë."
+        },
+        {
+          "title": "6. Jo këshillë profesionale",
+          "body": "Përmbajtja në One in Christ ofrohet për inkurajim shpirtëror dhe mësim. Ajo nuk zëvendëson këshillën profesionale mjekësore, psikologjike, ligjore ose financiare. Nëse jeni në krizë, ju lutemi kontaktoni shërbimet vendore të urgjencës."
+        },
+        {
+          "title": "7. Ndryshimet dhe disponueshmëria",
+          "body": "Faqja është në zhvillim aktiv. Veçoritë mund të ndryshojnë dhe faqja mund të mos jetë herë pas here e disponueshme."
+        },
+        {
+          "title": "8. Përgjegjësia dhe ligji i zbatueshëm",
+          "body": "Kufizimet e përgjegjësisë, ligji i zbatueshëm dhe zgjidhja e mosmarrëveshjeve do të përcaktohen në kushtet përfundimtare pas shqyrtimit ligjor."
+        }
+      ]
+    }
+  },
+  "NotFound": {
+    "eyebrow": "404",
+    "title": "Kjo faqe nuk u gjet.",
+    "description": "Lidhja mund të jetë e prishur, ose faqja mund të jetë zhvendosur. Le t’ju ndihmojmë të gjeni rrugën.",
+    "home": "Shko te kreu",
+    "discover": "Zbuloni Jezusin"
+  },
+  "GrowPage": {
+    "hero": {
+      "eyebrow": "Rrituni në besim",
+      "title": "Rrituni pak çdo ditë.",
+      "description": "Përkushtime, artikuj dhe plane leximi të Biblës për sot, dhe më shumë në rrugë e sipër për të krishterët në çdo fazë – me rrënjë në Shkrim dhe praktike për jetën e përditshme."
+    },
+    "status": {
+      "badge": "Pjesërisht në dispozicion",
+      "title": "Një pjesë është ende në plan",
+      "body": "Përkushtimet, artikujt dhe planet e leximit janë të hapura për të gjithë. Studimet biblike, udhëtimet, kurset dhe udhëzuesit janë në zhvillim dhe ende nuk janë në dispozicion."
+    },
+    "intro": {
+      "title": "Besimi është një udhëtim",
+      "paragraphs": [
+        "Ta ndjekësh Jezusin nuk është një çast i vetëm, por një ecje e përjetshme me Të. Si çdo marrëdhënie, ajo rritet me kohën e kaluar së bashku – duke lexuar Fjalën e Perëndisë, duke u lutur dhe duke mësuar krah besimtarëve të tjerë.",
+        "Rrituni në besim ofron ritme të thjeshta të përditshme dhe studim më të thellë për ata që janë gati të shkojnë më tej."
+      ]
+    },
+    "features": {
+      "title": "Burime të planifikuara",
+      "description": "Çfarë tjetër do të përfshijë Rrituni në besim.",
+      "items": {
+        "plans": {
+          "title": "Studime biblike",
+          "description": "Studime të udhëhequra të librave të Biblës dhe të temave kryesore të besimit të krishterë, me shënime dhe mësim."
+        },
+        "journeys": {
+          "title": "Udhëtime dishepullimi",
+          "description": "Rrugë të udhëhequra për besimtarë të rinj dhe të krishterë në rritje, një hap në çdo kohë."
+        },
+        "courses": {
+          "title": "Kurse të krishtera",
+          "description": "Mësim më i thellë për tema si lutja, historia e Biblës dhe jeta e krishterë."
+        },
+        "resources": {
+          "title": "Burime për rritje shpirtërore",
+          "description": "Udhëzues praktikë për lutjen, mësimin përmendësh të Shkrimit, shërbimin ndaj të tjerëve dhe ndarjen e besimit."
+        }
+      }
+    },
+    "journey": {
+      "label": "Pamje paraprake",
+      "title": "Shembull: hapat e parë",
+      "caption": "Skicë ilustruese e një udhëtimi të planifikuar. Ende jo në dispozicion.",
+      "steps": [
+        "Kush është Jezusi",
+        "Leximi i Biblës",
+        "Të mësosh të lutesh",
+        "Jeta në familjen e kishës",
+        "Ndarja e besimit"
+      ]
+    },
+    "stages": {
+      "title": "Për çdo fazë të besimit",
+      "items": {
+        "exploring": {
+          "title": "Duke eksploruar",
+          "description": "Përgjigje të qarta për pyetje të sinqerta mbi Perëndinë dhe Jezusin."
+        },
+        "new": {
+          "title": "Besimtarë të rinj",
+          "description": "Themele për javët dhe muajt e parë të ndjekjes së Jezusit."
+        },
+        "growing": {
+          "title": "Të krishterë në rritje",
+          "description": "Studim dhe praktika më të thella për një besim që piqet."
+        },
+        "leading": {
+          "title": "Udhëheqës",
+          "description": "Burime për ata që mësojnë, këshillojnë dhe dishepullojnë të tjerët."
+        }
+      }
+    },
+    "cta": {
+      "title": "Bëni hapin e parë sot.",
+      "description": "Nuk keni pse të prisni veçori të reja për të filluar. Filloni me atë se kush është Jezusi.",
+      "primary": "Zbuloni Jezusin",
+      "secondary": "Lexoni Biblën"
+    },
+    "available": {
+      "title": "Lexoni tani",
+      "description": "Një përkushtim i shkurtër për sot, ose një artikull kur keni pak më shumë kohë.",
+      "devotionals": "Të gjitha përkushtimet",
+      "articles": "Të gjithë artikujt"
+    },
+    "plans": {
+      "title": "Plane leximi të Biblës",
+      "description": "Zgjidhni një plan dhe lexoni pak çdo ditë. Ecuria juaj qëndron në pajisjen tuaj.",
+      "all": "Të gjitha planet e leximit"
+    }
+  },
+  "ChurchesPage": {
+    "hero": {
+      "eyebrow": "Kisha dhe shërbesa",
+      "title": "Forcojmë Kishën, së bashku.",
+      "description": "Po planifikojmë një rrjet global ku kishat, shërbesat dhe misionarët mund ta prezantojnë punën e tyre dhe të lidhen me njerëzit të cilëve u shërbejnë."
+    },
+    "status": {
+      "title": "Veçori e planifikuar – ende jo në dispozicion",
+      "body": "Rrjeti i kishave dhe shërbesave është në fazën e planifikimit. Asnjë kishë ose organizatë nuk i është bashkuar ende One in Christ, dhe për momentin nuk rendisim e as rekomandojmë ndonjë organizatë."
+    },
+    "intro": {
+      "title": "Pse një rrjet?",
+      "paragraphs": [
+        "Shumë njerëz që kërkojnë besimin nuk dinë ku të gjejnë një kishë. Shumë kisha dhe shërbesa bëjnë një punë besnike për të cilën pak njerëz dëgjojnë ndonjëherë.",
+        "One in Christ shpreson ta zvogëlojë këtë largësi – duke i bërë kishat vendore më të lehta për t’u gjetur dhe duke ua lehtësuar besimtarëve të luten, të mbështesin dhe t’i bashkohen punës së shërbesave anembanë botës."
+      ]
+    },
+    "features": {
+      "title": "Çfarë mund të bënin kishat dhe shërbesat",
+      "description": "Mundësi të planifikuara për profilet e kishave dhe shërbesave.",
+      "items": {
+        "profiles": {
+          "title": "Të krijojnë profile",
+          "description": "Prezantoni kishën ose shërbesën tuaj: kush jeni, çfarë besoni dhe ku gjendeni."
+        },
+        "events": {
+          "title": "Të ndajnë ngjarje",
+          "description": "Njoftoni për mbledhje, studime biblike, konferenca dhe veprimtari ungjillizimi."
+        },
+        "resources": {
+          "title": "Të botojnë burime",
+          "description": "Ndani predikime, studime dhe materiale që i shërbejnë mbarë Kishës."
+        },
+        "connect": {
+          "title": "Të lidhen me besimtarë",
+          "description": "Mirëprisni të sapoardhurit, inkurajoni anëtarët dhe mbani lidhje me mbështetësit."
+        },
+        "ministries": {
+          "title": "Të prezantojnë shërbesat",
+          "description": "Tregoni për misionet, veprimtaritë dhe shërbimin tuaj që të tjerët të luten dhe të përfshihen."
+        }
+      }
+    },
+    "profile": {
+      "label": "Pamje paraprake",
+      "name": "Emri i kishës suaj",
+      "location": "Qyteti, shteti",
+      "about": "Rreth nesh",
+      "events": "Ngjarje",
+      "resources": "Burime",
+      "follow": "Ndiq",
+      "caption": "Shembull ilustrues. Nuk shfaqet asnjë kishë ose organizatë e vërtetë."
+    },
+    "principles": {
+      "title": "Angazhimet tona",
+      "items": {
+        "faith": {
+          "title": "Bindje themelore të përbashkëta",
+          "description": "Kishave dhe shërbesave pjesëmarrëse do t’u kërkohet të pohojnë besimin historik të krishterë, të përmbledhur në Deklaratën tonë të besimit."
+        },
+        "honest": {
+          "title": "Asnjë mbështetje e pretenduar",
+          "description": "Nuk do të lëmë kurrë të kuptohet se një organizatë i është bashkuar ose e mbështet One in Christ, përveçse kur ajo e ka pranuar zyrtarisht."
+        },
+        "local": {
+          "title": "Së pari kisha vendore",
+          "description": "Rrjeti ekziston për t’i drejtuar njerëzit drejt një bashkësie të krishterë të vërtetë e vendore."
+        }
+      }
+    },
+    "cta": {
+      "title": "A drejtoni një kishë ose shërbesë?",
+      "description": "Do ta vlerësonim mendimin tuaj ndërsa planifikojmë. Mënyrat e kontaktit po përgatiten ende – vizitoni faqen e kontaktit për të rejat.",
+      "primary": "Vizitoni faqen e kontaktit",
+      "secondary": "Lexoni Deklaratën tonë të besimit"
+    }
+  },
   "Validation": {
     "required": "Kjo fushë është e detyrueshme.",
     "emailInvalid": "Shkruani një adresë email të vlefshme, p.sh. emri@shembull.com.",
@@ -213,6 +1559,1961 @@
       "body": "Nuk arritëm ta përfundojmë kërkesën. Të dhënat tuaja janë të sigurta – ju lutemi provoni përsëri.",
       "retry": "Provo përsëri",
       "home": "Shko te faqja kryesore"
+    }
+  },
+  "Account": {
+    "common": {
+      "save": "Ruaj ndryshimet",
+      "saving": "Duke ruajtur…",
+      "saved": "Ndryshimet tuaja u ruajtën.",
+      "comingSoon": "Së shpejti",
+      "onlyYou": "Vetëm ju mund ta shihni këtë",
+      "optional": "Opsionale",
+      "memberSince": "Anëtar që nga {date}",
+      "back": "Kthehu"
+    },
+    "roles": {
+      "member": "Anëtar",
+      "church_leader": "Udhëheqës kishe",
+      "ministry": "Shërbesë",
+      "moderator": "Moderator",
+      "admin": "Administrator",
+      "super_admin": "Administrator kryesor"
+    },
+    "visibility": {
+      "public": {
+        "label": "Publik",
+        "description": "Kushdo mund ta shohë profilin tuaj, edhe ata që nuk kanë hyrë."
+      },
+      "members": {
+        "label": "Vetëm anëtarët",
+        "description": "Vetëm anëtarët e One in Christ që kanë hyrë mund ta shohin profilin tuaj."
+      },
+      "private": {
+        "label": "Privat",
+        "description": "Vetëm ju mund ta shihni profilin tuaj."
+      }
+    },
+    "avatar": {
+      "label": "Fotoja e profilit",
+      "upload": "Ngarko një foto",
+      "change": "Ndrysho foton",
+      "remove": "Hiq",
+      "uploading": "Duke ngarkuar…",
+      "removing": "Duke hequr…",
+      "hint": "JPG, PNG ose WebP. Ne e presim në formë katrore dhe ia përshtatim madhësinë.",
+      "alt": "Fotoja e profilit e {name}",
+      "success": "Fotoja e profilit u përditësua.",
+      "removed": "Fotoja e profilit u hoq.",
+      "errors": {
+        "missing": "Ju lutemi zgjidhni një foto për ta ngarkuar.",
+        "tooLarge": "Kjo foto është shumë e madhe. Ju lutemi zgjidhni një më të vogël.",
+        "unsupportedType": "Ju lutemi zgjidhni një foto JPG, PNG ose WebP.",
+        "uploadFailed": "Fotoja nuk mund të ruhej. Ju lutemi provoni përsëri.",
+        "rateLimited": "Shumë ngarkime. Ju lutemi prisni disa minuta dhe provoni përsëri."
+      }
+    },
+    "profileForm": {
+      "username": "Emri i përdoruesit",
+      "usernameHint": "Adresa e profilit tuaj do të jetë {url}",
+      "usernameChecking": "Duke kontrolluar disponueshmërinë…",
+      "usernameAvailable": "Ky emër përdoruesi është i lirë.",
+      "bio": "Përshkrim i shkurtër",
+      "bioPlaceholder": "Një ose dy fjali për veten tuaj",
+      "bioCount": "{count} nga {max} karaktere",
+      "country": "Shteti",
+      "countryNone": "Preferoj të mos e them",
+      "city": "Qyteti"
+    },
+    "onboarding": {
+      "progress": "Hapi {current} nga {total}",
+      "steps": [
+        "Mirë se vini",
+        "Profili juaj",
+        "Interesat",
+        "Përfundimi"
+      ],
+      "welcome": {
+        "title": "Mirë se vini në One in Christ, {name}",
+        "body": "Gëzohemi që jeni këtu. Le të marrim një minutë për ta konfiguruar llogarinë tuaj.",
+        "points": [
+          "Plotësoni profilin që të tjerët t’ju njohin",
+          "Na tregoni çfarë doni të eksploroni – ose kapërcejeni",
+          "Pastaj shkoni te paneli juaj"
+        ],
+        "cta": "Le të fillojmë"
+      },
+      "profile": {
+        "title": "Plotësoni profilin tuaj",
+        "body": "Nevojiten vetëm emri dhe emri i përdoruesit. Gjithçka tjetër është opsionale dhe mund të ndryshohet më vonë.",
+        "continue": "Ruaj dhe vazhdo"
+      },
+      "interests": {
+        "title": "Çfarë do të donit të eksploronit?",
+        "body": "Zgjidhni ato që ju interesojnë. Kjo vetëm na ndihmon të sugjerojmë përmbajtje kur vijnë veçori të reja. Nuk është deklaratë besimi dhe mund ta ndryshoni në çdo kohë.",
+        "skip": "Kapërceje tani",
+        "continue": "Ruaj dhe vazhdo",
+        "items": {
+          "bible_study": {
+            "title": "Studim biblik",
+            "description": "Leximi dhe kuptimi i Shkrimit"
+          },
+          "prayer": {
+            "title": "Lutje",
+            "description": "Rritje në një jetë lutjeje"
+          },
+          "community": {
+            "title": "Bashkësi e krishterë",
+            "description": "Shoqëri me besimtarë të tjerë"
+          },
+          "discipleship": {
+            "title": "Dishepullim",
+            "description": "Ta ndjekësh Jezusin ditë pas dite"
+          },
+          "evangelism": {
+            "title": "Ungjillizim",
+            "description": "Ndarja e lajmit të mirë me të tjerët"
+          },
+          "videos": {
+            "title": "Video të krishtera",
+            "description": "Mësim, adhurim dhe dëshmi"
+          },
+          "church_ministry": {
+            "title": "Kishë dhe shërbesë",
+            "description": "Shërbim në kisha dhe shërbesa"
+          }
+        }
+      },
+      "finish": {
+        "title": "Gjithçka është gati",
+        "body": "Llogaria juaj është gati. Vizitoni panelin për të parë çfarë vjen, ose filloni me udhëzuesin Zbuloni Jezusin.",
+        "cta": "Shko te paneli im",
+        "finishing": "Duke përfunduar…",
+        "secondary": "Zbuloni Jezusin"
+      }
+    },
+    "dashboard": {
+      "eyebrow": "Paneli",
+      "welcome": "Mirë se vini, {name}",
+      "intro": "Kjo është shtëpia juaj në One in Christ. Veçoritë e reja do të shfaqen këtu ndërsa hapen.",
+      "justJoined": {
+        "title": "Mirë se na u bashkuat!",
+        "body": "Llogaria juaj është gati. Faleminderit që iu bashkuat One in Christ."
+      },
+      "onboarding": {
+        "title": "Përfundoni konfigurimin e llogarisë",
+        "body": "Zgjidhni një emër përdoruesi dhe shtoni disa të dhëna për ta plotësuar profilin.",
+        "cta": "Vazhdo"
+      },
+      "completion": {
+        "title": "Plotësimi i profilit",
+        "percent": "{percent}% i plotësuar",
+        "items": {
+          "photo": "Shtoni një foto profili",
+          "username": "Zgjidhni një emër përdoruesi",
+          "bio": "Shkruani një përshkrim të shkurtër",
+          "country": "Shtoni shtetin tuaj",
+          "interests": "Zgjidhni interesat tuaja"
+        },
+        "done": "Profili juaj është i plotë. Faleminderit!",
+        "cta": "Plotësoni profilin"
+      },
+      "quick": {
+        "title": "Lidhje të shpejta",
+        "community": "Postimet e bashkësisë",
+        "newPost": "Krijo një postim",
+        "viewProfile": "Shih profilin tim",
+        "editProfile": "Ndrysho profilin",
+        "privacy": "Cilësimet e privatësisë",
+        "security": "Fjalëkalimi dhe siguria",
+        "bible": "Lexoni Biblën"
+      },
+      "account": {
+        "title": "Llogaria juaj",
+        "email": "Email",
+        "emailNote": "Private – nuk shfaqet kurrë në profil",
+        "memberSince": "Anëtar që nga",
+        "roles": "Lloji i llogarisë",
+        "visibility": "Dukshmëria e profilit",
+        "manage": "Menaxho llogarinë"
+      },
+      "upcoming": {
+        "title": "Së shpejti në One in Christ",
+        "description": "Kjo veçori po ndërtohet dhe do të shfaqet këtu kur të hapet.",
+        "badge": "Në të ardhmen",
+        "grow": {
+          "title": "Rrituni në besim",
+          "description": "Studime biblike, kurse dhe udhëtime dishepullimi për çdo fazë të besimit.",
+          "link": "Shihni paraprakisht Rrituni në besim"
+        }
+      },
+      "plans": {
+        "title": "Plane leximi të Biblës",
+        "empty": "Lexoni pak Bibël çdo ditë. Zgjidhni një plan dhe ecuria juaj do të shfaqet këtu.",
+        "cta": "Gjeni një plan leximi"
+      },
+      "bible": {
+        "continue": "Vazhdoni leximin",
+        "start": "Filloni të lexoni Biblën",
+        "startText": "Hapni një kapitull dhe vendi juaj do të ruhet këtu.",
+        "open": "Hap {reference}",
+        "startCta": "Hapni Biblën",
+        "last": "Hapur së fundi në {translation}.",
+        "study": "Shënime, theksime dhe vargje të ruajtura"
+      }
+    },
+    "profilePage": {
+      "eyebrow": "Profili im",
+      "noBio": "Ende nuk keni shkruar një përshkrim.",
+      "noUsername": "Zgjidhni një emër përdoruesi për të pasur adresën tuaj të profilit.",
+      "addDetails": "Shto të dhëna",
+      "publicLink": "Shihni çfarë shohin të tjerët",
+      "edit": "Ndrysho profilin",
+      "privacy": "Cilësimet e privatësisë",
+      "visibility": "I dukshëm për: {label}",
+      "location": "Vendndodhja",
+      "joined": "U bashkua",
+      "futureTitle": "Veprimtaria",
+      "futureBody": "Zgjidhni një emër përdoruesi për të filluar të postoni në bashkësi. Postimet tuaja do të shfaqen në profilin tuaj publik."
+    },
+    "memberProfile": {
+      "joined": "Anëtar që nga {date}",
+      "ownerNote": "Kështu u shfaqet profili juaj atyre që lejohen ta shohin.",
+      "ownerPrivate": "Profili juaj është privat, prandaj vetëm ju mund ta shihni këtë faqe.",
+      "editLink": "Ndrysho profilin",
+      "notFound": {
+        "title": "Profili nuk është i disponueshëm",
+        "body": "Ky profil nuk ekziston, ose pronari i tij nuk ka zgjedhur ta ndajë me ju.",
+        "signInHint": "Disa profile janë të dukshme vetëm për anëtarët që kanë hyrë.",
+        "login": "Hyr",
+        "home": "Shko te kreu",
+        "community": "Shko te bashkësia"
+      }
+    },
+    "settings": {
+      "eyebrow": "Llogaria",
+      "title": "Cilësimet",
+      "description": "Menaxhoni profilin, privatësinë dhe llogarinë tuaj.",
+      "navLabel": "Pjesët e cilësimeve",
+      "nav": {
+        "overview": "Përmbledhje",
+        "profile": "Profili",
+        "privacy": "Privatësia",
+        "language": "Gjuha",
+        "notifications": "Njoftimet",
+        "security": "Siguria",
+        "account": "Llogaria",
+        "safety": "Mbrojtja"
+      },
+      "overview": {
+        "profile": "Profili juaj publik: emri i përdoruesit, përshkrimi dhe vendndodhja.",
+        "privacy": "Kush mund ta shohë profilin tuaj dhe çfarë sheh.",
+        "language": "Gjuha që doni të përdorni.",
+        "notifications": "Si mund t’ju kontaktojë One in Christ.",
+        "security": "Fjalëkalimi juaj dhe pajisjet ku keni hyrë.",
+        "account": "Emri, fotoja, emaili, gjuha, zona kohore – dhe fshirja e llogarisë.",
+        "safety": "Anëtarët e bllokuar dhe të heshtur, si edhe vendimet e moderimit."
+      },
+      "profile": {
+        "title": "Profili",
+        "description": "Çfarë shohin anëtarët e tjerë në profilin tuaj.",
+        "detailsTitle": "Të dhënat e profilit",
+        "accountHint": "Emri dhe fotoja juaj gjenden te <link>Cilësimet e llogarisë</link>."
+      },
+      "privacy": {
+        "title": "Privatësia",
+        "description": "Zgjidhni kush mund ta shohë profilin tuaj dhe çfarë mund të shohë.",
+        "visibility": "Kush mund ta shohë profilin tuaj",
+        "fields": "Çfarë mund të shohin të tjerët",
+        "showBio": "Shfaq përshkrimin tim",
+        "showBioHint": "Kur është çaktivizuar, përshkrimin e shihni vetëm ju.",
+        "showCountry": "Shfaq shtetin dhe qytetin tim",
+        "showCountryHint": "Kur është çaktivizuar, vendndodhjen e shihni vetëm ju.",
+        "discoverable": "Lejo që njerëzit ta gjejnë profilin tim",
+        "discoverableHint": "Lejoni që profili juaj të shfaqet në kërkimin e ardhshëm të anëtarëve dhe në motorë kërkimi si Google. E mundur vetëm kur profili është publik.",
+        "alwaysPrivate": "Adresa juaj email nuk shfaqet kurrë në profil, çfarëdo që të zgjidhni këtu."
+      },
+      "language": {
+        "title": "Gjuha",
+        "description": "Zgjidhni gjuhën që doni të përdorni në One in Christ.",
+        "label": "Gjuha e parapëlqyer",
+        "available": "Në dispozicion tani",
+        "planned": "Së shpejti",
+        "note": "Gjuhët te “Së shpejti” nuk janë përkthyer ende. Do ta ruajmë zgjedhjen tuaj dhe do ta përdorim sapo gjuha të jetë e disponueshme."
+      },
+      "notifications": {
+        "title": "Njoftimet",
+        "description": "Zgjidhni si mund t’ju kontaktojë One in Christ.",
+        "email": "Njoftime me email",
+        "emailHint": "Emaile herë pas here për veçori të reja dhe për llogarinë. Emailet thelbësore, si rivendosja e fjalëkalimit, dërgohen gjithmonë.",
+        "inApp": "Njoftime në faqe",
+        "inAppHint": "Njoftime brenda One in Christ, sapo të hapet kjo veçori.",
+        "note": "Ende nuk dërgojmë njoftime. Këto zgjedhje do të zbatohen kur ta bëjmë."
+      },
+      "security": {
+        "title": "Siguria",
+        "description": "Mbajeni llogarinë tuaj të sigurt.",
+        "emailTitle": "Adresa email",
+        "emailNote": "Emaili juaj përdoret për të hyrë dhe nuk shfaqet kurrë në profil. Mund ta ndryshoni te Cilësimet → Llogaria.",
+        "passwordTitle": "Ndrysho fjalëkalimin",
+        "passwordDescription": "Do të mbeteni të identifikuar në këtë pajisje. Pajisjet e tjera do të nxirren.",
+        "currentPassword": "Fjalëkalimi aktual",
+        "newPassword": "Fjalëkalimi i ri",
+        "confirmPassword": "Konfirmoni fjalëkalimin e ri",
+        "submit": "Përditëso fjalëkalimin",
+        "submitting": "Duke përditësuar…",
+        "success": "Fjalëkalimi u ndryshua dhe pajisjet tuaja të tjera u nxorën.",
+        "sessionsTitle": "Dil kudo",
+        "sessionsBody": "Dilni nga One in Christ në çdo pajisje, përfshirë këtë. E dobishme nëse keni përdorur një pajisje të përbashkët ose të humbur.",
+        "sessionsCta": "Dil nga të gjitha pajisjet",
+        "emailLink": "Ndrysho adresën email"
+      },
+      "account": {
+        "title": "Llogaria",
+        "description": "Të dhënat tuaja personale, emaili për hyrjen dhe të dhënat e llogarisë.",
+        "personalTitle": "Të dhënat personale",
+        "personalDescription": "Emri juaj shfaqet në profil dhe në postime. Zona kohore përdoret për planet e leximit dhe kujtesat.",
+        "photoTitle": "Fotoja e profilit",
+        "timezone": "Zona kohore",
+        "timezoneHint": "U zbulua nga pajisja juaj kur u bashkuat. Atje tani është ora {time}.",
+        "language": "Gjuha e parapëlqyer",
+        "emailTitle": "Adresa email",
+        "emailCurrent": "Adresa aktuale",
+        "emailNote": "Përdoret për të hyrë dhe nuk shfaqet kurrë në profil. Për ta ndryshuar, shkruani adresën e re dhe fjalëkalimin. Do t’ju dërgojmë një lidhje konfirmimi; ndryshimi bëhet vetëm pasi të konfirmohet.",
+        "emailNew": "Adresa e re email",
+        "emailPassword": "Fjalëkalimi juaj",
+        "emailSubmit": "Ndrysho emailin",
+        "emailSubmitting": "Duke dërguar konfirmimin…",
+        "emailSuccess": "Kërkoni te {email} për një lidhje konfirmimi. Nëse ndryshimi i sigurt i emailit është aktiv, do të merrni një lidhje edhe në adresën aktuale – hapini të dyja për të përfunduar.",
+        "emailChanged": {
+          "title": "Konfirmimi i emailit u mor",
+          "body": "Nëse ju kërkua të konfirmonit nga të dyja adresat, sigurohuni që i keni hapur të dyja lidhjet. Emaili juaj më poshtë përditësohet kur ndryshimi të përfundojë."
+        },
+        "detailsTitle": "Të dhënat e llogarisë",
+        "createdAt": "Llogaria u krijua",
+        "status": "Gjendja e llogarisë",
+        "statuses": {
+          "active": "Aktive",
+          "suspended": "E pezulluar",
+          "deactivated": "E çaktivizuar"
+        },
+        "userId": "ID e llogarisë",
+        "dangerTitle": "Fshi llogarinë",
+        "dangerDescription": "Fshini përgjithmonë llogarinë dhe profilin tuaj në One in Christ.",
+        "warningTitle": "Kjo nuk mund të zhbëhet",
+        "consequences": [
+          "Profili, emri i përdoruesit, fotoja, cilësimet dhe parapëlqimet tuaja do të fshihen përgjithmonë.",
+          "Emri juaj i përdoruesit mund t’i lirohet më vonë dikujt tjetër.",
+          "Do të nxirreni nga çdo pajisje.",
+          "Mund të krijoni një llogari të re më vonë, por asgjë nga kjo llogari nuk mund të rikthehet."
+        ],
+        "retentionTitle": "Çfarë mund të mbahet për një kohë të kufizuar",
+        "retention": [
+          "Regjistrat e sigurisë dhe të hyrjes, të mbajtur nga ofruesi ynë i identifikimit për mbrojtje nga abuzimi.",
+          "Kopjet rezervë të bazës së të dhënave, që zëvendësohen rregullisht.",
+          "Çdo gjë që ligji na detyron ta mbajmë."
+        ],
+        "retentionNote": "Këto afate do të përcaktohen në Politikën përfundimtare të Privatësisë, që është në shqyrtim ligjor.",
+        "formTitle": "Konfirmoni fshirjen",
+        "password": "Fjalëkalimi juaj",
+        "confirmation": "Shkruani {word} për të konfirmuar",
+        "submit": "Fshi përgjithmonë llogarinë time",
+        "submitting": "Duke fshirë llogarinë…"
+      },
+      "safety": {
+        "title": "Mbrojtja",
+        "description": "Menaxhoni kë keni bllokuar ose heshtur dhe shihni vendimet e moderimit për përmbajtjen tuaj."
+      }
+    }
+  },
+  "Social": {
+    "common": {
+      "close": "Mbyll",
+      "cancel": "Anulo"
+    },
+    "nav": {
+      "label": "Bashkësia",
+      "feed": "Kreu i bashkësisë",
+      "explore": "Eksploro",
+      "following": "Që ndiqni",
+      "create": "Krijo postim",
+      "notifications": "Njoftimet",
+      "bookmarks": "Të ruajturat",
+      "profile": "Profili im",
+      "settings": "Cilësimet",
+      "moderation": "Moderimi",
+      "guidelines": "Udhëzimet e bashkësisë",
+      "newPost": "Postim i ri",
+      "unread": "{count, plural, one {# njoftim i palexuar} other {# njoftime të palexuara}}",
+      "joinTitle": "Bashkohuni me ne",
+      "joinText": "Krijoni një llogari falas për të ndarë inkurajim, për të ndjekur besimtarë të tjerë dhe për të marrë pjesë në bisedë.",
+      "joinCta": "Krijo llogari",
+      "loginCta": "Hyr",
+      "bottomLabel": "Shkurtore të bashkësisë",
+      "home": "Kreu",
+      "post": "Postim i ri",
+      "alerts": "Njoftime",
+      "me": "Profili",
+      "login": "Hyr"
+    },
+    "tabs": {
+      "label": "Postimet",
+      "for_you": "Për ju",
+      "following": "Që ndiqni",
+      "latest": "Më të rejat",
+      "for_youHint": "Postimet tuaja, të njerëzve që ndiqni dhe postime publike për temat që zgjodhët. Më të rejat të parat.",
+      "followingHint": "Postime nga njerëzit që ndiqni, më të rejat të parat.",
+      "latestHint": "Çdo postim që mund të shihni, më të rejat të parat."
+    },
+    "feed": {
+      "title": "Bashkësia",
+      "description": "Ndani çfarë po bën Perëndia, inkurajoni njëri-tjetrin dhe rrituni së bashku në Krishtin.",
+      "createCta": "Postim i ri",
+      "listLabel": "Postimet",
+      "loadMore": "Shfaq më shumë postime",
+      "loading": "Duke ngarkuar…",
+      "loadMoreError": "Nuk mund të ngarkonim më shumë postime. Ju lutemi provoni përsëri.",
+      "end": "I keni parë të gjitha.",
+      "emptyTitle": "Ende nuk ka postime këtu",
+      "emptyText": "Kur anëtarët të ndajnë dëshmi, vargje biblike dhe inkurajim, ato do të shfaqen këtu.",
+      "emptyCta": "Shkruani postimin e parë",
+      "emptyFollowingTitle": "Ende nuk ka postime nga ata që ndiqni",
+      "emptyFollowingText": "Ndiqni anëtarë për të parë postimet e tyre këtu. Eksploroni bashkësinë për të gjetur njerëz.",
+      "exploreCta": "Eksploroni bashkësinë",
+      "joinCta": "Krijo një llogari falas",
+      "loginCta": "Hyr",
+      "visitorTitle": "Mirë se vini në bashkësinë One in Christ",
+      "visitorText": "Po lexoni postime publike. Krijoni një llogari falas për të ndarë tuajat, për të ndjekur besimtarë të tjerë, për të komentuar dhe për të ruajtur postime.",
+      "errorTitle": "Nuk mund t’i ngarkonim postimet",
+      "errorText": "Ju lutemi provoni përsëri pas pak.",
+      "unavailableTitle": "Bashkësia nuk është ende e disponueshme",
+      "unavailableText": "Postimet ruhen në bazën tonë të të dhënave, që ende nuk është lidhur me këtë faqe. Ju lutemi kthehuni së shpejti.",
+      "removed": {
+        "deleted": "Postimi juaj u fshi.",
+        "muted": "U hesht. Nuk do t’i shihni postimet e këtij personi.",
+        "blocked": "U bllokua. Nuk do t’i shihni postimet e njëri-tjetrit."
+      }
+    },
+    "categories": {
+      "faith": "Besimi",
+      "testimonies": "Dëshmi",
+      "bible_verses": "Vargje biblike",
+      "encouragement": "Inkurajim",
+      "prayer_encouragement": "Lutje dhe inkurajim",
+      "bible_study": "Studim biblik",
+      "worship": "Adhurim",
+      "christian_living": "Jeta e krishterë",
+      "evangelism": "Ungjillizim",
+      "questions": "Pyetje dhe biseda"
+    },
+    "kinds": {
+      "text": "Postim",
+      "image": "Foto",
+      "bible_verse": "Varg biblik",
+      "testimony": "Dëshmi"
+    },
+    "visibility": {
+      "public": "Publik",
+      "followers": "Ndjekësit",
+      "private": "Vetëm unë",
+      "publicHint": "Kushdo që mund ta shohë profilin tuaj. Nëse profili është publik, mund ta lexojnë edhe vizitorët pa llogari.",
+      "followersHint": "Vetëm njerëzit që ju ndjekin.",
+      "privateHint": "Vetëm ju. E dobishme si ditar personal."
+    },
+    "post": {
+      "formerMember": "Ish-anëtar",
+      "edited": "I ndryshuar",
+      "visibleTo": "I dukshëm për: {visibility}",
+      "like": "Pëlqej",
+      "unlike": "Hiq pëlqimin",
+      "likes": "{count, plural, =0 {Asnjë pëlqim} one {# pëlqim} other {# pëlqime}}",
+      "comments": "{count, plural, =0 {Asnjë koment} one {# koment} other {# komente}}",
+      "share": "Ndaj",
+      "shareTitle": "Një postim nga {name} në One in Christ",
+      "copied": "Lidhja u kopjua.",
+      "copyFailed": "Lidhja nuk mund të kopjohej.",
+      "save": "Ruaj postimin",
+      "unsave": "Hiq nga të ruajturat",
+      "savedMessage": "U shtua te të ruajturat.",
+      "unsavedMessage": "U hoq nga të ruajturat.",
+      "moreActions": "Më shumë veprime",
+      "edit": "Ndrysho postimin",
+      "delete": "Fshi postimin",
+      "deleteTitle": "Të fshihet ky postim?",
+      "deleteText": "Postimi, fotot, komentet dhe pëlqimet e tij do të fshihen. Kjo nuk mund të zhbëhet.",
+      "report": "Raporto postimin",
+      "mute": "Hesht {name}",
+      "block": "Blloko {name}",
+      "mutedMessage": "E heshtët {name}.",
+      "readMore": "Lexo më shumë",
+      "openImage": "Hap foton {index} nga {total} në madhësi të plotë",
+      "status": {
+        "published": "I botuar",
+        "pending_review": "Në pritje të shqyrtimit.",
+        "hidden": "I fshehur nga një moderator.",
+        "removed": "I hequr nga një moderator."
+      },
+      "statusHint": "Vetëm ju mund ta shihni këtë postim. Arsyen mund ta lexoni dhe ta ankimoni te <link>Cilësimet e mbrojtjes</link>.",
+      "openPassage": "Lexoni {reference} në Bibël",
+      "quotedFrom": "Cituar nga: {attribution}"
+    },
+    "postPage": {
+      "title": "Postim",
+      "documentTitle": "{name}: “{excerpt}” · One in Christ",
+      "backToFeed": "Kthehu te postimet",
+      "notFoundTitle": "Ky postim nuk është i disponueshëm",
+      "notFoundText": "Mund të jetë fshirë, ose mund të ndahet vetëm me disa anëtarë.",
+      "login": "Hyr"
+    },
+    "composer": {
+      "title": "Krijo një postim",
+      "description": "Ndani një dëshmi, një varg biblik, inkurajim ose një pyetje për diskutim.",
+      "editTitle": "Ndrysho postimin",
+      "modeLabel": "Shkruaj ose shiko paraprakisht",
+      "write": "Shkruaj",
+      "preview": "Pamja paraprake",
+      "kindLabel": "Çfarë doni të ndani?",
+      "kinds": {
+        "text": "Postim",
+        "testimony": "Dëshmi",
+        "bible_verse": "Varg biblik"
+      },
+      "contentLabel": {
+        "text": "Postimi juaj",
+        "testimony": "Dëshmia juaj",
+        "bible_verse": "Vargu dhe mendimet tuaja (opsionale)"
+      },
+      "contentPlaceholder": {
+        "text": "Ndani inkurajim, një reflektim ose një pyetje…",
+        "testimony": "Tregoni çfarë ka bërë Perëndia në jetën tuaj…",
+        "bible_verse": "Shkruani vargun dhe çfarë do të thotë për ju…"
+      },
+      "contentHint": "Shtoni #hashtage që të tjerët ta gjejnë postimin. Lidhjet shfaqen si lidhje të thjeshta.",
+      "remaining": "{count, plural, one {Mbetet # karakter} other {Mbeten # karaktere}}",
+      "verseLabel": "Referenca biblike",
+      "versePlaceholder": "p.sh. John 3:16 (WEB)",
+      "verseHint": "Libri, kapitulli dhe vargu, dhe përkthimi nëse doni.",
+      "imagesLabel": "Foto",
+      "optional": "(opsionale)",
+      "imagesHint": "Deri në {max} foto: JPEG, PNG ose WebP. Madhësia ndryshohet në shfletuesin tuaj dhe të dhënat e vendndodhjes hiqen.",
+      "addImages": "Shto foto",
+      "processing": "Duke përgatitur fotot…",
+      "removeImage": "Hiq foton {index}",
+      "altLabel": "Përshkruani foton {index} për njerëzit që nuk mund ta shohin",
+      "altPlaceholder": "p.sh. Kori i kishës sonë duke kënduar për Pashkë",
+      "editImagesHint": "Mund të hiqni foto ose të ndryshoni përshkrimet e tyre. Për të shtuar foto, krijoni një postim të ri.",
+      "categoryLabel": "Kategoria",
+      "visibilityLabel": "Kush mund ta shohë?",
+      "previewTitle": "Pamja paraprake",
+      "previewEmpty": "Ende asgjë e shkruar.",
+      "previewImages": "{count, plural, one {# foto e bashkëngjitur} other {# foto të bashkëngjitura}}",
+      "previewVisibility": "I dukshëm për: {visibility}",
+      "guidelines": "Ju lutemi ndiqni <link>udhëzimet e bashkësisë</link>.",
+      "publish": "Boto",
+      "publishing": "Duke ruajtur…",
+      "save": "Ruaj ndryshimet",
+      "cancel": "Anulo",
+      "backToFeed": "Kthehu te postimet",
+      "cannotEditTitle": "Nuk mund ta ndryshoni këtë postim",
+      "cannotEditText": "Vetëm autori mund ta ndryshojë një postim, dhe postimet e fshehura nga moderatorët nuk mund të ndryshohen.",
+      "needUsernameTitle": "Zgjidhni më parë një emër përdoruesi",
+      "needUsernameText": "Emri i përdoruesit është adresa juaj në bashkësi dhe shfaqet pranë postimeve tuaja.",
+      "needUsernameCta": "Zgjidhni një emër përdoruesi",
+      "restrictedTitle": "Postimi është ndalur përkohësisht për llogarinë tuaj",
+      "restrictedText": "Një administrator i ka ndalur postimet dhe komentet në llogarinë tuaj deri më {date, date, long}. Arsyen mund ta lexoni dhe ta ankimoni te Cilësimet e mbrojtjes."
+    },
+    "comments": {
+      "heading": "{count, plural, =0 {Komente} one {# koment} other {# komente}}",
+      "empty": "Ende asnjë koment. Bëhuni i pari që inkurajon.",
+      "addLabel": "Shkruani një koment",
+      "replyLabel": "Përgjigjuni {name}",
+      "submit": "Komento",
+      "reply": "Përgjigju",
+      "cancel": "Anulo",
+      "save": "Ruaj",
+      "edit": "Ndrysho komentin",
+      "editLabel": "Ndryshoni komentin tuaj",
+      "edited": "i ndryshuar",
+      "delete": "Fshi komentin",
+      "deleteTitle": "Të fshihet ky koment?",
+      "deleteText": "Komenti dhe përgjigjet e tij do të fshihen. Kjo nuk mund të zhbëhet.",
+      "report": "Raporto komentin",
+      "moreActions": "Veprime për komentin",
+      "remaining": "{count, plural, one {Mbetet # karakter} other {Mbeten # karaktere}}",
+      "moreReplies": "{count, plural, one {Shfaq edhe # përgjigje} other {Shfaq edhe # përgjigje}}",
+      "loadMore": "Shfaq më shumë komente",
+      "loading": "Duke ngarkuar…",
+      "loadError": "Nuk mund të ngarkonim më shumë komente. Ju lutemi provoni përsëri.",
+      "signIn": "<link>Hyni</link> për të marrë pjesë në bisedë.",
+      "restricted": "Komentimi është ndalur përkohësisht për llogarinë tuaj. Shihni Cilësimet e mbrojtjes për hollësi.",
+      "moderated": "Një moderator e fshehu këtë koment. Vetëm ju mund ta shihni. <link>Shihni pse</link>",
+      "formerMember": "Ish-anëtar"
+    },
+    "people": {
+      "follow": "Ndiq",
+      "following": "E ndiqni",
+      "followName": "Ndiq {name}",
+      "unfollowName": "Mos e ndiq më {name}"
+    },
+    "profile": {
+      "posts": "{count, plural, one {postim} other {postime}}",
+      "followers": "{count, plural, one {ndjekës} other {ndjekës}}",
+      "followingCount": "ndjek",
+      "followsYou": "Ju ndjek",
+      "newPost": "Postim i ri",
+      "yourPosts": "Postimet tuaja",
+      "postsBy": "Postime nga {name}",
+      "noPostsTitle": "Ende asnjë postim",
+      "noPostsText": "Kur ky anëtar të ndajë postime që mund t’i shihni, ato do të shfaqen këtu.",
+      "noOwnPostsTitle": "Ende nuk keni postuar",
+      "noOwnPostsText": "Ndani një dëshmi, një varg biblik ose një fjalë inkurajimi.",
+      "blockedTitle": "E keni bllokuar këtë anëtar",
+      "blockedText": "Nuk i shihni postimet e njëri-tjetrit dhe asnjëri nuk mund ta ndjekë ose t’i komentojë tjetrit.",
+      "followersTitle": "Njerëz që ndjekin {name}",
+      "followingTitle": "Njerëz që ndjek {name}",
+      "followersHint": "Anëtarët me profile private nuk renditen.",
+      "followingHint": "Anëtarët me profile private nuk renditen.",
+      "followersEmpty": "Asnjë ndjekës për të shfaqur.",
+      "followingEmpty": "Ende nuk ndjek askënd.",
+      "listsLabel": "Ndjekësit dhe të ndjekurit",
+      "backToProfile": "Kthehu te {name}",
+      "older": "Shfaq më shumë",
+      "removeFollower": "Hiq {name} nga ndjekësit tuaj",
+      "followerRemoved": "{name} nuk ju ndjek më."
+    },
+    "explore": {
+      "title": "Eksploro",
+      "description": "Gjeni dëshmi, vargje biblike, inkurajim, biseda dhe anëtarë për të ndjekur.",
+      "tabsLabel": "Eksploro sipas",
+      "tabs": {
+        "popular": "Më të pëlqyerat këtë javë",
+        "recent": "Më të rejat",
+        "testimonies": "Dëshmi",
+        "bible_verses": "Vargje biblike",
+        "encouragement": "Inkurajim",
+        "questions": "Biseda"
+      },
+      "tabHints": {
+        "popular": "Postime publike nga 7 ditët e fundit, të renditura sipas numrit të pëlqimeve.",
+        "recent": "Postime publike, më të rejat të parat.",
+        "testimonies": "Dëshmi publike, më të rejat të parat.",
+        "bible_verses": "Postime publike me vargje biblike, më të rejat të parat.",
+        "encouragement": "Postime publike inkurajimi, më të rejat të parat.",
+        "questions": "Pyetje dhe biseda publike, më të rejat të parat."
+      },
+      "categoryHint": "Postime publike te {category}, më të rejat të parat.",
+      "allCategories": "Shihni të gjitha kategoritë",
+      "postsHeading": "Postimet",
+      "tagsTitle": "Hashtaget e kësaj jave",
+      "tagsHint": "Më të përdorurat në postimet publike të 7 ditëve të fundit.",
+      "peopleTitle": "Anëtarë për të zbuluar",
+      "peopleHint": "Anëtarë që nuk i ndiqni ende, ata me më shumë ndjekës të parët.",
+      "emptyTitle": "Ende asgjë këtu",
+      "emptyText": "Ende nuk ka postime publike në këtë pjesë.",
+      "emptyPopular": "Asnjë postim publik nuk është pëlqyer në 7 ditët e fundit.",
+      "searchTypesLabel": "Rezultatet e kërkimit",
+      "searchTypes": {
+        "all": "Të gjitha",
+        "posts": "Postime",
+        "people": "Njerëz",
+        "tags": "Hashtage"
+      },
+      "resultsFor": "Rezultate për “{query}”",
+      "peopleResults": "Njerëz",
+      "tagResults": "Hashtage",
+      "postResults": "Postime",
+      "tagPosts": "{count, plural, one {# postim} other {# postime}}",
+      "tooShort": "Shkruani të paktën 2 karaktere për të kërkuar njerëz.",
+      "noPeople": "Nuk u gjet asnjë anëtar. Profilet private nuk shfaqen kurrë në kërkim.",
+      "noTags": "Nuk u gjet asnjë hashtag.",
+      "noPostsTitle": "Nuk u gjet asnjë postim",
+      "noPostsText": "Provoni fjalë të tjera, ose më pak fjalë."
+    },
+    "search": {
+      "label": "Kërko në bashkësi",
+      "placeholder": "Kërko njerëz, postime, #hashtage"
+    },
+    "discovery": {
+      "tagsTitle": "Hashtaget e kësaj jave",
+      "tagsHint": "Më të përdorurat në postimet publike të 7 ditëve të fundit.",
+      "posts": "{count, plural, one {# postim} other {# postime}}",
+      "peopleTitle": "Anëtarë për të zbuluar",
+      "peopleHint": "Anëtarë që nuk i ndiqni ende, ata me më shumë ndjekës të parët.",
+      "guidelinesTitle": "Udhëzimet e bashkësisë",
+      "guidelinesText": "Si e mbajmë këtë vend të sigurt dhe inkurajues."
+    },
+    "hashtag": {
+      "eyebrow": "Hashtag",
+      "documentTitle": "#{tag} · One in Christ",
+      "description": "Postime me këtë hashtag që mund t’i shihni, më të rejat të parat.",
+      "emptyTitle": "Ende nuk ka postime me këtë hashtag",
+      "emptyText": "Përdoreni në një postim për ta nisur bisedën.",
+      "invalidTitle": "Ky nuk është hashtag i vlefshëm",
+      "invalidText": "Hashtaget përdorin shkronja, numra dhe nënvija, deri në 50 karaktere."
+    },
+    "bookmarks": {
+      "title": "Të ruajturat",
+      "description": "Postimet që keni ruajtur. Vetëm ju mund t’i shihni.",
+      "emptyTitle": "Ende asgjë e ruajtur",
+      "emptyText": "Shtypni ikonën e ruajtjes te një postim për ta mbajtur këtu."
+    },
+    "notifications": {
+      "title": "Njoftimet",
+      "description": "Pëlqime, komente, përgjigje, ndjekës të rinj dhe vendime moderimi. Zgjidhni çfarë merrni te <link>cilësimet e njoftimeve</link>.",
+      "markAll": "Shëno të gjitha si të lexuara",
+      "allRead": "Të gjitha njoftimet u shënuan si të lexuara.",
+      "error": "Diçka shkoi keq. Ju lutemi provoni përsëri.",
+      "unread": "I palexuar",
+      "unreadCount": "{count, plural, =0 {Asnjë njoftim i palexuar} one {# i palexuar} other {# të palexuara}}",
+      "someone": "Dikush",
+      "generic": "Njoftim",
+      "loadMore": "Shfaq njoftime më të vjetra",
+      "emptyTitle": "Ende asnjë njoftim",
+      "emptyText": "Kur dikush t’ju ndjekë, të pëlqejë postimin tuaj ose t’ju përgjigjet, do ta shihni këtu.",
+      "reason": "Arsyeja: {reason}",
+      "types": {
+        "post_like": "{name} pëlqeu postimin tuaj",
+        "new_follower": "{name} filloi t’ju ndjekë",
+        "post_comment": "{name} komentoi postimin tuaj",
+        "comment_reply": "{name} iu përgjigj komentit tuaj",
+        "moderation_action": "Një moderator veproi mbi përmbajtjen tuaj: {action}",
+        "appeal_upheld": "Ankesa juaj u shqyrtua. Vendimi mbetet në fuqi.",
+        "appeal_reversed": "Ankesa juaj u pranua. Vendimi u ndryshua."
+      }
+    },
+    "report": {
+      "title": {
+        "post": "Raporto këtë postim",
+        "comment": "Raporto këtë koment",
+        "profile": "Raporto këtë anëtar"
+      },
+      "description": "Na tregoni çfarë nuk shkon. Një moderator do ta shqyrtojë raportimin tuaj.",
+      "reasonLabel": "Arsyeja",
+      "reasons": {
+        "harassment": {
+          "label": "Ngacmim ose bullizëm",
+          "hint": "Fyerje, frikësim ose shënjestrim i dikujt."
+        },
+        "hate": {
+          "label": "Urrejtje ose kërcënime",
+          "hint": "Kërcënime me dhunë ose urrejtje ndaj një grupi, përfshirë urrejtjen fetare."
+        },
+        "spam": {
+          "label": "Spam",
+          "hint": "Reklamim i përsëritur, mashtrues ose i padëshiruar."
+        },
+        "impersonation": {
+          "label": "Paraqitje si dikush tjetër",
+          "hint": "Dikush shtiret si person, kishë ose shërbesë tjetër."
+        },
+        "sexual": {
+          "label": "Përmbajtje seksuale ose e papërshtatshme",
+          "hint": "Përmbajtje seksuale, lakuriqësi ose shfrytëzim."
+        },
+        "misinformation": {
+          "label": "Dezinformim i rrezikshëm",
+          "hint": "Pohime të rreme që mund të shkaktojnë dëm të vërtetë, p.sh. për shëndetin ose sigurinë."
+        },
+        "scam": {
+          "label": "Mashtrim",
+          "hint": "Kërkesa për para, mbledhje fondesh të rreme ose phishing."
+        },
+        "other": {
+          "label": "Diçka tjetër",
+          "hint": "Ju lutemi përshkruajeni më poshtë."
+        }
+      },
+      "detailsLabel": "Hollësi",
+      "optional": "(opsionale)",
+      "privacy": "Anëtari nuk do të shohë kush e raportoi. Mosmarrëveshja teologjike me respekt nuk është arsye për raportim. Shihni <link>udhëzimet e bashkësisë</link>.",
+      "submit": "Dërgo raportimin",
+      "sending": "Duke dërguar…",
+      "cancel": "Anulo",
+      "close": "Mbyll",
+      "doneTitle": "Faleminderit për raportimin",
+      "doneText": "Një moderator do ta shqyrtojë. Nëse përmbajtja i shkel udhëzimet tona, do të veprojmë."
+    },
+    "safety": {
+      "menuLabel": "Më shumë mundësi për {name}",
+      "report": "Raporto",
+      "mute": "Hesht",
+      "unmute": "Hiq heshtjen",
+      "block": "Blloko",
+      "unblock": "Zhblloko",
+      "unblockName": "Zhblloko {name}",
+      "muted": "E heshtët {name}.",
+      "unmuted": "Ia hoqët heshtjen {name}.",
+      "blocked": "E bllokuat {name}.",
+      "unblocked": "E zhbllokuat {name}.",
+      "blockTitle": "Të bllokohet {name}?",
+      "blockText": "Nuk do t’i shihni postimet ose komentet e njëri-tjetrit, nuk do ta ndiqni më njëri-tjetrin dhe asnjëri nuk mund ta ndjekë, pëlqejë ose komentojë tjetrin. Personi nuk njoftohet se e keni bllokuar.",
+      "since": "Që nga {date}",
+      "blockedTitle": "Anëtarë të bllokuar",
+      "blockedHint": "Anëtarët e bllokuar nuk mund t’i shohin postimet tuaja ose të ndërveprojnë me ju, dhe ju nuk i shihni të tyret.",
+      "blockedEmpty": "Nuk keni bllokuar askënd.",
+      "mutedTitle": "Anëtarë të heshtur",
+      "mutedHint": "Postimet e anëtarëve të heshtur fshihen për ju. Ata nuk njoftohen.",
+      "mutedEmpty": "Nuk keni heshtur askënd.",
+      "decisionsTitle": "Vendimet e moderimit",
+      "decisionsHint": "Vendime për postimet, komentet ose llogarinë tuaj. Mund të kërkoni një rishqyrtim për çdo vendim. Shihni <link>udhëzimet e bashkësisë</link>.",
+      "restrictedTitle": "Postimi është ndalur përkohësisht",
+      "restrictedText": "Nuk mund të botoni postime ose komente deri më {date, date, long}. Mund të lexoni, të ndiqni dhe të ruani postime."
+    },
+    "appeals": {
+      "none": "Asnjë vendim moderimi për përmbajtjen tuaj.",
+      "reason": "Arsyeja e dhënë: {reason}",
+      "viewContent": "Shih përmbajtjen",
+      "appeal": "Kërko rishqyrtim",
+      "label": "Pse duhet të rishqyrtohet ky vendim?",
+      "hint": "Do ta shqyrtojë një moderator tjetër ose një administrator.",
+      "submit": "Dërgo ankesën",
+      "cancel": "Anulo",
+      "sent": "Ankesa juaj u dërgua. Do të merrni një njoftim kur të shqyrtohet.",
+      "status": {
+        "open": "Ankesa pret shqyrtim",
+        "upheld": "Ankesa u shqyrtua: vendimi mbetet",
+        "reversed": "Ankesa u pranua: vendimi u ndryshua"
+      }
+    },
+    "moderation": {
+      "eyebrow": "Stafi",
+      "title": "Moderimi",
+      "description": "Shqyrtoni raportimet dhe ankesat. Çdo veprim kërkon një arsye, regjistrohet dhe i shpjegohet anëtarit.",
+      "statusLabel": "Gjendja e raportimit",
+      "forbiddenTitle": "Nuk keni qasje te moderimi",
+      "forbiddenText": "Kjo faqe është vetëm për moderatorët dhe administratorët.",
+      "reportsTitle": "Raportimet",
+      "noReports": "Asnjë raportim këtu.",
+      "appealsTitle": "Ankesat",
+      "noAppeals": "Asnjë ankesë e hapur.",
+      "historyTitle": "Veprimet e fundit",
+      "noHistory": "Ende asnjë veprim.",
+      "history": {
+        "when": "Kur",
+        "action": "Veprimi",
+        "member": "Anëtari",
+        "moderator": "Moderatori",
+        "reason": "Arsyeja"
+      },
+      "targets": {
+        "post": "Postim",
+        "comment": "Koment",
+        "profile": "Profil"
+      },
+      "reportStatus": {
+        "open": "Të hapura",
+        "actioned": "Të trajtuara",
+        "dismissed": "Të hedhura poshtë"
+      },
+      "contentStatus": {
+        "published": "I botuar",
+        "pending_review": "Në pritje të shqyrtimit",
+        "hidden": "I fshehur",
+        "removed": "I hequr"
+      },
+      "reportedAt": "Raportuar më {date}",
+      "reporter": "Raportuar nga @{name}",
+      "deletedAccount": "llogari e fshirë",
+      "openReports": "{count} raportime të hapura",
+      "details": "Hollësitë nga raportuesi:",
+      "reportedMember": "Anëtari i raportuar:",
+      "contentGone": "Përmbajtja nuk ekziston më.",
+      "openImage": "Hap foton",
+      "viewInContext": "Shih në kontekst",
+      "resolution": "Shënimi i vendimit: {note}",
+      "reasonLabel": "Arsyeja e vendimit tuaj",
+      "reasonHint": "E detyrueshme për çdo veprim, përveç hedhjes poshtë. Anëtari e sheh këtë arsye.",
+      "restrictDays": "Kohëzgjatja e kufizimit",
+      "days": "{count, plural, one {# ditë} other {# ditë}}",
+      "buttons": {
+        "dismiss_report": "Hidh poshtë raportimin",
+        "hide_post": "Fshih postimin",
+        "remove_post": "Hiq postimin",
+        "restore_post": "Rikthe postimin",
+        "hide_comment": "Fshih komentin",
+        "remove_comment": "Hiq komentin",
+        "restore_comment": "Rikthe komentin",
+        "restrict_account": "Kufizo llogarinë",
+        "lift_restriction": "Hiq kufizimin"
+      },
+      "done": {
+        "dismiss_report": "Raportimi u hodh poshtë.",
+        "hide_post": "Postimi u fsheh.",
+        "remove_post": "Postimi u hoq.",
+        "restore_post": "Postimi u rikthye.",
+        "hide_comment": "Komenti u fsheh.",
+        "remove_comment": "Komenti u hoq.",
+        "restore_comment": "Komenti u rikthye.",
+        "restrict_account": "Llogaria u kufizua.",
+        "lift_restriction": "Kufizimi u hoq."
+      },
+      "actions": {
+        "dismiss_report": "Raportimi u hodh poshtë",
+        "hide_post": "Postimi u fsheh",
+        "remove_post": "Postimi u hoq",
+        "restore_post": "Postimi u rikthye",
+        "hide_comment": "Komenti u fsheh",
+        "remove_comment": "Komenti u hoq",
+        "restore_comment": "Komenti u rikthye",
+        "restrict_account": "Postimi dhe komentimi u ndalën përkohësisht",
+        "lift_restriction": "Kufizimi u hoq"
+      },
+      "appealFrom": "Ankesë nga @{name}",
+      "decidedBy": "Vendimi fillestar nga @{name}",
+      "originalReason": "Arsyeja fillestare: {reason}",
+      "noteLabel": "Shënim për anëtarin (opsional)",
+      "reverse": "Ndrysho vendimin",
+      "uphold": "Lëre vendimin në fuqi",
+      "appealReversed": "Vendimi u ndryshua. Anëtari u njoftua.",
+      "appealUpheld": "Vendimi mbeti në fuqi. Anëtari u njoftua."
+    },
+    "guidelines": {
+      "eyebrow": "Bashkësia",
+      "title": "Udhëzimet e bashkësisë",
+      "intro": "One in Christ është një vend për të inkurajuar njëri-tjetrin dhe për t’u rritur në besim. Këto udhëzime shpjegojnë çfarë mirëpresim, çfarë nuk lejohet dhe si funksionon moderimi.",
+      "welcome": {
+        "title": "Çfarë mirëpresim",
+        "text": "Dëshmi, vargje biblike, inkurajim, pyetje të sinqerta, biseda dhe mbështetje në lutje. Flisni të vërtetën në dashuri (Efesianëve 4:15).",
+        "items": [
+          "Ndani përvojat dhe fjalët tuaja, dhe përmendni autorët kur përdorni punën e të tjerëve.",
+          "Bëni pyetje, edhe të vështira, me qëllim të mirë.",
+          "Inkurajoni dhe ndërtoni të tjerët."
+        ]
+      },
+      "prohibited": {
+        "title": "Çfarë nuk lejohet",
+        "text": "Për sigurinë e të gjithëve, heqim përmbajtje dhe mund të kufizojmë llogari për:",
+        "items": [
+          "Ngacmim, bullizëm ose kërcënime ndaj kujtdo",
+          "Urrejtje ose nxitje për dhunë, përfshirë urrejtjen fetare të drejtuar",
+          "Mashtrime, mbledhje fondesh të rreme dhe phishing",
+          "Paraqitje si një person, kishë ose shërbesë tjetër",
+          "Spam dhe reklamim i përsëritur i padëshiruar",
+          "Shfrytëzim i kujtdo dhe çdo përmbajtje seksuale që përfshin të mitur",
+          "Përmbajtje seksuale ose pornografike",
+          "Dezinformim i rrezikshëm që mund të shkaktojë dëm të vërtetë"
+        ]
+      },
+      "disagreement": {
+        "title": "Mosmarrëveshja me respekt është e mirëpritur",
+        "text": "Të krishterët kanë pikëpamje të ndryshme për shumë çështje. Mosmarrëveshja teologjike me respekt nuk është abuzim dhe nuk është arsye për të raportuar dikë. Kundërshtoni idetë, jo dinjitetin e njerëzve."
+      },
+      "reporting": {
+        "title": "Raportimi",
+        "text": "Përdorni “Raporto” te çdo postim, koment ose profil. Anëtarit nuk i tregohet kush e raportoi. Moderatorët shqyrtojnë çdo raportim; raportimet e përsëritura njësoj nuk e ndryshojnë përfundimin."
+      },
+      "decisions": {
+        "title": "Vendimet e moderimit dhe ankesat",
+        "text": "Moderatorët mund të fshehin ose të heqin përmbajtje, dhe administratorët mund ta ndalin përkohësisht postimin në një llogari. Çdo vendim ka një arsye, që do ta shihni te njoftimet dhe te Cilësimet e mbrojtjes, ku mund të kërkoni rishqyrtim. Ankesat i shqyrton një moderator tjetër ose një administrator."
+      },
+      "controls": {
+        "title": "Zgjedhjet tuaja",
+        "text": "Zgjidhni kush e sheh çdo postim (të gjithë, ndjekësit ose vetëm ju), bëjeni profilin privat dhe heshtni ose bllokoni këdo. Bllokimi ndal çdo ndërveprim nga të dyja anët; heshtja i fsheh postimet e dikujt pa u vënë re."
+      },
+      "updated": "Këto udhëzime mund të përditësohen ndërsa bashkësia rritet."
+    },
+    "errors": {
+      "generic": "Diçka shkoi keq. Ju lutemi provoni përsëri.",
+      "notConfigured": "Bashkësia nuk është ende e disponueshme në këtë faqe.",
+      "signInRequired": "Ju lutemi hyni më parë.",
+      "profileRequired": "Zgjidhni më parë një emër përdoruesi te cilësimet e profilit.",
+      "rateLimited": "Po e bëni këtë shumë shpesh. Ju lutemi prisni disa minuta dhe provoni përsëri.",
+      "duplicatePost": "E keni postuar tashmë këtë së fundi.",
+      "duplicateComment": "E keni postuar tashmë këtë koment.",
+      "restricted": "Postimi dhe komentimi janë ndalur përkohësisht për llogarinë tuaj.",
+      "notFound": "Kjo përmbajtje nuk është e disponueshme.",
+      "forbidden": "Nuk keni leje ta bëni këtë.",
+      "blocked": "Nuk mund të ndërveproni me këtë anëtar.",
+      "ownContent": "Nuk mund ta bëni këtë me përmbajtjen tuaj.",
+      "replyDepth": "Mund t’u përgjigjeni vetëm komenteve kryesore.",
+      "emptyPost": "Shkruani diçka ose shtoni një foto.",
+      "postTooLong": "Ju lutemi mbajeni postimin në {max} karaktere ose më pak.",
+      "commentEmpty": "Shkruani më parë një koment.",
+      "commentTooLong": "Ju lutemi mbajeni komentin në 1.000 karaktere ose më pak.",
+      "verseRequired": "Shkruani referencën biblike, si John 3:16.",
+      "verseTooLong": "Ju lutemi mbajeni referencën në 80 karaktere ose më pak.",
+      "categoryRequired": "Zgjidhni një kategori.",
+      "visibilityInvalid": "Zgjidhni kush mund ta shohë këtë postim.",
+      "kindInvalid": "Zgjidhni çfarë doni të ndani.",
+      "tooManyImages": "Mund të shtoni deri në 4 foto.",
+      "imageTooLarge": "Kjo foto është shumë e madhe edhe pas ndryshimit të madhësisë. Ju lutemi zgjidhni një më të vogël.",
+      "imageType": "Ju lutemi zgjidhni foto JPEG, PNG ose WebP.",
+      "uploadFailed": "Fotot nuk mund të ngarkoheshin. Postimi nuk u botua. Ju lutemi provoni përsëri.",
+      "altTooLong": "Ju lutemi mbajini përshkrimet e fotove në 300 karaktere ose më pak.",
+      "reasonRequired": "Ju lutemi zgjidhni një arsye.",
+      "detailsTooLong": "Ju lutemi mbajeni tekstin në 1.000 karaktere ose më pak.",
+      "appealEmpty": "Ju lutemi shpjegoni pse duhet të rishqyrtohet vendimi.",
+      "appealTooLong": "Ju lutemi mbajeni ankesën në 1.000 karaktere ose më pak.",
+      "alreadyReported": "E keni raportuar tashmë këtë. Një moderator do ta shqyrtojë.",
+      "alreadyAppealed": "E keni ankimuar tashmë këtë vendim.",
+      "independentReview": "Ankesat për vendimet tuaja duhet t’i shqyrtojë një moderator tjetër."
+    }
+  },
+  "BibleBooks": {
+    "psalm": "Psalmi",
+    "names": {
+      "GEN": "Zanafilla",
+      "EXO": "Eksodi",
+      "LEV": "Levitiku",
+      "NUM": "Numrat",
+      "DEU": "Ligji i Përtërirë",
+      "JOS": "Jozueu",
+      "JDG": "Gjyqtarët",
+      "RUT": "Ruthi",
+      "1SA": "1 Samuelit",
+      "2SA": "2 Samuelit",
+      "1KI": "1 Mbretërve",
+      "2KI": "2 Mbretërve",
+      "1CH": "1 Kronikave",
+      "2CH": "2 Kronikave",
+      "EZR": "Ezra",
+      "NEH": "Nehemia",
+      "EST": "Estera",
+      "JOB": "Jobi",
+      "PSA": "Psalmet",
+      "PRO": "Fjalët e Urta",
+      "ECC": "Predikuesi",
+      "SNG": "Kantiku i Kantikëve",
+      "ISA": "Isaia",
+      "JER": "Jeremia",
+      "LAM": "Vajtimet",
+      "EZK": "Ezekieli",
+      "DAN": "Danieli",
+      "HOS": "Osea",
+      "JOL": "Joeli",
+      "AMO": "Amosi",
+      "OBA": "Abdia",
+      "JON": "Jona",
+      "MIC": "Mikea",
+      "NAM": "Nahumi",
+      "HAB": "Habakuku",
+      "ZEP": "Sofonia",
+      "HAG": "Hagai",
+      "ZEC": "Zakaria",
+      "MAL": "Malakia",
+      "MAT": "Mateu",
+      "MRK": "Marku",
+      "LUK": "Luka",
+      "JHN": "Gjoni",
+      "ACT": "Veprat e Apostujve",
+      "ROM": "Romakëve",
+      "1CO": "1 Korintasve",
+      "2CO": "2 Korintasve",
+      "GAL": "Galatasve",
+      "EPH": "Efesianëve",
+      "PHP": "Filipianëve",
+      "COL": "Kolosianëve",
+      "1TH": "1 Thesalonikasve",
+      "2TH": "2 Thesalonikasve",
+      "1TI": "1 Timoteut",
+      "2TI": "2 Timoteut",
+      "TIT": "Titi",
+      "PHM": "Filemonit",
+      "HEB": "Hebrenjve",
+      "JAS": "Jakobi",
+      "1PE": "1 Pjetrit",
+      "2PE": "2 Pjetrit",
+      "1JN": "1 Gjonit",
+      "2JN": "2 Gjonit",
+      "3JN": "3 Gjonit",
+      "JUD": "Juda",
+      "REV": "Zbulesa"
+    }
+  },
+  "BibleReader": {
+    "nav": {
+      "label": "Pjesët e Biblës",
+      "home": "Kreu i Biblës",
+      "oldTestament": "Dhiata e Vjetër",
+      "newTestament": "Dhiata e Re",
+      "books": "Të gjithë librat",
+      "collections": "Përmbledhje",
+      "search": "Kërkoni në Bibël",
+      "bookmarks": "Të ruajturat",
+      "highlights": "Theksimet",
+      "notes": "Shënimet e mia",
+      "history": "Historiku i leximit",
+      "progress": "Ecuria e leximit",
+      "translations": "Përkthimet"
+    },
+    "bar": {
+      "label": "Kontrollet e leximit",
+      "previous": "Kapitulli i mëparshëm: {reference}",
+      "next": "Kapitulli tjetër: {reference}",
+      "previousShort": "I mëparshmi",
+      "nextShort": "Tjetri",
+      "choose": "{reference}. Zgjidhni një pjesë tjetër",
+      "translation": "Përkthimi i Biblës",
+      "settings": "Cilësimet e leximit",
+      "home": "Kreu i Biblës",
+      "planned": "{language} (ende jo në dispozicion)"
+    },
+    "picker": {
+      "title": "Shkoni te një pjesë",
+      "description": "Zgjidhni librin, kapitullin dhe, nëse doni, vargun.",
+      "book": "Libri",
+      "chapter": "Kapitulli",
+      "verse": "Vargu",
+      "anyVerse": "Fillimi i kapitullit",
+      "oldTestament": "Dhiata e Vjetër",
+      "newTestament": "Dhiata e Re",
+      "go": "Hap pjesën"
+    },
+    "settings": {
+      "fontSize": "Madhësia e tekstit",
+      "smaller": "Tekst më i vogël",
+      "larger": "Tekst më i madh",
+      "lineSpacing": "Hapësira mes rreshtave",
+      "spacings": {
+        "tight": "E ngushtë",
+        "normal": "E rehatshme",
+        "wide": "E gjerë"
+      },
+      "width": "Gjerësia e leximit",
+      "widths": {
+        "narrow": "E ngushtë",
+        "normal": "Mesatare",
+        "wide": "E gjerë"
+      },
+      "theme": "Pamja",
+      "themes": {
+        "light": "E çelët",
+        "sepia": "Sepia",
+        "dark": "E errët"
+      },
+      "savedAccount": "U ruajt në llogarinë tuaj.",
+      "savedDevice": "U ruajt në këtë pajisje."
+    },
+    "verse": {
+      "label": "Vargu {verse}",
+      "highlighted": "theksuar me {color}",
+      "bookmarked": "i ruajtur",
+      "hasNote": "ka një shënim"
+    },
+    "colors": {
+      "yellow": "të verdhë",
+      "green": "të gjelbër",
+      "blue": "blu",
+      "pink": "rozë",
+      "purple": "vjollcë"
+    },
+    "menu": {
+      "label": "Veprime për {reference}",
+      "highlight": "Thekso",
+      "highlightColor": "Thekso me {color}",
+      "removeHighlight": "Hiq theksimin",
+      "bookmark": "Ruaj vargun",
+      "bookmarked": "I ruajtur",
+      "note": "Shto shënim",
+      "copyReference": "Kopjo referencën",
+      "copyText": "Kopjo vargun",
+      "share": "Ndaj",
+      "post": "Posto në bashkësi",
+      "close": "Mbyll",
+      "signIn": "<link>Hyni</link> për të theksuar, ruajtur vargje dhe shkruar shënime private."
+    },
+    "messages": {
+      "highlighted": "U theksua.",
+      "highlightRemoved": "Theksimi u hoq.",
+      "bookmarked": "Vargu u ruajt.",
+      "bookmarkRemoved": "Vargu u hoq nga të ruajturat.",
+      "copiedReference": "Referenca u kopjua.",
+      "copiedText": "Vargu u kopjua.",
+      "copiedLink": "Vargu dhe lidhja u kopjuan.",
+      "copyFailed": "Shfletuesi juaj nuk e lejoi kopjimin.",
+      "noteSaved": "Shënimi u ruajt.",
+      "noteDeleted": "Shënimi u fshi.",
+      "markedRead": "Kapitulli u shënua si i lexuar.",
+      "markedCompleted": "Kapitulli u shënua si i përfunduar.",
+      "progressUndone": "Shënimi i ecurisë u hoq.",
+      "loadFailed": "Theksimet dhe shënimet tuaja nuk mund të ngarkoheshin. Mund të lexoni ende; provoni përsëri më vonë."
+    },
+    "notes": {
+      "title": "Shënimet tuaja për këtë kapitull",
+      "private": "Vetëm ju mund t’i shihni.",
+      "addChapter": "Shto shënim për kapitullin",
+      "wholeChapter": "Gjithë kapitulli",
+      "newTitle": "Shënim i ri për {reference}",
+      "editTitle": "Ndrysho shënimin për {reference}",
+      "description": "Private: vetëm ju mund t’i lexoni shënimet tuaja.",
+      "titleLabel": "Titulli",
+      "optional": "(opsionale)",
+      "contentLabel": "Shënimi",
+      "save": "Ruaj shënimin",
+      "saving": "Duke ruajtur…",
+      "edit": "Ndrysho",
+      "delete": "Fshi",
+      "deleteTitle": "Të fshihet ky shënim?",
+      "deleteText": "Kjo nuk mund të zhbëhet.",
+      "updated": "Përditësuar"
+    },
+    "progress": {
+      "title": "E përfunduat këtë kapitull?",
+      "hint": "Hapja e një kapitulli nuk numërohet kurrë si lexim. Shënojeni vetë kur ta keni lexuar.",
+      "markRead": "Shëno si të lexuar",
+      "markCompleted": "Shëno si të përfunduar",
+      "read": "I lexuar",
+      "completed": "I përfunduar",
+      "undo": "Zhbëj",
+      "completedHint": "Përdorni “i përfunduar” kur ta keni mbaruar studimin e një kapitulli.",
+      "guest": "<link>Krijoni një llogari falas</link> për të ruajtur theksimet, shënimet dhe vendin tuaj në Bibël."
+    },
+    "omitted": "{count, plural, one {Vargu {verses} nuk është} other {Vargjet {verses} nuk janë}} në tekstin kryesor të këtij përkthimi. Botuesi {count, plural, one {e jep} other {i jep}} vetëm në një shënim në fund të faqes.",
+    "aboutTranslation": "Rreth këtij përkthimi",
+    "lists": {
+      "open": "Hap pjesën",
+      "remove": "Hiq",
+      "label": "Etiketa",
+      "addLabel": "Shto etiketë",
+      "editLabel": "Ndrysho etiketën",
+      "saveLabel": "Ruaj",
+      "cancel": "Anulo",
+      "changeColor": "Ndrysho ngjyrën në {color}",
+      "textUnavailable": "Teksti nuk është i disponueshëm tani.",
+      "removeBookmark": "Hiq vargun e ruajtur {reference}",
+      "removeHighlight": "Hiq theksimin te {reference}",
+      "removeHistory": "Hiq {reference} nga historiku",
+      "clear": "Pastro historikun",
+      "clearTitle": "Të pastrohet historiku i leximit?",
+      "clearText": "Kjo heq listën e kapitujve që keni hapur. Kapitujt që keni shënuar si të lexuar ose të përfunduar mbeten të shënuar.",
+      "opened": "Hapur"
+    },
+    "daily": {
+      "bookmark": "Ruaj",
+      "bookmarked": "I ruajtur",
+      "share": "Ndaj",
+      "post": "Posto",
+      "open": "Lexoni gjithë kapitullin",
+      "copy": "Kopjo"
+    },
+    "errors": {
+      "notConfigured": "Llogaritë nuk janë ende të disponueshme në këtë faqe.",
+      "signInRequired": "Ju lutemi hyni për ta ruajtur këtë.",
+      "invalidReference": "Kjo pjesë nuk ekziston.",
+      "invalidInput": "Diçka në këtë kërkesë nuk ishte e vlefshme.",
+      "noteRequired": "Shkruani diçka para se ta ruani.",
+      "noteTooLong": "Shënimet mund të kenë deri në 10.000 karaktere.",
+      "titleTooLong": "Titujt mund të kenë deri në 120 karaktere.",
+      "labelTooLong": "Etiketat mund të kenë deri në 80 karaktere.",
+      "notFound": "Ky element nuk ekziston më.",
+      "rateLimited": "Shumë ndryshime njëherësh. Prisni një minutë dhe provoni përsëri.",
+      "generic": "Nuk mund të ruhej. Ju lutemi provoni përsëri."
+    },
+    "suggestions": {
+      "label": "Pjesë të sugjeruara",
+      "passage": "Shko te pjesa",
+      "chapters": "{count, plural, one {# kapitull} other {# kapituj}}"
+    },
+    "library": {
+      "continue": "Vazhdoni leximin",
+      "continueAt": "Së fundi hapët {reference} në këtë pajisje.",
+      "recent": "Hapur së fundi",
+      "clear": "Pastro",
+      "onDevice": "Ruhet vetëm në këtë pajisje.",
+      "favorites": "Librat e preferuar",
+      "favoritesEmpty": "Hapni një libër dhe zgjidhni “I preferuar” për ta mbajtur këtu.",
+      "favorite": "I preferuar"
+    },
+    "failure": {
+      "title": "Kjo faqe nuk mund të ngarkohej",
+      "text": "Diçka shkoi keq nga ana jonë. Ju lutemi provoni përsëri pas pak.",
+      "retry": "Provo përsëri",
+      "home": "Kreu i Biblës"
+    }
+  },
+  "Bible": {
+    "home": {
+      "eyebrow": "Bibla",
+      "title": "Mirë se vini te Fjala e Perëndisë",
+      "description": "Lexoni dhe kërkoni në të gjithë Biblën, falas dhe pa llogari. Për momentin teksti i Biblës është vetëm në anglisht.",
+      "continue": "Vazhdoni leximin",
+      "continueAt": "Së fundi hapët {reference} në {translation}.",
+      "startTitle": "Filloni leximin",
+      "startText": "Jeni të rinj me Biblën? Ungjilli i Gjonit është një vend i mirë për të takuar Jezusin.",
+      "startCta": "Lexoni Gjoni 1",
+      "oldTestament": "39 libra, nga Zanafilla te Malakia",
+      "newTestament": "27 libra, nga Mateu te Zbulesa",
+      "recent": "Hapur së fundi",
+      "yourStudy": "Studimi juaj biblik",
+      "counts": {
+        "bookmarks": "{count, plural, =0 {Ende asnjë} one {# varg} other {# vargje}}",
+        "highlights": "{count, plural, =0 {Ende asnjë} one {# varg} other {# vargje}}",
+        "notes": "{count, plural, =0 {Ende asnjë} one {# shënim} other {# shënime}}",
+        "progress": "{count, plural, =0 {Ende asnjë kapitull i shënuar} one {# kapitull i shënuar} other {# kapituj të shënuar}}",
+        "history": "{count, plural, =0 {Ende asgjë e hapur} one {# kapitull i hapur} other {# kapituj të hapur}}"
+      },
+      "guestTitle": "Ruani vendin dhe shënimet tuaja",
+      "guestText": "Me një llogari falas mund të theksoni, të ruani vargje, të shkruani shënime private dhe të vazhdoni aty ku e latë. Për të lexuar nuk duhet kurrë llogari.",
+      "guestRegister": "Krijo një llogari",
+      "guestLogin": "Hyr",
+      "translation": "Përkthimi",
+      "translationHint": "Përdoret kur hapni një libër nga këto faqe.",
+      "aboutTranslations": "Rreth përkthimeve"
+    },
+    "daily": {
+      "title": "Vargu i ditës",
+      "unavailable": "Vargu i sotëm nuk është i disponueshëm tani.",
+      "unavailableCta": "Hapni Biblën"
+    },
+    "books": {
+      "allTitle": "Të gjithë librat",
+      "allDescription": "Të 66 librat e kanunit protestant, në rendin e zakonshëm.",
+      "oldTitle": "Dhiata e Vjetër",
+      "oldDescription": "39 libra, nga krijimi te profetët.",
+      "newTitle": "Dhiata e Re",
+      "newDescription": "27 libra, nga jeta e Jezusit te Zbulesa.",
+      "chapters": "{count, plural, one {# kapitull} other {# kapituj}}",
+      "groups": {
+        "law": "Ligji",
+        "history": "Histori",
+        "wisdom": "Poezi dhe urtësi",
+        "majorProphets": "Profetët e mëdhenj",
+        "minorProphets": "Profetët e vegjël",
+        "gospels": "Ungjijtë",
+        "acts": "Kisha e hershme",
+        "letters": "Letrat",
+        "prophecy": "Profeci"
+      },
+      "chooseChapter": "Zgjidhni një kapitull",
+      "chapterLabel": "{book}, kapitulli {chapter}",
+      "previousBook": "Libri i mëparshëm",
+      "nextBook": "Libri tjetër"
+    },
+    "passage": {
+      "metaTitle": "{reference} ({abbreviation})",
+      "metaDescription": "Lexoni {reference} në {translation}.",
+      "bookMetaTitle": "{book} ({abbreviation})",
+      "bookMetaDescription": "Zgjidhni një kapitull nga {book} për ta lexuar në {translation}.",
+      "unavailableTitle": "Ky përkthim nuk është i disponueshëm",
+      "unavailableText": "Shfaqim vetëm përkthime që kemi të drejtë t’i botojmë. Këtë pjesë mund ta lexoni në {translation}.",
+      "unavailableCta": "Lexoni {reference} në {abbreviation}"
+    },
+    "search": {
+      "title": "Kërkoni në Bibël",
+      "description": "Gjeni një referencë, ose çdo varg që përmban fjalët tuaja. Kërkoni me fjalë angleze, sepse teksti i Biblës është në anglisht.",
+      "label": "Referencë, fjalë ose frazë",
+      "placeholder": "John 3:16, Psalm 23, hope…",
+      "submit": "Kërko",
+      "scopeLabel": "Kërko në",
+      "scopes": {
+        "all": "Gjithë Bibla",
+        "old": "Dhiata e Vjetër",
+        "new": "Dhiata e Re"
+      },
+      "tipsTitle": "Këshilla për kërkimin",
+      "tips": {
+        "reference": "Shkruani një referencë, si John 3:16 ose Psalm 23, për të shkuar drejt te ajo.",
+        "words": "Shkruani një ose më shumë fjalë angleze për të gjetur vargjet që i përmbajnë të gjitha. “Love” gjen edhe “loved”.",
+        "phrase": "Përdorni thonjëza për një frazë të saktë, si “the Lord is my shepherd”."
+      },
+      "tryLabel": "Provoni",
+      "suggestions": [
+        "John 3:16",
+        "Romans 8:1",
+        "Psalm 23",
+        "Love",
+        "Faith",
+        "Hope",
+        "Forgiveness"
+      ],
+      "tooShort": "Shkruani të paktën dy shkronja.",
+      "passage": "Pjesa",
+      "book": "Libri",
+      "results": "{total, plural, one {# varg që përmban} other {# vargje që përmbajnë}} {query}",
+      "inTranslation": "{translation}. Rezultatet janë përputhje të sakta fjalësh sipas rendit të Biblës.",
+      "noneTitle": "Nuk u gjet asnjë varg",
+      "noneText": "Asgjë në {translation} nuk i përmban të gjitha këto fjalë. Kontrolloni drejtshkrimin ose provoni më pak fjalë.",
+      "pageTitle": "{query}: kërkim",
+      "snippetsUnavailable": "Licenca e këtij përkthimi nuk lejon tekst në rezultatet e kërkimit."
+    },
+    "translations": {
+      "title": "Përkthimet",
+      "description": "Cilat përkthime të Biblës mund të lexoni këtu dhe me çfarë kushtesh.",
+      "language": "Gjuha",
+      "owner": "E drejta e autorit",
+      "ownerNone": "Asnjë: domen publik",
+      "license": "Licenca",
+      "attribution": "Shënimi i burimit",
+      "regions": "Në dispozicion në",
+      "worldwide": "Mbarë bota",
+      "source": "Burimi",
+      "read": "Lexoni {abbreviation}",
+      "moreTitle": "Pse jo më shumë përkthime?",
+      "moreText": "Shumica e përkthimeve moderne mbrohen nga e drejta e autorit. Shtojmë një të tillë vetëm pasi botuesi të ketë dhënë leje ose pasi të kemi kontrolluar se licenca e lejon. Gjuha e kësaj faqeje dhe përkthimi që lexoni janë zgjedhje të veçanta.",
+      "planned": "Shpresojmë të shtojmë më pas Bibla në {languages}, sapo të kemi leje për të botuar një të tillë."
+    },
+    "lists": {
+      "filterBook": "Libri",
+      "allBooks": "Të gjithë librat",
+      "filterColor": "Ngjyra",
+      "allColors": "Të gjitha ngjyrat",
+      "apply": "Shfaq",
+      "failedTitle": "Kjo nuk mund të ngarkohej",
+      "failedText": "Ju lutemi provoni përsëri pas pak.",
+      "emptyFilterTitle": "Asgjë këtu",
+      "emptyFilterText": "Asgjë e ruajtur nuk përputhet me këtë filtër.",
+      "browse": "Hapni Biblën"
+    },
+    "bookmarks": {
+      "title": "Të ruajturat",
+      "description": "Vargjet që keni ruajtur. Vetëm ju mund t’i shihni.",
+      "emptyTitle": "Ende asnjë varg i ruajtur",
+      "emptyText": "Gjatë leximit, zgjidhni një varg dhe shtypni Ruaj vargun."
+    },
+    "highlights": {
+      "title": "Theksimet",
+      "description": "Vargjet që keni theksuar me ngjyrë. Vetëm ju mund t’i shihni.",
+      "emptyTitle": "Ende asnjë theksim",
+      "emptyText": "Gjatë leximit, zgjidhni një varg dhe një ngjyrë."
+    },
+    "notes": {
+      "title": "Shënimet e mia",
+      "description": "Shënimet tuaja private. Ato nuk ndahen e as botohen kurrë.",
+      "searchLabel": "Kërkoni në shënimet tuaja",
+      "emptyTitle": "Ende asnjë shënim",
+      "emptyText": "Gjatë leximit, zgjidhni një varg dhe shtypni Shto shënim, ose shtoni një për të gjithë kapitullin."
+    },
+    "history": {
+      "title": "Historiku i leximit",
+      "description": "Kapitujt që keni hapur, më të rinjtë të parët. Vetëm ju mund ta shihni.",
+      "emptyTitle": "Ende asgjë e hapur",
+      "emptyText": "Kapitujt që hapni kur keni hyrë në llogari shfaqen këtu."
+    },
+    "progress": {
+      "title": "Ecuria e leximit",
+      "description": "Një pasqyrë private e kapitujve që keni shënuar. Hapja e një kapitulli nuk numërohet si lexim.",
+      "opened": "Hapur",
+      "read": "Lexuar",
+      "completed": "Përfunduar",
+      "lastRead": "Hapur së fundi",
+      "never": "Ende jo",
+      "booksStarted": "Libra të nisur",
+      "marked": "{marked} nga {total} kapituj të shënuar",
+      "ofBible": "Kapituj të Biblës të shënuar si të lexuar ose të përfunduar",
+      "byBook": "Librat që keni nisur",
+      "emptyTitle": "Ende asnjë libër i nisur",
+      "emptyText": "Hapni një kapitull dhe shënojeni kur ta keni lexuar.",
+      "viewChapters": "Kapitujt e librit {book}",
+      "legend": "Shpjegim",
+      "notOpened": "I pahapur",
+      "close": "Mbyll"
+    },
+    "pagination": {
+      "label": "Faqet",
+      "previous": "E mëparshme",
+      "next": "Tjetra",
+      "status": "Faqja {page} nga {pages}",
+      "page": "Faqja {page}"
+    },
+    "popular": {
+      "books": "Libra të njohur",
+      "featured": "Pjesë të zgjedhura",
+      "passages": "Pjesë të njohura",
+      "reference": "{reference} ({abbreviation})",
+      "items": {
+        "creation": "Krijimi",
+        "tenCommandments": "Dhjetë Urdhërimet",
+        "shepherd": "Zoti është bariu im",
+        "sermon": "Predikimi në Mal",
+        "lordsPrayer": "Ati ynë",
+        "birth": "Lindja e Jezusit",
+        "prodigal": "Biri plangprishës",
+        "love": "Çfarë është dashuria",
+        "fruit": "Fryti i Frymës"
+      }
+    },
+    "collections": {
+      "title": "Përmbledhje vargjesh",
+      "description": "Disa vargje për një temë, për t’u lexuar ngadalë.",
+      "themes": "Tema",
+      "count": "{count, plural, one {# pjesë} other {# pjesë}}",
+      "items": {
+        "hope": "Shpresa",
+        "peace": "Paqja",
+        "forgiveness": "Falja",
+        "courage": "Guximi",
+        "love": "Dashuria e Perëndisë",
+        "prayer": "Lutja"
+      }
+    }
+  },
+  "Reading": {
+    "tools": {
+      "label": "Mjetet e leximit",
+      "smaller": "Tekst më i vogël",
+      "larger": "Tekst më i madh",
+      "sizeStatus": "Madhësia e tekstit {percent}%",
+      "save": "Ruaj",
+      "notes": "Shënime",
+      "share": "Ndaj",
+      "savedStatus": "U ruajt në këtë pajisje",
+      "removed": "U hoq nga të ruajturat",
+      "notStored": "Ruhet derisa ta mbyllni faqen. Shfletuesi juaj nuk po ruan të dhëna.",
+      "copied": "Lidhja u kopjua",
+      "copiedText": "U kopjua",
+      "failed": "Nuk funksionoi. Ju lutemi provoni përsëri."
+    },
+    "notes": {
+      "title": "Shënimet e mia",
+      "about": "Vetëm ju mund ta shihni këtë shënim. Ai ruhet në këtë shfletues në këtë pajisje, jo në llogarinë tuaj, dhe humbet nëse i fshini të dhënat e shfletuesit.",
+      "label": "Shënimi juaj",
+      "placeholder": "Çfarë ju bëri përshtypje?",
+      "save": "Ruaj shënimin",
+      "delete": "Fshi shënimin",
+      "saved": "U ruajt në këtë pajisje.",
+      "deleted": "Shënimi u fshi.",
+      "notStored": "Shfletuesi juaj nuk po ruan të dhëna, prandaj shënimi do të humbasë kur ta mbyllni faqen."
+    },
+    "saved": {
+      "title": "Ruajtur për më vonë",
+      "onDevice": "Ruhet vetëm në këtë pajisje, jo në llogarinë tuaj.",
+      "devotional": "Përkushtim",
+      "article": "Artikull",
+      "remove": "Hiq {title}"
+    }
+  },
+  "Content": {
+    "readingTime": "{minutes} min lexim",
+    "featuredLabel": "I zgjedhur",
+    "read": {
+      "devotional": "Lexo përkushtimin",
+      "article": "Lexo artikullin"
+    },
+    "copyPassage": "Kopjo pjesën",
+    "copyReferences": "Kopjo të gjitha referencat",
+    "passageUnavailable": "Teksti i kësaj pjese nuk mund të shfaqet tani.",
+    "sample": {
+      "badge": "Shembull",
+      "pieceTitle": "Përmbajtje shembull",
+      "pieceText": "Ky tekst u shkrua për të treguar si funksionon botimi në One in Christ. Ai nuk është shqyrtuar nga redaktor, pastor ose teolog, dhe autori i tij është i trilluar. Pjesët biblike citohen nga përkthimi i shënuar pranë tyre.",
+      "listTitle": "Këta janë shembuj",
+      "listText": "Gjithçka e shënuar “Shembull” u shkrua për të treguar si funksionon kjo pjesë. Nuk ka kaluar shqyrtim redaktues ose teologjik, dhe autorët janë të trilluar.",
+      "authorTitle": "Ky autor është i trilluar",
+      "authorText": "Emri dhe jetëshkrimi u shpikën për të treguar si funksionojnë faqet e autorëve. Ato nuk përshkruajnë një person të vërtetë."
+    },
+    "devotionals": {
+      "name": "Përkushtime",
+      "eyebrow": "Përkushtime",
+      "title": "Një çast qetësie me Perëndinë",
+      "description": "Reflektime të shkurtra mbi Shkrimin, me një pyetje për ta mbajtur me vete dhe një lutje në fund. Shumica zgjasin më pak se pesë minuta.",
+      "today": "Përkushtimi i sotëm",
+      "todayText": "Një për çdo ditë. Të gjithë këtu lexojnë të njëjtin.",
+      "todayNone": "Ende nuk ka përkushtim për sot.",
+      "featured": "Përkushtim i zgjedhur",
+      "latest": "Botuar së fundi",
+      "categoriesText": "Gjeni një përkushtim për aty ku jeni sot.",
+      "browse": "Të gjitha përkushtimet",
+      "all": "Shihni të gjitha përkushtimet",
+      "recommended": "Lexime të rekomanduara",
+      "recommendedText": "Artikuj për të shkuar më thellë, kur keni pak më shumë kohë.",
+      "related": "Përkushtime të ngjashme",
+      "relatedOther": "Artikuj për t’u lexuar më pas",
+      "categoryTitle": "Përkushtime: {category}",
+      "count": "{count, plural, one {# përkushtim} other {# përkushtime}}"
+    },
+    "articles": {
+      "name": "Artikuj",
+      "eyebrow": "Artikuj",
+      "title": "Mendoni thellë. Ndiqni me besnikëri.",
+      "description": "Lexime më të gjata për Biblën, për atë që besojnë të krishterët dhe si jetohet, me lidhje për çdo pjesë që ta kontrolloni vetë.",
+      "featured": "Artikull i zgjedhur",
+      "latest": "Artikujt më të fundit",
+      "categoriesText": "Shfletoni sipas temës.",
+      "browse": "Të gjithë artikujt",
+      "all": "Shihni të gjithë artikujt",
+      "recommended": "Diçka më e shkurtër",
+      "recommendedText": "Përkushtime që lexohen brenda pak minutash.",
+      "related": "Artikuj të ngjashëm",
+      "relatedOther": "Përkushtime me tema të ngjashme",
+      "categoryTitle": "Artikuj: {category}",
+      "count": "{count, plural, one {# artikull} other {# artikuj}}"
+    },
+    "popular": {
+      "title": "Të njohura",
+      "text": "Një vend i mirë për të filluar. Për momentin kjo listë zgjidhet me dorë, sepse nuk matim çfarë lexojnë njerëzit."
+    },
+    "categories": {
+      "title": "Kategori",
+      "all": "Të gjitha kategoritë",
+      "emptyTitle": "Ende asgjë këtu",
+      "emptyText": "Për momentin nuk ka asgjë në këtë kategori. Provoni një tjetër, ose shihni gjithçka."
+    },
+    "sections": {
+      "scripture": "Pjesa biblike",
+      "reflection": "Reflektim",
+      "application": "Në jetën e përditshme",
+      "questions": "Pyetje për reflektim",
+      "prayer": "Një lutje mbyllëse",
+      "references": "Shkrimi në këtë tekst",
+      "referencesText": "Hapni një pjesë për ta lexuar në kapitullin e saj.",
+      "relatedPassages": "Pjesë të tjera për t’u lexuar",
+      "contents": "Në këtë artikull"
+    },
+    "author": {
+      "eyebrow": "Autori",
+      "listTitle": "Autorë",
+      "interests": "Shkruan për",
+      "devotionals": "Përkushtime",
+      "articles": "Artikuj",
+      "more": "Më shumë nga {name}",
+      "noDevotionals": "{name} nuk ka botuar ende përkushtime.",
+      "noArticles": "{name} nuk ka botuar ende artikuj."
+    },
+    "search": {
+      "title": "Kërko",
+      "description": "Kërkoni në të gjitha përkushtimet, artikujt dhe autorët.",
+      "submit": "Kërko",
+      "label": {
+        "all": "Kërko përkushtime dhe artikuj",
+        "devotional": "Kërko përkushtime",
+        "article": "Kërko artikuj"
+      },
+      "typeLabel": "Lloji",
+      "types": {
+        "all": "Gjithçka",
+        "devotional": "Përkushtime",
+        "article": "Artikuj"
+      },
+      "results": "{total, plural, =0 {Asnjë rezultat} one {# rezultat} other {# rezultate}} për “{query}”",
+      "everything": "{total, plural, one {# tekst} other {# tekste}} për të lexuar",
+      "noneTitle": "Asgjë nuk përputhet me kërkimin",
+      "noneText": "Provoni më pak fjalë ose fjalë të tjera, ose hiqni një filtër. Po kërkoni një varg? <bible>Kërkoni në Bibël</bible>."
+    }
+  },
+  "PlanProgress": {
+    "actions": {
+      "start": "Fillo leximin",
+      "continue": "Vazhdo me ditën {day}",
+      "finished": "Plani u përfundua",
+      "save": "Ruaj për më vonë",
+      "saved": "I ruajtur"
+    },
+    "menu": {
+      "label": "Mundësi për {title}",
+      "cancel": "Anulo",
+      "restart": {
+        "action": "Fillo nga e para",
+        "title": "Ta filloni këtë plan nga e para?",
+        "text": "Të gjitha ditët e përfunduara të “{title}” do të fshihen dhe do të filloni nga dita 1. Reflektimet tuaja mbeten."
+      },
+      "remove": {
+        "action": "Hiq planin",
+        "title": "Të hiqet ky plan?",
+        "text": "“{title}” dhe ditët e tij të përfunduara do të hiqen nga planet tuaja në këtë pajisje. Reflektimet tuaja mbeten."
+      }
+    },
+    "figures": {
+      "completed": "Ditë të përfunduara",
+      "remaining": "Ditë të mbetura",
+      "current": "Dita aktuale",
+      "streak": "Ditë radhazi"
+    },
+    "calendar": {
+      "previous": "Muaji i mëparshëm",
+      "next": "Muaji tjetër",
+      "caption": "{month}: lexuat {count, plural, =0 {asnjë ditë} one {# ditë} other {# ditë}}",
+      "read": "{count, plural, one {# lexim i përfunduar} other {# lexime të përfunduara}}",
+      "summary": "{count, plural, =0 {Asnjë lexim i përfunduar këtë muaj.} one {Keni lexuar # ditë këtë muaj.} other {Keni lexuar # ditë këtë muaj.}}"
+    },
+    "card": {
+      "title": "Ecuria juaj",
+      "started": "Filluar më {date}",
+      "percent": "{percent, number}%",
+      "notStarted": "Filloni planin për të mbajtur shënim ditët që keni lexuar. Lexoni me ritmin tuaj: një ditë e humbur nuk është problem, thjesht vazhdoni aty ku ishit.",
+      "onDevice": "Ecuria juaj ruhet vetëm në këtë pajisje, jo në llogarinë tuaj. Ajo humbet nëse i fshini të dhënat e shfletuesit."
+    },
+    "schedule": {
+      "day": "Dita",
+      "done": "e përfunduar",
+      "next": "Tjetra",
+      "minutes": "{minutes} min",
+      "part": "Ditët {from} deri {to}",
+      "partDone": "{done} nga {total} të lexuara"
+    },
+    "daily": {
+      "dayOf": "Dita {day} nga {total}",
+      "progress": "Ecuria në plan",
+      "textSize": "Madhësia e tekstit",
+      "ready": "E mbaruat leximin?",
+      "readyText": "Shënojeni këtë ditë si të përfunduar kur ta keni lexuar. Nuk ka nxitim.",
+      "complete": "Shëno si të përfunduar",
+      "completed": "Dita {day} u përfundua",
+      "completedText": "{completed} nga {total} ditë të përfunduara. Kthehuni nesër, ose vazhdoni të lexoni nëse doni.",
+      "completedAll": "Të gjitha {total} ditët u përfunduan.",
+      "goTo": "Shko te dita {day}",
+      "undo": "Shëno si të papërfunduar",
+      "notStored": "Shfletuesi juaj nuk po ruan të dhëna, prandaj ecuria do të humbasë kur ta mbyllni faqen."
+    },
+    "reflection": {
+      "title": "Reflektimi im",
+      "about": "Vetëm ju mund ta shihni. Ruhet në këtë shfletues në këtë pajisje, jo në llogarinë tuaj.",
+      "label": "Reflektimi juaj për këtë lexim",
+      "placeholder": "Çfarë ju bëri përshtypje? Për çfarë do të donit të luteni?",
+      "save": "Ruaj reflektimin",
+      "delete": "Fshi",
+      "saved": "U ruajt në këtë pajisje.",
+      "deleted": "Reflektimi u fshi.",
+      "notStored": "Shfletuesi juaj nuk po ruan të dhëna, prandaj ky tekst do të humbasë kur ta mbyllni faqen."
+    },
+    "completion": {
+      "title": "E keni lexuar të gjithën",
+      "text": "Arritët në fund të këtij plani. Falënderojeni Perëndinë për atë që keni lexuar dhe mos u nxitoni para se të filloni diçka të re.",
+      "facts": {
+        "days": "Ditë të përfunduara",
+        "finishedOn": "Përfunduar më",
+        "startedOn": "Filluar më",
+        "dates": "Datat kur lexuat",
+        "coverage": "Lexuar nga"
+      },
+      "share": "Ndaj këtë plan",
+      "shareNote": "Ndahet vetëm plani, jo ecuria ose reflektimet tuaja.",
+      "shareText": "Sapo përfundova këtë plan leximi të Biblës: {title}",
+      "copied": "Lidhja e planit u kopjua.",
+      "failed": "Nuk funksionoi. Ju lutemi provoni përsëri.",
+      "next": "Kur të jeni gati për më shumë",
+      "nextText": "Plane të tjera që mund t’ju pëlqejnë."
+    },
+    "dashboard": {
+      "yours": "Planet tuaja të leximit",
+      "open": "Të gjitha planet dhe kujtesat e mia",
+      "noneActive": "Për momentin nuk po ndiqni asnjë plan.",
+      "active": "Plane aktive",
+      "activeEmptyTitle": "Asnjë plan aktiv",
+      "activeEmptyText": "Filloni një plan leximi dhe ai do të shfaqet këtu, me ditën ku keni arritur.",
+      "find": "Gjeni një plan leximi",
+      "currentDay": "Dita {day} nga {total}",
+      "progressOf": "Ecuria në {title}",
+      "doneAndLeft": "{completed, plural, one {# ditë e përfunduar} other {# ditë të përfunduara}}, edhe {remaining}",
+      "figures": "Leximi juaj në shifra",
+      "figuresNote": "Këto shifra janë vetëm për ju. E rëndësishme nuk është sa ditë lexoni, por kë takoni kur lexoni.",
+      "figure": {
+        "readings": "Lexime të përfunduara",
+        "dates": "Ditë me lexim",
+        "streak": "Ditë radhazi",
+        "plans": "Plane të përfunduara"
+      },
+      "calendar": "Kalendari",
+      "history": "Historiku i leximit",
+      "historyEmpty": "Leximet që përfundoni do të renditen këtu.",
+      "historyEntry": "{title}, dita {day}",
+      "historyAll": "Shfaq të gjitha {count}",
+      "completed": "Plane të përfunduara",
+      "completedEmpty": "Planet që përfundoni do të renditen këtu.",
+      "completedOn": "Përfunduar më {date}",
+      "saved": "Plane të ruajtura",
+      "savedEmpty": "Ruani një plan për ta gjetur këtu më vonë.",
+      "unsave": "Hiq {title} nga planet e ruajtura",
+      "days": "{count, plural, one {# ditë} other {# ditë}}"
+    },
+    "reminders": {
+      "title": "Kujtesa për leximin",
+      "noticeTitle": "Kujtesat nuk dërgohen ende",
+      "noticeText": "Mund t’i zgjidhni cilësimet tani dhe ato ruhen në këtë pajisje. One in Christ nuk mund të dërgojë ende kujtesa. Deri atëherë, një alarm në telefon funksionon mirë.",
+      "enabled": "Më kujto të lexoj",
+      "enabledHint": "Hyn në fuqi kur kujtesat të jenë të disponueshme.",
+      "when": "Kur të më kujtohet",
+      "time": "Ora e parapëlqyer e leximit",
+      "timeZone": "Zona kohore",
+      "deviceZone": "Njësoj si kjo pajisje ({zone})",
+      "deviceZoneUnknown": "Njësoj si kjo pajisje",
+      "frequency": "Sa shpesh",
+      "frequencies": {
+        "daily": "Çdo ditë",
+        "weekdays": "Nga e hëna në të premte",
+        "custom": "Ditë të zgjedhura"
+      },
+      "days": "Ditët e javës",
+      "noDays": "Zgjidhni të paktën një ditë.",
+      "save": "Ruaj cilësimet",
+      "saved": "Cilësimet u ruajtën në këtë pajisje.",
+      "notStored": "Shfletuesi juaj nuk po ruan të dhëna, prandaj këto cilësime do të humbasin kur ta mbyllni faqen."
+    }
+  },
+  "Plans": {
+    "name": "Plane leximi të Biblës",
+    "hero": {
+      "eyebrow": "Plane leximi të Biblës",
+      "title": "Bibla, pak çdo ditë",
+      "description": "Një plan leximi ju tregon çfarë të lexoni sot, kështu që ju mbetet vetëm të filloni. Zgjidhni një javë me Jezusin, një muaj në Psalmet ose një vit përmes gjithë Biblës.",
+      "browse": "Shihni të gjitha planet",
+      "mine": "Planet e mia të leximit"
+    },
+    "intro": {
+      "title": "Si funksionon një plan leximi",
+      "text": "Nuk ju duhet llogari dhe nuk mund të mbeteni prapa. Plani ju pret.",
+      "steps": {
+        "choose": {
+          "title": "Zgjidhni një plan",
+          "text": "Shihni sa zgjat dhe sa ka për të lexuar çdo ditë. Nëse jeni të rinj me Biblën, filloni me një plan të shkurtër."
+        },
+        "read": {
+          "title": "Lexoni pjesën e sotme",
+          "text": "Çdo ditë hapet në lexuesin e Biblës. Pastaj ka pyetje për të menduar dhe vend për mendimet tuaja."
+        },
+        "continue": {
+          "title": "Vazhdoni aty ku ishit",
+          "text": "Shënoni ditët që keni lexuar. Nëse humbni një ditë, thjesht vazhdoni prej andej. Ecuria juaj qëndron në pajisjen tuaj."
+        }
+      }
+    },
+    "sections": {
+      "featured": {
+        "title": "Plane të zgjedhura",
+        "text": "Vende të mira për të filluar."
+      },
+      "browse": {
+        "title": "Gjeni një plan",
+        "text": "Të gjitha planet, ose vetëm ato të një lloji."
+      },
+      "popular": {
+        "title": "Plane të njohura",
+        "text": "Të zgjedhura nga redaktorët. Ne nuk numërojmë çfarë lexojnë vizitorët."
+      },
+      "kinds": {
+        "title": "Plane për çdo lexues",
+        "text": "Sipas përvojës, pjesës së Biblës dhe temës."
+      }
+    },
+    "shelves": {
+      "beginner": {
+        "title": "Për fillestarët",
+        "text": "Lexime të qarta për të nisur.",
+        "more": "Të gjitha planet për fillestarë"
+      },
+      "short": {
+        "title": "Lexime të shkurtra të përditshme",
+        "text": "Tri javë ose më pak, me pak minuta në ditë.",
+        "more": "Të gjitha planet"
+      },
+      "old": {
+        "title": "Dhiata e Vjetër",
+        "text": "Bibla që lexonte Jezusi.",
+        "more": "Të gjitha planet e Dhiatës së Vjetër"
+      },
+      "new": {
+        "title": "Dhiata e Re",
+        "text": "Jezusi dhe kishat e para.",
+        "more": "Të gjitha planet e Dhiatës së Re"
+      },
+      "complete": {
+        "title": "E gjithë Bibla",
+        "text": "Nga faqja e parë deri te e fundit.",
+        "more": "Të gjitha planet për gjithë Biblën"
+      },
+      "topical": {
+        "title": "Sipas temës",
+        "text": "Besimi, lutja, falja, shpresa dhe stinët e vitit.",
+        "more": "Të gjitha planet"
+      },
+      "recent": {
+        "title": "Shtuar së fundi",
+        "text": "Planet më të reja.",
+        "more": "Të gjitha planet"
+      }
+    },
+    "categories": {
+      "label": "Kategoritë e planeve",
+      "all": "Të gjitha planet"
+    },
+    "search": {
+      "label": "Kërko plane leximi",
+      "submit": "Kërko",
+      "results": "{total, plural, =0 {Asnjë plan} one {# plan} other {# plane}} për “{query}”",
+      "count": "{total, plural, one {# plan} other {# plane}}",
+      "clear": "Pastro kërkimin",
+      "noneTitle": "Nuk u gjet asnjë plan",
+      "noneText": "Provoni një fjalë tjetër, si emrin e një libri të Biblës, ose shihni të gjitha planet."
+    },
+    "experience": {
+      "sequential": "Nga fillimi në fund",
+      "chronological": "Sipas rendit të ngjarjeve",
+      "thematic": "Sipas temës",
+      "gospel": "Me Jezusin në Ungjij",
+      "book": "Libër pas libri",
+      "family": "Për familjet",
+      "short": "Lexime të shkurtra të përditshme"
+    },
+    "coverage": {
+      "bible": "E gjithë Bibla",
+      "old": "E gjithë Dhiata e Vjetër",
+      "new": "E gjithë Dhiata e Re",
+      "count": "{count, plural, one {# libër} other {# libra}} të Biblës"
+    },
+    "facts": {
+      "duration": "{count, plural, one {# ditë} other {# ditë}}",
+      "readings": "{count, plural, one {# lexim ditor} other {# lexime ditore}}",
+      "minutes": "Rreth {minutes} min në ditë",
+      "difficulty": {
+        "easy": "I lehtë",
+        "moderate": "Mesatar",
+        "challenging": "Sfidues"
+      }
+    },
+    "details": {
+      "about": "Rreth këtij plani",
+      "audience": "Për kë është",
+      "learn": "Çfarë do të mësoni",
+      "objectives": "Çfarë do të bëni",
+      "how": "Si të lexoni",
+      "books": "{count, plural, one {Libri} other {Librat}} e Biblës në këtë plan",
+      "schedule": "Programi i leximit",
+      "scheduleText": "Mund të hapni çdo ditë, në çdo rend. Kohët e leximit janë të përafërta.",
+      "more": "Plane të tjera që mund t’ju pëlqejnë"
+    },
+    "daily": {
+      "day": "Dita {day}",
+      "minutes": "Rreth {minutes} {minutes, plural, one {minutë} other {minuta}} lexim",
+      "passages": "Leximi i sotëm",
+      "open": "Hap në lexuesin e Biblës",
+      "questions": "Për të menduar",
+      "navigation": "Ditët e këtij plani",
+      "previous": "E mëparshme: dita {day}",
+      "next": "Tjetra: dita {day}",
+      "schedule": "Shihni gjithë programin",
+      "metaTitle": "Dita {day}: {plan}",
+      "metaDescription": "Dita {day} e planit të leximit të Biblës {plan}: {passages}."
+    },
+    "mine": {
+      "eyebrow": "Plane leximi të Biblës",
+      "title": "Planet e mia të leximit",
+      "description": "Ku jeni në planet tuaja, çfarë keni lexuar dhe çfarë keni ruajtur. E gjithë kjo mbahet vetëm në këtë pajisje, jo në llogarinë tuaj.",
+      "all": "Të gjitha planet e leximit"
+    },
+    "sample": {
+      "planTitle": "Ky është një plan demonstrues",
+      "planText": "Pjesët janë kontrolluar me tekstin e Biblës, por asnjë redaktor, pastor ose teolog nuk e ka shqyrtuar ende programin, rendin e leximeve ose pyetjet.",
+      "listTitle": "Këto janë plane demonstruese",
+      "listText": "Planet e shënuara “Shembull” tregojnë si funksionon kjo pjesë. Pjesët e tyre janë kontrolluar me tekstin e Biblës, por programet dhe pyetjet nuk kanë kaluar shqyrtim redaktues."
+    },
+    "groups": {
+      "title": "Të lexojmë së bashku",
+      "text": "Një ditë, familjet, miqtë dhe kishat do të mund ta ndjekin një plan së bashku këtu. Kjo është e planifikuar dhe ende jo në dispozicion.",
+      "items": {
+        "plan": {
+          "title": "Plane të përbashkëta",
+          "description": "Zgjidhni një plan për gjithë grupin."
+        },
+        "schedule": {
+          "title": "Një program i përbashkët",
+          "description": "Bini dakord për datën e fillimit dhe ditët kur lexoni."
+        },
+        "progress": {
+          "title": "Ecuria e grupit",
+          "description": "Shihni ku është grupi, vetëm si shumë e përgjithshme."
+        },
+        "members": {
+          "title": "Anëtarët e grupit",
+          "description": "Ftoni njerëz dhe vendosni vetë nëse e shohin ecurinë tuaj."
+        },
+        "reflections": {
+          "title": "Reflektime të përbashkëta",
+          "description": "Ndani me grupin një mendim për leximin e ditës."
+        },
+        "statistics": {
+          "title": "Përfunduar së bashku",
+          "description": "Shihni çfarë keni lexuar si grup, pa renditje."
+        }
+      }
     }
   }
 }

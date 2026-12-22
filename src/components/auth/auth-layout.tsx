@@ -1,7 +1,8 @@
 import { Check } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { LogoMark } from "@/components/brand/logo-mark";
 import { Container } from "@/components/shared/container";
+import { quotedTranslation } from "@/lib/scripture-quotes";
 import { AuthCard } from "./auth-card";
 
 /**
@@ -21,6 +22,7 @@ export function AuthLayout({
 }) {
   const t = useTranslations("Auth.shell");
   const tVerse = useTranslations("Scripture.matthew11_28");
+  const locale = useLocale();
   const points = t.raw("points") as string[];
 
   return (
@@ -46,7 +48,7 @@ export function AuthLayout({
             </ul>
           </div>
           <figure className="relative mt-auto border-t border-white/10 pt-8">
-            <blockquote className="font-serif text-lg leading-8 text-white/90 italic">{tVerse("text")}</blockquote>
+            <blockquote lang={quotedTranslation[locale].language} className="font-serif text-lg leading-8 text-white/90 italic">{tVerse("text")}</blockquote>
             <figcaption className="mt-3 font-heading text-sm font-semibold text-gold">{tVerse("reference")}</figcaption>
           </figure>
         </aside>

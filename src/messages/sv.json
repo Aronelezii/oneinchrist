@@ -1,4 +1,1350 @@
 {
+  "Metadata": {
+    "siteName": "One in Christ",
+    "titleTemplate": "%s · One in Christ",
+    "defaultTitle": "One in Christ – Ett evangelium. En gemenskap. Ett uppdrag.",
+    "defaultDescription": "One in Christ är en världsvid kristen gemenskap som vill hjälpa människor att upptäcka evangeliet, växa genom Guds ord, möta andra troende och dela hoppet i Jesus Kristus.",
+    "ogImageAlt": "One in Christ – Ett evangelium. En gemenskap. Ett uppdrag.",
+    "pages": {
+      "home": {
+        "title": "One in Christ – Upptäck Jesus. Väx i tron. Dela hans kärlek.",
+        "description": "En världsvid kristen gemenskap som hjälper människor att upptäcka evangeliet, växa genom Guds ord, möta andra troende och dela hoppet i Jesus Kristus."
+      },
+      "discoverJesus": {
+        "title": "Upptäck vem Jesus är",
+        "description": "En tydlig och välkomnande introduktion till Jesus Kristus, evangeliet och vad det innebär att följa honom – för alla som har frågor om tro."
+      },
+      "about": {
+        "title": "Om oss",
+        "description": "Vad One in Christ är, varför det finns, vilka det är till för och hur det vilar på Bibeln och kristen gemenskap."
+      },
+      "mission": {
+        "title": "Vårt uppdrag",
+        "description": "One in Christ finns till för evangelisation, lärjungaskap, kristen gemenskap och tjänst – för att göra evangeliet tillgängligt över kulturer och generationer."
+      },
+      "statementOfFaith": {
+        "title": "Trosbekännelse",
+        "description": "Den kristna tro som formar One in Christ: Bibeln, treenigheten, Jesus Kristus, frälsning av nåd genom tro, kyrkan och Kristi återkomst."
+      },
+      "contact": {
+        "title": "Kontakt",
+        "description": "Kontakta One in Christ om allmänna frågor, samarbeten med församlingar och organisationer eller teknisk hjälp."
+      },
+      "privacy": {
+        "title": "Integritetspolicy",
+        "description": "Hur One in Christ hanterar personuppgifter. Utkast i väntan på juridisk granskning."
+      },
+      "terms": {
+        "title": "Användarvillkor",
+        "description": "Villkoren för att använda One in Christ. Utkast i väntan på juridisk granskning."
+      },
+      "notFound": {
+        "title": "Sidan hittades inte",
+        "description": "Sidan du söker kunde inte hittas."
+      },
+      "community": {
+        "title": "Gemenskap",
+        "description": "Gemenskapen i One in Christ: kristna vittnesbörd, bibelverser, uppmuntran och samtal. Dela, följ andra troende och väx tillsammans i Kristus."
+      },
+      "bible": {
+        "title": "Bibeln",
+        "description": "Läs och sök i hela Bibeln gratis på nätet i den engelska översättningen World English Bible, med en vers för varje dag."
+      },
+      "grow": {
+        "title": "Väx i tron",
+        "description": "Andakter, artiklar och bibelläsningsplaner att använda nu, och de bibelstudier, lärjungavägar och kurser som One in Christ planerar."
+      },
+      "churches": {
+        "title": "Församlingar och organisationer",
+        "description": "Det planerade nätverket där församlingar, kristna organisationer och missionärer kan berätta om sitt arbete och möta troende över hela världen."
+      },
+      "login": {
+        "title": "Logga in",
+        "description": "Logga in på ditt konto på One in Christ."
+      },
+      "register": {
+        "title": "Skapa ett konto",
+        "description": "Skapa ett gratis konto på One in Christ."
+      },
+      "verifyEmail": {
+        "title": "Bekräfta din e-postadress",
+        "description": "Bekräfta e-postadressen för ditt konto på One in Christ."
+      },
+      "forgotPassword": {
+        "title": "Glömt lösenordet",
+        "description": "Be om en länk för att återställa ditt lösenord."
+      },
+      "resetPassword": {
+        "title": "Välj ett nytt lösenord",
+        "description": "Ange ett nytt lösenord för ditt konto på One in Christ."
+      },
+      "onboarding": {
+        "title": "Välkommen",
+        "description": "Kom i gång med ditt konto på One in Christ."
+      },
+      "dashboard": {
+        "title": "Översikt",
+        "description": "Din översikt på One in Christ."
+      },
+      "profile": {
+        "title": "Min profil",
+        "description": "Din profil på One in Christ."
+      },
+      "settings": {
+        "title": "Inställningar",
+        "description": "Hantera ditt konto på One in Christ."
+      },
+      "settingsProfile": {
+        "title": "Profilinställningar",
+        "description": "Redigera din profil på One in Christ."
+      },
+      "settingsPrivacy": {
+        "title": "Integritetsinställningar",
+        "description": "Välj vem som kan se din profil på One in Christ."
+      },
+      "settingsLanguage": {
+        "title": "Språkinställningar",
+        "description": "Välj vilket språk du föredrar."
+      },
+      "settingsNotifications": {
+        "title": "Aviseringsinställningar",
+        "description": "Välj hur One in Christ får kontakta dig."
+      },
+      "settingsSecurity": {
+        "title": "Säkerhetsinställningar",
+        "description": "Byt lösenord och hantera sessioner."
+      },
+      "settingsAccount": {
+        "title": "Kontoinställningar",
+        "description": "Dina personuppgifter och kontouppgifter."
+      },
+      "memberProfile": {
+        "title": "Medlemsprofil",
+        "description": "En medlem i One in Christ."
+      },
+      "settingsSafety": {
+        "title": "Trygghetsinställningar",
+        "description": "Hantera blockerade och tystade medlemmar och modereringsbeslut."
+      },
+      "feed": {
+        "title": "Senaste inläggen",
+        "description": "De nyaste inläggen i gemenskapen One in Christ."
+      },
+      "following": {
+        "title": "Följer",
+        "description": "Inlägg från personer du följer."
+      },
+      "create": {
+        "title": "Skapa ett inlägg",
+        "description": "Dela ett vittnesbörd, en bibelvers eller en uppmuntran."
+      },
+      "explore": {
+        "title": "Utforska gemenskapen",
+        "description": "Hitta vittnesbörd, bibelverser, uppmuntran, samtal och medlemmar att följa."
+      },
+      "bookmarks": {
+        "title": "Bokmärken",
+        "description": "Inlägg du har sparat."
+      },
+      "notifications": {
+        "title": "Aviseringar",
+        "description": "Dina aviseringar på One in Christ."
+      },
+      "moderation": {
+        "title": "Moderering",
+        "description": "Granska anmälningar och överklaganden."
+      },
+      "post": {
+        "title": "Inlägg",
+        "description": "Ett inlägg i gemenskapen One in Christ."
+      },
+      "editPost": {
+        "title": "Redigera inlägg",
+        "description": "Redigera ditt inlägg."
+      },
+      "hashtag": {
+        "title": "Hashtagg",
+        "description": "Inlägg med en hashtagg i gemenskapen One in Christ."
+      },
+      "followers": {
+        "title": "Följare",
+        "description": "Medlemmar som följer den här medlemmen."
+      },
+      "followingList": {
+        "title": "Följer",
+        "description": "Medlemmar som den här medlemmen följer."
+      },
+      "search": {
+        "title": "Sök",
+        "description": "Sök i gemenskapen One in Christ."
+      },
+      "guidelines": {
+        "title": "Riktlinjer för gemenskapen",
+        "description": "Vad vi välkomnar, vad som inte är tillåtet och hur moderering och överklaganden fungerar i One in Christ."
+      },
+      "bibleBooks": {
+        "title": "Bibelns alla böcker",
+        "description": "Bibelns alla 66 böcker, med varje kapitel."
+      },
+      "bibleOldTestament": {
+        "title": "Gamla testamentet",
+        "description": "Läs Gamla testamentets 39 böcker, från Första Moseboken till Malaki."
+      },
+      "bibleNewTestament": {
+        "title": "Nya testamentet",
+        "description": "Läs Nya testamentets 27 böcker, från Matteus till Uppenbarelseboken."
+      },
+      "bibleSearch": {
+        "title": "Sök i Bibeln",
+        "description": "Sök i Bibeln efter bibelställe, ord eller fras."
+      },
+      "bibleTranslations": {
+        "title": "Bibelöversättningar",
+        "description": "De bibelöversättningar som finns på One in Christ, med licenser och källor."
+      },
+      "bibleBookmarks": {
+        "title": "Bokmärken i Bibeln",
+        "description": "Verser du har bokmärkt."
+      },
+      "bibleHighlights": {
+        "title": "Markeringar i Bibeln",
+        "description": "Verser du har markerat."
+      },
+      "bibleNotes": {
+        "title": "Mina bibelanteckningar",
+        "description": "Dina privata bibelanteckningar."
+      },
+      "bibleHistory": {
+        "title": "Läshistorik för Bibeln",
+        "description": "Kapitel du har öppnat."
+      },
+      "bibleProgress": {
+        "title": "Framsteg i bibelläsningen",
+        "description": "Kapitel du har markerat som lästa eller slutförda."
+      },
+      "bibleCollections": {
+        "title": "Samlingar av bibelord",
+        "description": "Bibelverser om hopp, frid, förlåtelse, mod, kärlek och bön."
+      },
+      "devotionals": {
+        "title": "Andakter",
+        "description": "Korta kristna andakter med en bibeltext, en reflektion, frågor och en bön."
+      },
+      "articles": {
+        "title": "Artiklar",
+        "description": "Kristna artiklar om Bibeln, teologi, kyrkohistoria, bön och att följa Jesus i vardagen."
+      },
+      "readingPlans": {
+        "title": "Bibelläsningsplaner",
+        "description": "Bibelläsningsplaner med en text för varje dag: Nya testamentet på 90 dagar, hela Bibeln på ett år, Psaltaren, evangelierna och mer."
+      },
+      "myReadingPlans": {
+        "title": "Mina läsplaner",
+        "description": "Dina bibelläsningsplaner, framsteg och påminnelser på den här enheten."
+      }
+    }
+  },
+  "Common": {
+    "skipToContent": "Hoppa till huvudinnehållet",
+    "tagline": "Ett evangelium. En gemenskap. Ett uppdrag.",
+    "comingSoon": "Kommer snart",
+    "inDevelopment": "Under utveckling",
+    "draft": "Utkast",
+    "learnMore": "Läs mer",
+    "readMore": "Läs mer",
+    "backToTop": "Till toppen",
+    "scriptureAttribution": "Bibelcitaten på den här sidan är hämtade ur 1917 års svenska bibelöversättning, som är fri från upphovsrätt.",
+    "translationAbbr": "1917",
+    "photoBy": "Foto: {name} / Unsplash",
+    "planned": "Planerat",
+    "plannedFeature": "Planerad funktion",
+    "englishOnly": "Själva texterna finns tills vidare bara på engelska."
+  },
+  "Navigation": {
+    "mainLabel": "Huvudmeny",
+    "home": "Hem",
+    "discoverJesus": "Upptäck Jesus",
+    "community": "Gemenskap",
+    "bible": "Bibeln",
+    "grow": "Väx",
+    "about": "Om oss",
+    "aboutMenu": {
+      "trigger": "Om oss",
+      "about": "Om One in Christ",
+      "aboutDescription": "Vilka vi är och varför vi finns",
+      "mission": "Vårt uppdrag",
+      "missionDescription": "Evangelisation, lärjungaskap, gemenskap, tjänst",
+      "statementOfFaith": "Trosbekännelse",
+      "statementOfFaithDescription": "Vad vi tror",
+      "contact": "Kontakt",
+      "contactDescription": "Frågor och samarbeten"
+    },
+    "openMenu": "Öppna menyn",
+    "closeMenu": "Stäng menyn",
+    "menuTitle": "Meny",
+    "homeLink": "One in Christ – startsida",
+    "churches": "Församlingar",
+    "cta": "Upptäck Jesus",
+    "login": "Logga in",
+    "register": "Skapa konto",
+    "accountSection": "Ditt konto",
+    "accountMenu": {
+      "label": "Kontomeny",
+      "signedInAs": "Inloggad som",
+      "dashboard": "Översikt",
+      "profile": "Min profil",
+      "notifications": "Aviseringar",
+      "settings": "Inställningar",
+      "logout": "Logga ut"
+    },
+    "growMenu": {
+      "grow": "Väx i tron",
+      "growDescription": "Stöd för varje steg i tron",
+      "readingPlans": "Läsplaner",
+      "readingPlansDescription": "Bibeln, lite varje dag",
+      "devotionals": "Andakter",
+      "devotionalsDescription": "Korta reflektioner över Bibeln",
+      "articles": "Artiklar",
+      "articlesDescription": "Längre läsning om Bibeln och tron"
+    }
+  },
+  "LanguageSwitcher": {
+    "label": "Språk",
+    "change": "Byt språk. Nuvarande språk: {language}",
+    "available": "Tillgängliga nu",
+    "planned": "Kommer snart",
+    "note": "Fler språk förbereds med noggranna och fullständiga översättningar."
+  },
+  "Footer": {
+    "mission": "Vi hjälper människor att upptäcka Jesus Kristus, växa i sin relation med Gud, möta andra troende och dela evangeliet med världen.",
+    "explore": "Utforska",
+    "organization": "Organisation",
+    "legal": "Juridiskt",
+    "privacy": "Integritetspolicy",
+    "terms": "Användarvillkor",
+    "social": "Följ oss",
+    "socialNote": "Våra officiella kanaler i sociala medier meddelas här. Var försiktig med konton som säger sig företräda One in Christ innan dess.",
+    "copyright": "© {year} One in Christ. Alla rättigheter förbehållna.",
+    "photoCredits": "Fotografer",
+    "builtWith": "Offentlig förhandsversion",
+    "login": "Logga in",
+    "register": "Skapa ett konto"
+  },
+  "Images": {
+    "hero": "Fyra vänner skrattar tillsammans utomhus i varmt kvällsljus",
+    "prayerBible": "Händer knäppta i bön över en öppen bibel",
+    "mission": "En grupp människor står tillsammans med armarna om varandra",
+    "discover": "Tre personer sitter på en klippkant och samtalar med utsikt över dimma",
+    "bibleCoffee": "En öppen bibel bredvid en kopp kaffe på ett solbelyst träbord",
+    "bibleHand": "En hand vänder blad i en bibel",
+    "community": "Vänner pratar och ler tillsammans runt ett kafébord",
+    "share": "Fyra vänner skrattar och gör high five över en kopp kaffe",
+    "churches": "En blandad skara människor samlade inomhus",
+    "cross": "Siluetten av ett kors mot en orange kvällshimmel",
+    "group": "En grupp unga vuxna sitter tillsammans på en bänk utomhus",
+    "study": "Människor samlade runt ett träbord med biblar och anteckningsböcker",
+    "serve": "Fyra kvinnor står tätt tillsammans med böjda huvuden",
+    "bibleDesk": "En öppen bibel bredvid en mobiltelefon, en anteckningsbok och en penna på ett skrivbord",
+    "journal": "En person skriver i en anteckningsbok vid ett bord",
+    "churchBuilding": "En liten blåvit träkyrka nedanför berg",
+    "worship": "En grupp människor står tillsammans med lyfta händer i lovsång",
+    "filming": "En person filmar en kör med en mobiltelefon",
+    "reader": "En man läser och antecknar vid ett bord"
+  },
+  "Scripture": {
+    "john3_16": {
+      "reference": "Johannes 3:16",
+      "text": "Ty så älskade Gud världen, att han utgav sin enfödde Son, på det att var och en som tror på honom skall icke förgås, utan hava evigt liv."
+    },
+    "romans3_23": {
+      "reference": "Romarbrevet 3:23",
+      "text": "Alla hava ju syndat och äro i saknad av härligheten från Gud."
+    },
+    "romans6_23": {
+      "reference": "Romarbrevet 6:23",
+      "text": "Ty den lön som synden giver är döden, men den gåva som Gud av nåd giver är evigt liv, i Kristus Jesus, vår Herre."
+    },
+    "romans5_8": {
+      "reference": "Romarbrevet 5:8",
+      "text": "Men Gud bevisar sin kärlek till oss däri att Kristus dog för oss, medan vi ännu voro syndare."
+    },
+    "ephesians2_8_9": {
+      "reference": "Efesierbrevet 2:8–9",
+      "text": "Ty av nåden ären I frälsta genom tro – och det icke av eder själva, Guds gåva är det – icke av gärningar, för att ingen skall berömma sig."
+    },
+    "john14_6": {
+      "reference": "Johannes 14:6",
+      "text": "Jesus svarade honom: ”Jag är vägen och sanningen och livet; ingen kommer till Fadern utom genom mig.”"
+    },
+    "matthew11_28": {
+      "reference": "Matteus 11:28",
+      "text": "Kommen till mig, I alla som arbeten och ären betungade, så skall jag giva eder ro."
+    },
+    "corinthians15_3_4": {
+      "reference": "1 Korinthierbrevet 15:3–4",
+      "text": "Jag meddelade eder ju såsom ett huvudstycke vad jag själv hade undfått: att Kristus dog för våra synder, enligt skrifterna, och att han blev begraven, och att han har uppstått på tredje dagen, enligt skrifterna."
+    },
+    "romans10_9": {
+      "reference": "Romarbrevet 10:9",
+      "text": "Ty om du med din mun bekänner Jesus vara Herre och i ditt hjärta tror att Gud har uppväckt honom från de döda, då bliver du frälst."
+    },
+    "galatians3_28": {
+      "reference": "Galaterbrevet 3:28",
+      "text": "Här är icke jude eller grek, här är icke träl eller fri, här är icke man och kvinna: alla ären I ett i Kristus Jesus."
+    },
+    "psalm119_105": {
+      "reference": "Psaltaren 119:105",
+      "text": "Ditt ord är mina fötters lykta och ett ljus på min stig."
+    },
+    "hebrews10_24_25": {
+      "reference": "Hebreerbrevet 10:24–25",
+      "text": "Och låtom oss akta på varandra för att uppliva varandra till kärlek och goda gärningar; låtom oss icke övergiva vår församlingsgemenskap, såsom somliga hava för sed, utan må vi förmana varandra – detta så mycket mer som I sen huru ”dagen” nalkas."
+    },
+    "luke19_10": {
+      "reference": "Lukas 19:10",
+      "text": "Ty Människosonen har kommit för att uppsöka och frälsa det som var förlorat."
+    },
+    "john1_9": {
+      "reference": "1 Johannes 1:9",
+      "text": "Om vi bekänna våra synder, så är han trofast och rättfärdig, så att han förlåter oss våra synder och renar oss från all orättfärdighet."
+    },
+    "corinthians5_17": {
+      "reference": "2 Korinthierbrevet 5:17",
+      "text": "Alltså, om någon är i Kristus, så är han en ny skapelse. Det gamla är förgånget; se, något nytt har kommit!"
+    }
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "En världsvid kristen gemenskap",
+      "title": "Upptäck Jesus. Väx i tron. Dela hans kärlek.",
+      "description": "One in Christ är en världsvid kristen gemenskap som vill hjälpa människor att upptäcka evangeliet, växa genom Guds ord, möta andra troende och dela hoppet i Jesus Kristus.",
+      "primaryCta": "Upptäck Jesus",
+      "secondaryCta": "Se vårt uppdrag",
+      "pillarsLabel": "Mötas · Växa · Nå ut · Tjäna",
+      "scriptureLabel": "Ur Guds ord"
+    },
+    "mission": {
+      "eyebrow": "Vårt uppdrag",
+      "title": "Mer än en plattform. Ett uppdrag.",
+      "lead": "One in Christ finns av ett enda skäl: att fler ska lära känna Jesus Kristus och följa honom tillsammans.",
+      "body": "Vi bygger ett hem på nätet där evangeliet är tydligt och tillgängligt, där tron kan växa genom regelbunden läsning av Guds ord och där kristna från alla kulturer, språk och generationer kan hitta varandra. Tekniken är verktyget. Uppdraget är människor.",
+      "points": {
+        "access": {
+          "title": "Göra evangeliet tillgängligt",
+          "description": "Tydliga och ärliga svar för alla som undrar vem Jesus är – inga förkunskaper krävs."
+        },
+        "grow": {
+          "title": "Hjälpa människor att växa i tron",
+          "description": "Material med Bibeln i centrum för varje steg, från de första frågorna till ett livslångt lärjungaskap."
+        },
+        "connect": {
+          "title": "Föra samman troende överallt",
+          "description": "Gemenskap över gränser, kulturer, språk och generationer."
+        }
+      },
+      "cta": "Läs om vårt uppdrag"
+    },
+    "pillars": {
+      "eyebrow": "Fyra grundpelare",
+      "title": "Byggt kring hur tron faktiskt levs.",
+      "description": "Allt som One in Christ erbjuder växer fram ur fyra enkla åtaganden.",
+      "connect": {
+        "name": "Mötas",
+        "title": "En plats att höra hemma.",
+        "description": "Kristen gemenskap, meningsfulla samtal och uppmuntran från människor som delar din tro."
+      },
+      "grow": {
+        "name": "Växa",
+        "title": "En plats att växa i Guds ord.",
+        "description": "Bibelläsning, andakter, studier och lärjungavägar som hjälper tron att slå rot."
+      },
+      "reach": {
+        "name": "Nå ut",
+        "title": "En plats att dela evangeliet.",
+        "description": "Vittnesbörd, material för evangelisation och enkla sätt att dela de goda nyheterna om Jesus."
+      },
+      "serve": {
+        "name": "Tjäna",
+        "title": "En plats att göra skillnad.",
+        "description": "Kontakt med församlingar, organisationer, mission och möjligheter att engagera sig ideellt."
+      }
+    },
+    "discover": {
+      "eyebrow": "Upptäck Jesus",
+      "title": "Alla börjar någonstans.",
+      "description": "Oavsett om du utforskar kristen tro, har frågor eller bara är nyfiken på vem Jesus är, är du välkommen här.",
+      "note": "Du behöver ingen erfarenhet av kyrkan eller Bibeln. Börja med den fråga som är viktigast för dig.",
+      "questions": {
+        "who": {
+          "question": "Vem är Jesus?",
+          "answer": "En verklig person i historien – och, tror kristna, Gud som kommit oss nära."
+        },
+        "why": {
+          "question": "Varför kom Jesus?",
+          "answer": "För att föra människor tillbaka till Gud och visa hur hans kärlek ser ut."
+        },
+        "gospel": {
+          "question": "Vad är evangeliet?",
+          "answer": "De goda nyheterna om vad Gud har gjort för oss genom Jesus."
+        },
+        "salvation": {
+          "question": "Vad betyder frälsning?",
+          "answer": "Att bli förlåten, befriad och förd in i ett nytt liv med Gud."
+        },
+        "begin": {
+          "question": "Hur kan jag börja följa Jesus?",
+          "answer": "Enkla och ärliga första steg – i din egen takt."
+        }
+      },
+      "cta": "Upptäck Jesus"
+    },
+    "grow": {
+      "eyebrow": "Väx i tron",
+      "title": "Tron är en resa. Väx varje dag.",
+      "description": "Vi bygger en plats för andlig växt i varje skede av tron – rotad i Bibeln, praktisk i vardagen och gjord för att hjälpa dig att fortsätta.",
+      "status": "Under utveckling",
+      "features": {
+        "bible": {
+          "title": "Bibelläsning",
+          "description": "Läs och sök i hela Bibeln, följ en läsplan, markera verser och skriv privata anteckningar. Tillgängligt nu."
+        },
+        "devotionals": {
+          "title": "Dagliga andakter",
+          "description": "Korta reflektioner med Bibeln i centrum, att börja eller avsluta dagen med. Tillgängligt nu."
+        },
+        "studies": {
+          "title": "Bibelstudier",
+          "description": "Studier bok för bok och ämne för ämne, för enskilda, vänner och smågrupper."
+        },
+        "discipleship": {
+          "title": "Lärjungavägar",
+          "description": "Vägledning steg för steg för nya och växande kristna som vill följa Jesus närmare."
+        }
+      },
+      "cta": "Utforska Väx i tron",
+      "bibleCta": "Läs Bibeln"
+    },
+    "community": {
+      "eyebrow": "En gemenskap i tro",
+      "title": "Tron är inte tänkt att levas ensam.",
+      "description": "One in Christ är en kristen mötesplats byggd för uppmuntran i stället för upprördhet – en plats att dela vittnesbörd, prata ärligt, uppmuntra varandra och växa tillsammans.",
+      "features": {
+        "conversations": "Kristna samtal",
+        "testimonies": "Vittnesbörd",
+        "encouragement": "Uppmuntran",
+        "groups": "Kristna grupper",
+        "prayer": "Bönegemenskaper"
+      },
+      "preview": {
+        "label": "Förhandsvisning",
+        "disclaimer": "Illustration av funktioner under utveckling. Inga verkliga inlägg eller personer visas.",
+        "feed": "Gemenskap",
+        "prayer": "Bön",
+        "testimony": "Vittnesbörd",
+        "encouragement": "Uppmuntran",
+        "group": "Grupp",
+        "groupName": "Smågrupp",
+        "prayingCount": "Ber tillsammans",
+        "replies": "Svar",
+        "join": "Gå med"
+      },
+      "cta": "Besök gemenskapen"
+    },
+    "share": {
+      "eyebrow": "Dela evangeliet",
+      "title": "Hopp är till för att delas.",
+      "description": "De goda nyheterna om Jesus var alltid tänkta att spridas – från en människa till en annan, tvärs över gatan och över hela världen. One in Christ ska göra det enkelt att dela det som betyder något med dem du älskar.",
+      "items": {
+        "verses": "Bibelverser",
+        "testimonies": "Vittnesbörd",
+        "gospel": "Förklaringar av evangeliet",
+        "resources": "Kristet material",
+        "invitations": "Inbjudningar till bibelstudier"
+      },
+      "cta": "Utforska uppdraget"
+    },
+    "churches": {
+      "eyebrow": "Församlingar och organisationer",
+      "title": "Tillsammans når vi fler.",
+      "description": "Vi planerar ett nätverk som gör det lättare att hitta och stödja lokala församlingar, kristna organisationer och missionärer, och som knyter dem närmare varandra.",
+      "points": {
+        "churches": "Lokala församlingar",
+        "ministries": "Kristna verksamheter",
+        "organizations": "Kristna organisationer",
+        "missionaries": "Missionärer"
+      },
+      "note": "Nätverket är på planeringsstadiet. Vi listar samarbetspartner först när samarbetet är formellt bekräftat.",
+      "cta": "Utforska församlingar och organisationer",
+      "secondaryCta": "Läs om vår vision"
+    },
+    "finalCta": {
+      "title": "Din resa börjar här.",
+      "description": "Upptäck hoppet i Jesus Kristus. Väx i Guds ord. Bli en del av en gemenskap byggd på tro, kärlek och evangeliet.",
+      "primaryCta": "Upptäck Jesus",
+      "secondaryCta": "Läs om oss"
+    }
+  },
+  "Discover": {
+    "hero": {
+      "eyebrow": "Upptäck Jesus",
+      "title": "Upptäck vem Jesus är.",
+      "description": "Kanske har du frågor om Gud, tron, livet eller din mening. Kanske har du hört talas om Jesus men aldrig riktigt förstått vem han var. Du är välkommen att utforska.",
+      "readingTime": "Ungefär 15 minuters läsning",
+      "start": "Börja läsa"
+    },
+    "toc": {
+      "label": "På den här sidan",
+      "reflection": "En stund för eftertanke",
+      "prayer": "En bön att börja med",
+      "nextSteps": "Dina nästa steg"
+    },
+    "intro": {
+      "title": "Innan du börjar",
+      "body": "Du behöver inte tro på något för att läsa den här sidan. Den är skriven för den som är nyfiken, skeptisk, sårad eller bara undrar. Ta god tid på dig. Ställ ärliga frågor. Bibelhänvisningarna finns med så att du kan läsa texterna själv."
+    },
+    "readThePassage": "Läs själv:",
+    "sections": {
+      "who": {
+        "title": "Vem är Jesus?",
+        "paragraphs": [
+          "Jesus från Nasaret var en verklig person som levde i Israels land under det första århundradet. Historiker – både kristna och icke-kristna – är överens om att han levde, undervisade, samlade efterföljare och avrättades genom korsfästelse under den romerske ståthållaren Pontius Pilatus.",
+          "Men Bibeln säger något mycket större om honom. Den säger att Jesus är Guds Son: helt och fullt Gud och helt och fullt människa. I Jesus steg Gud, som har skapat allt, in i sin egen värld, levde bland oss och visade hur han verkligen är.",
+          "Jesus undervisade med en ovanlig auktoritet, välkomnade människor som andra gick förbi, botade sjuka, förlät synder och kallade människor att följa honom. De som kände honom bäst kom att tro att han var just den han sade sig vara."
+        ],
+        "references": "Johannes 1:1–14 · Kolosserbrevet 1:15–20 · Markus 2:1–12"
+      },
+      "why": {
+        "title": "Varför kom Jesus?",
+        "paragraphs": [
+          "Bibeln lär att Gud skapade människor för att känna honom, vara älskade av honom och spegla hans godhet i världen. Men något gick djupt fel. Mänskligheten vände sig bort från Gud, och den brutna relationen påverkar allt – våra hjärtan, våra relationer och världen omkring oss.",
+          "Jesus kom inte för att ge människor en lista med regler eller en ny religion att prestera i. Han kom på ett räddningsuppdrag: för att söka upp människor som var långt från Gud och föra dem hem."
+        ],
+        "references": "Lukas 19:10 · Markus 10:45 · Johannes 10:10",
+        "scripture": "luke19_10"
+      },
+      "sin": {
+        "title": "Vad är synd?",
+        "paragraphs": [
+          "”Synd” är ett ord som många tycker är obekvämt, men betydelsen är enkel och ärlig. Synd är allt vi tänker, säger eller gör – eller låter bli att göra – som går emot Guds goda och kärleksfulla vilja. I grunden är synd att välja att leva utan Gud i centrum.",
+          "Synd handlar inte bara om uppenbara fel. Den omfattar högmod, själviskhet, ovänlighet och de tysta sätt som vi sätter oss själva före Gud och andra. Bibeln är tydlig med att detta gäller alla människor, inte bara några.",
+          "Synden spelar roll eftersom den skiljer oss från Gud, som är fullkomligt god. Vi kan inte övervinna det avståndet genom att anstränga oss mer. Därför behöver vi hjälp utifrån."
+        ],
+        "references": "Romarbrevet 3:23 · Jesaja 59:2 · Romarbrevet 6:23",
+        "scripture": "romans3_23"
+      },
+      "salvation": {
+        "title": "Vad är frälsning?",
+        "paragraphs": [
+          "Frälsning betyder att bli räddad. I Bibeln beskriver det vad Gud gör för den som litar på Jesus: han förlåter synden, återställer relationen till sig, ger nytt liv och lovar evigt liv tillsammans med honom.",
+          "Frälsning är inget vi förtjänar genom att vara tillräckligt goda eller religiösa. Den är en gåva av Guds nåd – hans oförtjänta godhet – som tas emot genom tro, det vill säga genom att lita på Jesus i stället för på oss själva."
+        ],
+        "references": "Efesierbrevet 2:8–9 · Titus 3:4–7 · Johannes 3:16–17",
+        "scripture": "ephesians2_8_9"
+      },
+      "death": {
+        "title": "Varför dog Jesus?",
+        "paragraphs": [
+          "Jesu död på korset var ingen olyckshändelse och inget tragiskt misstag. Bibeln säger att Jesus frivilligt gav sitt liv för att en gång för alla göra upp med synden. Han tog på sig följderna som vår synd förtjänade, så att vi kunde bli förlåtna och föras tillbaka till Gud.",
+          "Korset visar två saker på samma gång: hur allvarlig synden är och hur stor Guds kärlek är. Gud väntade inte på att vi skulle bli goda innan han älskade oss. Han älskade oss först."
+        ],
+        "references": "Romarbrevet 5:8 · Jesaja 53:4–6 · 1 Petrus 3:18",
+        "scripture": "romans5_8"
+      },
+      "resurrection": {
+        "title": "Vad betyder uppståndelsen?",
+        "paragraphs": [
+          "Kristendomen står och faller med en enda händelse: Jesu uppståndelse. Bibeln berättar att Jesus, på den tredje dagen efter att han hade korsfästs och begravts, uppstod från de döda och visade sig för många – vid ett tillfälle för mer än femhundra på en gång.",
+          "Uppståndelsen är viktig eftersom den visar att Jesus är den han sade sig vara, att hans död verkligen gjorde upp med synden och att döden inte har sista ordet. Eftersom Jesus lever får de som litar på honom del av hans nya liv – nu och för alltid."
+        ],
+        "references": "1 Korinthierbrevet 15:3–8 · 1 Korinthierbrevet 15:17–22 · Johannes 11:25–26",
+        "scripture": "corinthians15_3_4"
+      },
+      "follow": {
+        "title": "Vad innebär det att följa Jesus?",
+        "paragraphs": [
+          "Att följa Jesus är mer än att hålla med om tankar om honom. Det är en relation – att anförtro honom sitt liv och dag för dag lära sig att leva på hans sätt.",
+          "Det innebär att vända sig bort från synden och till Gud (Bibeln kallar det omvändelse), att lita på Jesus för förlåtelse och att lära av honom genom Bibeln, bönen och livet tillsammans med andra kristna i en lokal församling.",
+          "Att följa Jesus betyder inte att du plötsligt blir perfekt. Det betyder att du inte längre är ensam. Gud lovar att vara med dig, att med tiden förändra dig inifrån och att aldrig släppa dig."
+        ],
+        "references": "Matteus 11:28–30 · Johannes 14:6 · 2 Korinthierbrevet 5:17",
+        "scripture": "matthew11_28"
+      },
+      "begin": {
+        "title": "Hur kan jag börja en relation med Jesus?",
+        "paragraphs": [
+          "Att bli kristen handlar inte om att säga rätt ord eller gå med i en organisation. Det handlar om att svara Jesus med ärlig tro. Bibeln beskriver det enkelt: tro att Jesus är Herre och att Gud har uppväckt honom från de döda, och sätt din tillit till honom.",
+          "Om du är redo kan du tala med Gud just nu, med dina egna ord. Om du inte är redo än är det också okej. Fortsätt att fråga, läsa och utforska. Gud har tålamod, och du är välkommen här."
+        ],
+        "references": "Romarbrevet 10:9–10 · Johannes 1:12 · 1 Johannes 1:9",
+        "scripture": "romans10_9"
+      }
+    },
+    "steps": {
+      "title": "Evangeliet i fyra steg",
+      "description": "Ett enkelt sätt att minnas kärnan i det kristna budskapet.",
+      "items": {
+        "created": {
+          "title": "Skapade",
+          "description": "Gud skapade oss för att känna honom och vara älskade av honom."
+        },
+        "separated": {
+          "title": "Åtskilda",
+          "description": "Synden har brutit vår relation till Gud."
+        },
+        "rescued": {
+          "title": "Räddade",
+          "description": "Jesus dog och uppstod för att föra oss tillbaka."
+        },
+        "restored": {
+          "title": "Återupprättade",
+          "description": "Genom tron på honom får vi nytt liv."
+        }
+      }
+    },
+    "reflection": {
+      "eyebrow": "En stund för eftertanke",
+      "title": "Ta en stilla stund.",
+      "description": "De här frågorna är inget prov. De är bara en inbjudan att vara ärlig mot dig själv och mot Gud.",
+      "questions": [
+        "Vad tror du om Jesus just nu?",
+        "Vilka frågor eller tvivel bär du fortfarande på?",
+        "Finns det något som hindrar dig från att lita på honom?",
+        "Hur skulle ett litet steg mot Gud kunna se ut i dag?"
+      ]
+    },
+    "prayer": {
+      "eyebrow": "En bön att börja med",
+      "title": "Om du vill börja följa Jesus",
+      "description": "Det finns inga magiska ord. Gud ser till hjärtat. Men om det hjälper dig kan du be ungefär så här, med dina egna ord:",
+      "text": [
+        "Gud, tack för att du älskar mig och känner mig helt och fullt.",
+        "Jag erkänner att jag har syndat och levt på mitt eget sätt i stället för ditt. Förlåt mig.",
+        "Tack för att du sände Jesus för att dö för mina synder och för att du uppväckte honom från de döda.",
+        "Jag sätter min tillit till Jesus. Förlåt mig, gör mig ny och hjälp mig att följa dig från och med i dag.",
+        "Amen."
+      ],
+      "note": "Om du bad detta uppriktigt lovar Bibeln att Gud hör dig och förlåter dig. Det är början på en livslång resa – och du behöver inte gå den ensam."
+    },
+    "nextSteps": {
+      "eyebrow": "Dina nästa steg",
+      "title": "Ta ditt första steg",
+      "description": "Oavsett om du just har börjat följa Jesus eller fortfarande utforskar finns här praktiska sätt att gå vidare.",
+      "items": {
+        "read": {
+          "title": "Läs Johannesevangeliet",
+          "description": "Börja med Johannesevangeliet i Bibeln. Läs ett kapitel om dagen och fråga: vad visar det här mig om Jesus?"
+        },
+        "pray": {
+          "title": "Tala med Gud varje dag",
+          "description": "Bön är helt enkelt att tala med Gud. Var ärlig. Tacka honom, ställ frågor och kom till honom med det du behöver."
+        },
+        "church": {
+          "title": "Hitta en lokal församling",
+          "description": "Leta efter en församling i närheten som undervisar tydligt ur Bibeln och välkomnar nya. Det kan kännas lättare att gå dit med en vän."
+        },
+        "tell": {
+          "title": "Berätta för någon du litar på",
+          "description": "Dela dina frågor eller ditt beslut med en kristen vän som kan uppmuntra dig och be med dig."
+        }
+      },
+      "contactTitle": "Har du frågor? Vi vill gärna höra från dig.",
+      "contactDescription": "Vårt kontaktformulär öppnar snart. Under tiden kan du läsa mer om vilka vi är och vad vi tror.",
+      "contactCta": "Kontakta oss",
+      "faithCta": "Vad vi tror"
+    },
+    "start": "Ta ditt första steg"
+  },
+  "About": {
+    "hero": {
+      "eyebrow": "Om One in Christ",
+      "title": "En världsvid gemenskap med Jesus i centrum.",
+      "description": "One in Christ är en ny kristen digital plattform som byggs för att hjälpa människor att upptäcka evangeliet, växa i tron och möta troende runt om i världen."
+    },
+    "what": {
+      "title": "Vad är One in Christ?",
+      "paragraphs": [
+        "One in Christ är en kristen digital mötesplats under utveckling. Med tiden ska den samla kristen gemenskap, bibelläsning och andlig växt, material för evangelisation och kontakt med församlingar och organisationer – på ett och samma välkomnande ställe.",
+        "Vårt namn kommer från Bibelns beskrivning av kyrkan: människor med alla slags bakgrunder som blir ett genom tron på Jesus Kristus."
+      ]
+    },
+    "why": {
+      "title": "Varför finns det?",
+      "paragraphs": [
+        "Miljontals människor söker varje dag på nätet efter mening, hopp och svar om Gud. Samtidigt känner sig många kristna ensamma, och många församlingar och organisationer har svårt att nå utanför sina egna väggar.",
+        "One in Christ finns för att möta båda behoven: att göra evangeliet tydligt och tillgängligt för den som söker, och att hjälpa kristna att växa, mötas och tjäna tillsammans över kulturer och generationer."
+      ]
+    },
+    "missionTitle": "Vårt uppdrag",
+    "mission": "Att hjälpa människor att upptäcka Jesus Kristus, växa i sin relation med Gud, möta andra troende och dela evangeliet med världen.",
+    "visionTitle": "Vår vision",
+    "vision": "Att bygga en världsvid digital kristen gemenskap där vem som helst kan upptäcka evangeliet, uppleva meningsfull kristen gemenskap och växa i tron.",
+    "pillarsTitle": "Fyra grundpelare",
+    "pillarsDescription": "Mötas, växa, nå ut och tjäna beskriver formen för allt vi bygger.",
+    "serves": {
+      "title": "Vilka vi är till för",
+      "description": "One in Christ är för alla – var de än befinner sig på resan.",
+      "groups": {
+        "seekers": "Människor som ännu inte känner Jesus",
+        "exploring": "Människor som utforskar kristen tro",
+        "new": "Nya kristna",
+        "established": "Troende sedan länge",
+        "youth": "Kristna ungdomar",
+        "leaders": "Pastorer och församlingsledare",
+        "creators": "Kristna innehållsskapare",
+        "churches": "Församlingar och organisationer",
+        "missionaries": "Missionärer och evangelister"
+      }
+    },
+    "commitment": {
+      "title": "Vårt åtagande",
+      "scripture": {
+        "title": "Trogna Bibeln",
+        "description": "Vi tror att Bibeln är Guds ord. Den formar det vi lär ut, hur vi bygger och det innehåll vi delar."
+      },
+      "community": {
+        "title": "Trogna gemenskapen",
+        "description": "Kontakt på nätet ska leda människor till verklig gemenskap – även i trogna lokala församlingar – och aldrig ersätta den."
+      },
+      "integrity": {
+        "title": "Ärlighet",
+        "description": "Ingen manipulation, inga överdrifter, inga påhittade berättelser. Vi är ärliga med vad som finns och vad som fortfarande byggs."
+      }
+    },
+    "status": {
+      "title": "Var vi är i dag",
+      "description": "Den offentliga webbplatsen, bibelläsaren med sökning, läsplanerna, andakterna och artiklarna är öppna för alla. Medlemskonton och gemenskapen är byggda men ännu inte aktiverade. Grupper, bönegemenskaper och församlingsnätverket är under utveckling och kommer senare."
+    },
+    "credits": {
+      "title": "Fotografer",
+      "description": "Fotografierna på webbplatsen används enligt Unsplash-licensen. Tack till:"
+    },
+    "different": {
+      "title": "Vad som gör det annorlunda",
+      "items": {
+        "jesus": {
+          "title": "Jesus i centrum",
+          "description": "Varje del av plattformen finns för att visa människor till Jesus Kristus – inte till en person, ett varumärke eller ett enda samfund."
+        },
+        "seekers": {
+          "title": "Välkomnande för sökare",
+          "description": "Innehållet är skrivet så att den som aldrig har öppnat en bibel kan förstå det, utan att förutsätta kyrkliga ord."
+        },
+        "whole": {
+          "title": "En plats för hela resan",
+          "description": "Att upptäcka Jesus, läsa Bibeln, växa i tron, hitta gemenskap och tjäna andra hör ihop."
+        },
+        "global": {
+          "title": "Världsvitt från början",
+          "description": "Byggt för många språk och kulturer, så att troende runt om i världen kan dela samma upplevelse."
+        },
+        "healthy": {
+          "title": "Utformat för en sund tro",
+          "description": "Inga flöden som drivs av upprördhet och ingen manipulativ design. Vi vill att människor ska växa, inte bara scrolla."
+        }
+      }
+    },
+    "longTerm": {
+      "title": "Vår långsiktiga vision",
+      "paragraphs": [
+        "Vi ser framför oss en dag då vem som helst, var som helst och på sitt eget språk, kan upptäcka evangeliet tydligt, öppna Bibeln och förstå den, få uppmuntran av andra troende och hitta en trogen lokal församling.",
+        "Vi bygger mot den visionen ett noggrant steg i taget – och vi är ärliga på vägen med vad som finns i dag och vad som återstår."
+      ]
+    }
+  },
+  "Mission": {
+    "hero": {
+      "eyebrow": "Vårt uppdrag",
+      "title": "Ett evangelium. En gemenskap. Ett uppdrag.",
+      "description": "Fyra grundpelare – mötas, växa, nå ut och tjäna – formar allt som One in Christ bygger. Var och en har sin rot i Jesu liv och undervisning."
+    },
+    "statement": "Att hjälpa människor att upptäcka Jesus Kristus, växa i sin relation med Gud, möta troende runt om i världen och dela evangeliet.",
+    "principles": {
+      "title": "Så vill vi göra det",
+      "items": {
+        "scripture": {
+          "title": "Bibeln först",
+          "description": "Bibeln är vår grund och vår yttersta auktoritet för tro och liv."
+        },
+        "people": {
+          "title": "Människor före mätvärden",
+          "description": "Vi formger inte för beroende eller upprördhet. En sund tro är viktigare än tid på webbplatsen."
+        },
+        "unity": {
+          "title": "Enhet i det väsentliga",
+          "description": "Vi samlas kring den kristna trons historiska kärna och visar kärlek där trogna kristna tycker olika."
+        },
+        "honesty": {
+          "title": "Ärliga från grunden",
+          "description": "Inga påhittade berättelser, inga uppdiktade samarbeten, inga obekräftade påståenden."
+        }
+      }
+    },
+    "cta": {
+      "title": "Börja med den viktigaste frågan.",
+      "description": "Allt vi gör börjar med Jesus. Upptäck vem han är.",
+      "primary": "Upptäck Jesus",
+      "secondary": "Läs vår trosbekännelse"
+    },
+    "pillars": {
+      "connect": {
+        "number": "01",
+        "name": "Mötas",
+        "title": "En plats att höra hemma",
+        "subtitle": "Kristen gemenskap över kulturgränser",
+        "paragraphs": [
+          "Den första församlingen höll troget fast vid undervisningen, gemenskapen, brödsbrytelsen och bönerna. Kristna var aldrig tänkta att följa Jesus ensamma.",
+          "Vi vill skapa sunda rum för uppmuntran, bön, ärliga samtal och vänskap – rum som visar människor till trogna lokala församlingar i stället för att ersätta dem."
+        ],
+        "references": "Apostlagärningarna 2:42–47 · Hebreerbrevet 10:24–25 · Johannes 13:34–35",
+        "link": "Besök gemenskapen"
+      },
+      "grow": {
+        "number": "02",
+        "name": "Växa",
+        "title": "En plats att växa i Guds ord",
+        "subtitle": "Lärjungaskap för varje skede av tron",
+        "paragraphs": [
+          "Att komma till tro är en början, inte ett slut. Lärjungaskap är den livslånga resan att lära sig följa Jesus – att känna honom genom Bibeln, tala med honom i bön och formas av hans Ande.",
+          "Vi bygger bibelläsningsplaner, andakter, studier och vägledning som hjälper både nya och erfarna troende att växa stadigt och på djupet."
+        ],
+        "references": "Kolosserbrevet 2:6–7 · 2 Timoteus 3:16–17 · Psaltaren 119:105",
+        "link": "Utforska Väx i tron"
+      },
+      "reach": {
+        "number": "03",
+        "name": "Nå ut",
+        "title": "En plats att dela evangeliet",
+        "subtitle": "De goda nyheterna, tydliga och tillgängliga",
+        "paragraphs": [
+          "Jesus sade till sina efterföljare att gå ut och göra alla folk till lärjungar. I en värld där så många söker svar på nätet vill vi att de goda nyheterna om Jesus ska vara lätta att hitta, lätta att förstå och fria från manipulation och påtryckningar.",
+          "Vi vill skapa tydliga introduktioner till den kristna tron för människor utan kyrklig bakgrund, och ge troende material för att dela sin tro med mildhet och respekt."
+        ],
+        "references": "Matteus 28:18–20 · Romarbrevet 1:16 · 1 Petrus 3:15",
+        "link": "Upptäck Jesus"
+      },
+      "serve": {
+        "number": "04",
+        "name": "Tjäna",
+        "title": "En plats att göra skillnad",
+        "subtitle": "Vi stärker församlingar och organisationer",
+        "paragraphs": [
+          "Jesus kom inte för att bli tjänad utan för att tjäna. Hans folk är kallat att älska sin nästa på praktiska sätt – lokalt och runt om i världen.",
+          "Vi vill hjälpa församlingar, organisationer och missionärer att berätta om sitt arbete och möta människor som vill be, ge, engagera sig och tjäna tillsammans med dem."
+        ],
+        "references": "Markus 10:45 · Galaterbrevet 6:9–10 · Efesierbrevet 4:11–16",
+        "link": "Utforska församlingar och organisationer"
+      }
+    }
+  },
+  "Faith": {
+    "hero": {
+      "eyebrow": "Trosbekännelse",
+      "title": "Vad vi tror.",
+      "description": "De grundläggande övertygelserna i den historiska, bibliska kristna tron som formar One in Christ."
+    },
+    "draftNotice": {
+      "title": "Utkast för granskning",
+      "body": "Den här texten är ett arbetsutkast för en protestantisk läsekrets. Den ska granskas av kvalificerade teologiska ledare innan den antas officiellt och kan komma att ändras. Den fokuserar på tro som delas brett inom protestantiska traditioner och avgör medvetet inte frågor där trogna kristna tycker olika."
+    },
+    "intro": "Vi bekräftar med glädje den historiska kristna tro som sammanfattas i den apostoliska och den nicenska trosbekännelsen. Punkterna nedan uttrycker det väsentliga som vi håller gemensamt.",
+    "articles": {
+      "bible": {
+        "title": "Bibelns auktoritet",
+        "body": "Vi tror att Bibeln, som består av Gamla och Nya testamentet, är Guds inspirerade ord. Den är helt tillförlitlig och är den högsta och yttersta auktoriteten för kristen tro och kristet liv.",
+        "references": "2 Timoteus 3:16–17 · 2 Petrus 1:20–21 · Psaltaren 119:105"
+      },
+      "trinity": {
+        "title": "En Gud: Fadern, Sonen och den helige Ande",
+        "body": "Vi tror på en enda Gud, som är till i evighet i tre personer – Fadern, Sonen och den helige Ande – lika i makt och härlighet, ett till sitt väsen. Gud Fadern är himlens och jordens skapare, helig och kärleksfull, som sände sin Son till världens frälsning.",
+        "references": "5 Mosebok 6:4 · Matteus 28:19 · 1 Mosebok 1:1 · 2 Korinthierbrevet 13:14"
+      },
+      "jesus": {
+        "title": "Jesus Kristus, Herre och Frälsare",
+        "body": "Vi tror att Jesus Kristus är Guds evige Son, sann Gud och sann människa. Han är allas Herre och den ende Frälsaren och medlaren mellan Gud och människor.",
+        "references": "Johannes 1:1–3 · Apostlagärningarna 4:12 · Filipperbrevet 2:9–11 · 1 Timoteus 2:5"
+      },
+      "incarnation": {
+        "title": "Inkarnationen",
+        "body": "Vi tror att Guds evige Son blev verklig människa. Han avlades av den helige Ande, föddes av jungfru Maria och levde ett liv utan synd, och han uppenbarade Fadern helt och fullt.",
+        "references": "Johannes 1:14 · Lukas 1:30–35 · Hebreerbrevet 4:15"
+      },
+      "cross": {
+        "title": "Jesu död och uppståndelse",
+        "body": "Vi tror att Jesus dog på korset som ett offer för synden, begravdes och kroppsligen uppstod från de döda på den tredje dagen. Han for upp till himlen, där han nu ber för sitt folk.",
+        "references": "1 Korinthierbrevet 15:3–4 · 1 Petrus 2:24 · Hebreerbrevet 7:25"
+      },
+      "salvation": {
+        "title": "Frälsning av nåd genom tro",
+        "body": "Vi tror att alla människor har syndat och behöver frälsning. Frälsningen är Guds fria gåva av nåd, som tas emot genom tron på Jesus Kristus allena och inte förtjänas genom mänskliga gärningar.",
+        "references": "Romarbrevet 3:23–24 · Efesierbrevet 2:8–9 · Titus 3:5"
+      },
+      "spirit": {
+        "title": "Den helige Andes verk",
+        "body": "Vi tror på den helige Ande, som överbevisar världen om synd, ger nytt liv åt dem som tror, bor i varje kristen och ger troende kraft att följa Kristus och tjäna andra.",
+        "references": "Johannes 16:7–13 · Romarbrevet 8:9–11 · Galaterbrevet 5:22–23"
+      },
+      "church": {
+        "title": "Kyrkan",
+        "body": "Vi tror att kyrkan är Kristi kropp, som består av alla som litar på honom från varje folk, språk och generation. Troende är kallade att samlas i lokala församlingar till gudstjänst, undervisning, gemenskap, bön och mission.",
+        "references": "Efesierbrevet 4:4–6 · Apostlagärningarna 2:42 · Uppenbarelseboken 7:9"
+      },
+      "discipleship": {
+        "title": "Kristet lärjungaskap",
+        "body": "Vi tror att varje kristen är kallad att följa Jesus som lärjunge – att älska Gud av hela sitt hjärta, sin själ, sitt förstånd och sin kraft och sin nästa som sig själv, att växa genom Bibeln, bönen och gemenskapen, och att göra alla folk till lärjungar i den helige Andes kraft.",
+        "references": "Matteus 22:37–39 · Matteus 28:19–20 · Romarbrevet 12:1–2"
+      },
+      "return": {
+        "title": "Jesu Kristi återkomst",
+        "body": "Vi tror att Jesus Kristus ska komma tillbaka, personligen och synligt, i härlighet. Han ska uppväcka de döda, döma världen med rättfärdighet och göra allting nytt, och hans folk ska leva med honom för evigt.",
+        "references": "Apostlagärningarna 1:11 · Johannes 5:28–29 · Uppenbarelseboken 21:1–5"
+      }
+    },
+    "differences": {
+      "title": "Där kristna tycker olika",
+      "body": "Trogna protestantiska kristna har olika övertygelser i vissa frågor – till exempel dopets form och tidpunkt, kyrkans ledning, andliga gåvor och detaljer om den yttersta tiden. One in Christ vill möta dessa skillnader med ödmjukhet och kärlek och uppmuntra varje troende att vara engagerad i en lokal församling."
+    },
+    "cta": {
+      "title": "Är de här tankarna nya för dig?",
+      "description": "Vår guide Upptäck Jesus förklarar kärnan i den kristna tron på ett enkelt språk.",
+      "button": "Upptäck Jesus"
+    }
+  },
+  "Contact": {
+    "hero": {
+      "eyebrow": "Kontakt",
+      "title": "Vi vill gärna höra från dig.",
+      "description": "Frågor om tro, idéer om samarbete eller synpunkter på plattformen – varje meddelande är viktigt för oss."
+    },
+    "topics": {
+      "title": "Hur kan vi hjälpa till?",
+      "general": {
+        "title": "Allmänna frågor",
+        "description": "Frågor om One in Christ eller den kristna tron."
+      },
+      "church": {
+        "title": "Samarbete med församlingar",
+        "description": "För pastorer och församlingsledare som är intresserade av det kommande nätverket."
+      },
+      "ministry": {
+        "title": "Samarbete med organisationer",
+        "description": "För kristna verksamheter, missioner och organisationer."
+      },
+      "support": {
+        "title": "Teknisk hjälp",
+        "description": "Anmäl ett problem eller lämna synpunkter på webbplatsen."
+      },
+      "other": {
+        "title": "Övriga frågor",
+        "description": "Något annat du vill berätta för oss."
+      }
+    },
+    "form": {
+      "title": "Skicka ett meddelande",
+      "previewBanner": "Det går inte att skicka meddelanden ännu. Du kan fylla i formuläret för att se hur det kommer att fungera, men inget skickas eller sparas.",
+      "name": "Namn",
+      "namePlaceholder": "Ditt namn",
+      "email": "E-postadress",
+      "emailPlaceholder": "namn@exempel.se",
+      "topic": "Typ av ärende",
+      "topicPlaceholder": "Välj ett ämne",
+      "message": "Meddelande",
+      "messagePlaceholder": "Hur kan vi hjälpa dig?",
+      "messageHint": "Minst {min} tecken.",
+      "submit": "Skicka meddelandet",
+      "required": "Obligatoriskt",
+      "errorsSummary": "Rätta de markerade fälten.",
+      "errors": {
+        "nameRequired": "Ange ditt namn.",
+        "emailRequired": "Ange din e-postadress.",
+        "emailInvalid": "Ange en giltig e-postadress, till exempel namn@exempel.se.",
+        "topicRequired": "Välj en typ av ärende.",
+        "messageTooShort": "Skriv minst {min} tecken.",
+        "messageTooLong": "Håll meddelandet under {max} tecken.",
+        "subjectRequired": "Ange ett ämne."
+      },
+      "notSent": {
+        "title": "Ditt meddelande har inte skickats",
+        "body": "Allt ser komplett ut, men kontaktsystemet håller fortfarande på att ordnas, så meddelandet levererades inte. Titta in igen snart – inget du skrev har sparats eller delats.",
+        "reset": "Töm formuläret"
+      },
+      "subject": "Ämne",
+      "subjectPlaceholder": "Vad handlar ditt meddelande om?"
+    },
+    "aside": {
+      "title": "Innan du skriver",
+      "faithTitle": "Utforskar du tron?",
+      "faithDescription": "Vår guide Upptäck Jesus svarar på många vanliga frågor.",
+      "faithCta": "Upptäck Jesus",
+      "partnerTitle": "Om samarbeten",
+      "partnerDescription": "Nätverket för församlingar och organisationer är på planeringsstadiet. Vi listar eller rekommenderar inga partner ännu.",
+      "responseTitle": "Svarstider",
+      "responseDescription": "När kontaktsystemet är i gång svarar vi så snart vi kan."
+    }
+  },
+  "Legal": {
+    "draftTitle": "Utkast – gäller inte ännu",
+    "draftBody": "Det här dokumentet är en översättning av ett engelskt utkast. Det har inte granskats av en jurist och måste granskas och färdigställas innan One in Christ lanseras offentligt. I sin nuvarande form skapar det inga juridiska skyldigheter.",
+    "lastUpdated": "Utkast upprättat: {date}",
+    "privacy": {
+      "eyebrow": "Juridiskt",
+      "title": "Integritetspolicy",
+      "sections": [
+        {
+          "title": "1. Vilka vi är",
+          "body": "One in Christ är en kristen digital plattform under utveckling. Den juridiska person som ansvarar för webbplatsen och ditt konto, och dess kontaktuppgifter, anges här före den offentliga lanseringen."
+        },
+        {
+          "title": "2. Uppgifter du ger oss",
+          "body": "När du skapar ett konto samlar vi in ditt namn, din e-postadress och ditt lösenord (som bara lagras som en säker hash hos vår leverantör av inloggning). Du kan välja att lägga till användarnamn, profilbild, en kort presentation, land, stad, önskat språk och intressen. Intressen är frivilliga innehållsval; de är inget uttalande om religiös tro och visas aldrig offentligt. Om du använder bibelläsaren när du är inloggad lagrar vi också dina bokmärken, markeringar, anteckningar, din läshistorik, dina läsframsteg och dina läsinställningar. De kan avslöja religiös tro och är därför privata för dig: de visas aldrig för andra medlemmar eller moderatorer, publiceras aldrig och används aldrig för analys eller reklam. Du kan när som helst radera anteckningar, bokmärken, markeringar och historik i bibeldelen."
+        },
+        {
+          "title": "3. Hur vi använder dem",
+          "body": "Vi använder dina uppgifter för att skapa och skydda ditt konto, visa din profil enligt dina integritetsinställningar, komma ihåg dina val och skicka nödvändiga kontomejl, till exempel för verifiering och återställning av lösenord. Vi säljer inte personuppgifter och använder inga verktyg för reklam eller analys."
+        },
+        {
+          "title": "4. Vem som kan se din profil",
+          "body": "Du väljer om din profil ska vara offentlig, synlig bara för inloggade medlemmar eller privat, och om din presentation och plats ska visas. Din e-postadress visas aldrig på profilen. Nya profiler är som standard bara synliga för medlemmar och listas inte i sökmotorer om du inte väljer att tillåta det."
+        },
+        {
+          "title": "5. Tjänsteleverantörer",
+          "body": "Konton, data och profilbilder lagras hos Supabase, vår leverantör av databas och inloggning. Vissa fotografier på webbplatsen levereras från Unsplashs bildservrar. Leverantörerna behandlar uppgifter för vår räkning eller tar emot vanlig teknisk information, till exempel IP-adresser, när de levererar innehåll."
+        },
+        {
+          "title": "6. Kakor",
+          "body": "Vi använder bara absolut nödvändiga kakor: en som kommer ihåg ditt språk (NEXT_LOCALE), säkra sessionskakor som håller dig inloggad, en som registrerar om du valt att förbli inloggad och en kortlivad kaka som kommer ihåg vilken adress ett verifieringsmejl skickades till. Ingen används för spårning eller reklam. Dina läsinställningar för Bibeln, dina favoritböcker och, om du inte är inloggad, de senaste kapitlen du öppnade sparas i webbläsarens egen lagring. Detsamma gäller andakter och artiklar du sparar, anteckningarna du skriver till dem och textstorleken du väljer där, oavsett om du är inloggad. Kapitlen, favoriterna, de sparade texterna och anteckningarna skickas aldrig till oss; du kan ta bort dem där de visas eller genom att rensa webbplatsens data i webbläsaren."
+        },
+        {
+          "title": "7. Lagringstid och radering",
+          "body": "Du kan när som helst radera ditt konto i Inställningar. Då raderas din profil, bild, dina inställningar och roller och allt du har sparat i bibeldelen permanent. Säkerhetsloggar hos vår leverantör av inloggning och löpande säkerhetskopior av databasen kan behålla vissa uppgifter under en begränsad tid, och vi kan behålla uppgifter som vi enligt lag måste spara. Den slutliga policyn anger dessa tider."
+        },
+        {
+          "title": "8. Dina rättigheter",
+          "body": "Beroende på var du bor kan du ha rättigheter enligt dataskyddslagar som GDPR, bland annat till tillgång, rättelse, radering och invändning. Du kan se och rätta din profil i Inställningar. Den slutliga policyn förklarar hur du använder varje rättighet."
+        },
+        {
+          "title": "9. Barn",
+          "body": "Det här avsnittet kommer att beskriva hur plattformen skyddar barn och unga, inklusive eventuella ålderskrav, när detta har beslutats med juridisk vägledning."
+        },
+        {
+          "title": "10. Kontakt",
+          "body": "Kontaktuppgifter för integritetsfrågor anges här före den offentliga lanseringen."
+        }
+      ]
+    },
+    "terms": {
+      "eyebrow": "Juridiskt",
+      "title": "Användarvillkor",
+      "sections": [
+        {
+          "title": "1. Om villkoren",
+          "body": "Det här utkastet beskriver de tänkta reglerna för att använda One in Christ. Villkoren färdigställs med juridisk hjälp före den offentliga lanseringen."
+        },
+        {
+          "title": "2. Att använda webbplatsen",
+          "body": "Du får använda webbplatsen för personligt, icke-kommersiellt bruk. Försök inte att störa, missbruka eller skaffa dig obehörig åtkomst till webbplatsen eller dess system."
+        },
+        {
+          "title": "3. Ditt konto",
+          "body": "Du måste lämna korrekta uppgifter när du skapar ett konto och hålla ditt lösenord hemligt. Du ansvarar för det som sker på ditt konto. Skapa inte konton åt andra utan tillstånd, utge dig inte för att vara någon annan och använd inte ett användarnamn som är stötande eller vilseledande. Du kan när som helst radera ditt konto i Inställningar. Vi kan stänga av konton som utsätter andra för risker eller bryter mot villkoren; de slutliga villkoren beskriver hur det går till."
+        },
+        {
+          "title": "4. Innehåll och bibeltexter",
+          "body": "Originaltexter på webbplatsen tillhör One in Christ om inget annat anges. Bibelcitat på de svenska sidorna är hämtade ur 1917 års svenska översättning och i bibelläsaren ur World English Bible. Båda är fria från upphovsrätt. Fotografier används enligt Unsplash-licensen och förblir fotografernas verk."
+        },
+        {
+          "title": "5. Regler för gemenskapen",
+          "body": "Gemenskapen styrs av våra riktlinjer, som främjar respekt, ärlighet och trygghet, förklarar vad som inte är tillåtet och beskriver hur moderering och överklaganden fungerar. Du kan läsa dem på sidan Riktlinjer för gemenskapen."
+        },
+        {
+          "title": "6. Ingen professionell rådgivning",
+          "body": "Innehållet på One in Christ är till för andlig uppmuntran och undervisning. Det ersätter inte professionell medicinsk, psykologisk, juridisk eller ekonomisk rådgivning. Om du befinner dig i kris, kontakta lokala nödtjänster."
+        },
+        {
+          "title": "7. Ändringar och tillgänglighet",
+          "body": "Webbplatsen är under aktiv utveckling. Funktioner kan ändras och webbplatsen kan ibland vara otillgänglig."
+        },
+        {
+          "title": "8. Ansvar och tillämplig lag",
+          "body": "Ansvarsbegränsningar, tillämplig lag och tvistlösning anges i de slutliga villkoren efter juridisk granskning."
+        }
+      ]
+    }
+  },
+  "NotFound": {
+    "eyebrow": "404",
+    "title": "Sidan kunde inte hittas.",
+    "description": "Länken kan vara trasig, eller så har sidan flyttats. Vi hjälper dig att hitta rätt.",
+    "home": "Till startsidan",
+    "discover": "Upptäck Jesus"
+  },
+  "GrowPage": {
+    "hero": {
+      "eyebrow": "Väx i tron",
+      "title": "Väx lite varje dag.",
+      "description": "Andakter, artiklar och bibelläsningsplaner för i dag, och mer på väg för kristna i alla skeden – rotat i Bibeln och praktiskt i vardagen."
+    },
+    "status": {
+      "badge": "Delvis tillgängligt",
+      "title": "En del är fortfarande planerat",
+      "body": "Andakter, artiklar och bibelläsningsplaner är öppna för alla. Bibelstudier, lärjungavägar, kurser och guider är under utveckling och ännu inte tillgängliga."
+    },
+    "intro": {
+      "title": "Tron är en resa",
+      "paragraphs": [
+        "Att följa Jesus är inte ett enskilt ögonblick utan en livslång vandring med honom. Som varje relation växer den genom tid tillsammans – genom att läsa Guds ord, be och lära sig tillsammans med andra troende.",
+        "Väx i tron erbjuder enkla dagliga rytmer, och djupare studier för den som vill gå vidare."
+      ]
+    },
+    "features": {
+      "title": "Planerat material",
+      "description": "Vad mer Väx i tron är tänkt att innehålla.",
+      "items": {
+        "plans": {
+          "title": "Bibelstudier",
+          "description": "Vägledda studier av bibelböcker och centrala teman i den kristna tron, med anteckningar och undervisning."
+        },
+        "journeys": {
+          "title": "Lärjungavägar",
+          "description": "Vägledning för nya och växande kristna, ett steg i taget."
+        },
+        "courses": {
+          "title": "Kristna kurser",
+          "description": "Fördjupning i ämnen som bön, Bibelns berättelse och kristet liv."
+        },
+        "resources": {
+          "title": "Material för andlig växt",
+          "description": "Praktiska guider om bön, att lära sig bibelord utantill, att tjäna andra och att dela sin tro."
+        }
+      }
+    },
+    "journey": {
+      "label": "Förhandsvisning",
+      "title": "Exempel: de första stegen",
+      "caption": "Illustration av en planerad väg. Ännu inte tillgänglig.",
+      "steps": [
+        "Vem Jesus är",
+        "Att läsa Bibeln",
+        "Att lära sig be",
+        "Livet i en församling",
+        "Att dela sin tro"
+      ]
+    },
+    "stages": {
+      "title": "För varje skede av tron",
+      "items": {
+        "exploring": {
+          "title": "Utforskare",
+          "description": "Tydliga svar på ärliga frågor om Gud och Jesus."
+        },
+        "new": {
+          "title": "Nya troende",
+          "description": "En grund för de första veckorna och månaderna med Jesus."
+        },
+        "growing": {
+          "title": "Växande kristna",
+          "description": "Djupare studier och vanor för en mognande tro."
+        },
+        "leading": {
+          "title": "Ledare",
+          "description": "Material för den som undervisar, är mentor och gör lärjungar."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ta ditt första steg i dag.",
+      "description": "Du behöver inte vänta på nya funktioner. Börja med vem Jesus är.",
+      "primary": "Upptäck Jesus",
+      "secondary": "Läs Bibeln"
+    },
+    "available": {
+      "title": "Läs nu",
+      "description": "En kort andakt för i dag, eller en artikel när du har lite mer tid.",
+      "devotionals": "Alla andakter",
+      "articles": "Alla artiklar"
+    },
+    "plans": {
+      "title": "Bibelläsningsplaner",
+      "description": "Välj en plan och läs lite varje dag. Dina framsteg stannar på din enhet.",
+      "all": "Alla läsplaner"
+    }
+  },
+  "ChurchesPage": {
+    "hero": {
+      "eyebrow": "Församlingar och organisationer",
+      "title": "Vi stärker kyrkan, tillsammans.",
+      "description": "Vi planerar ett världsvitt nätverk där församlingar, organisationer och missionärer kan presentera sitt arbete och möta dem de tjänar."
+    },
+    "status": {
+      "title": "Planerad funktion – ännu inte tillgänglig",
+      "body": "Nätverket för församlingar och organisationer är på planeringsstadiet. Inga församlingar eller organisationer har anslutit sig till One in Christ ännu, och vi listar eller rekommenderar för närvarande ingen organisation."
+    },
+    "intro": {
+      "title": "Varför ett nätverk?",
+      "paragraphs": [
+        "Många som söker tro vet inte var de kan hitta en församling. Många församlingar och organisationer gör ett troget arbete som få någonsin hör talas om.",
+        "One in Christ hoppas kunna minska det avståndet – genom att göra lokala församlingar lättare att hitta, och genom att göra det enklare för troende att be för, stödja och delta i arbetet runt om i världen."
+      ]
+    },
+    "features": {
+      "title": "Vad församlingar och organisationer skulle kunna göra",
+      "description": "Planerade möjligheter för församlingars och organisationers profiler.",
+      "items": {
+        "profiles": {
+          "title": "Skapa profiler",
+          "description": "Presentera er församling eller organisation: vilka ni är, vad ni tror och var ni finns."
+        },
+        "events": {
+          "title": "Dela evenemang",
+          "description": "Berätta om gudstjänster, bibelstudier, konferenser och utåtriktat arbete."
+        },
+        "resources": {
+          "title": "Publicera material",
+          "description": "Dela predikningar, studier och material som tjänar hela kyrkan."
+        },
+        "connect": {
+          "title": "Möt troende",
+          "description": "Välkomna nya, uppmuntra medlemmar och håll kontakten med dem som stöder er."
+        },
+        "ministries": {
+          "title": "Presentera verksamheter",
+          "description": "Berätta om er mission och ert arbete så att andra kan be och engagera sig."
+        }
+      }
+    },
+    "profile": {
+      "label": "Förhandsvisning",
+      "name": "Er församlings namn",
+      "location": "Stad, land",
+      "about": "Om",
+      "events": "Evenemang",
+      "resources": "Material",
+      "follow": "Följ",
+      "caption": "Illustration. Ingen verklig församling eller organisation visas."
+    },
+    "principles": {
+      "title": "Våra åtaganden",
+      "items": {
+        "faith": {
+          "title": "Gemensam trosgrund",
+          "description": "Församlingar och organisationer som deltar kommer att ombes bekräfta den historiska kristna tro som sammanfattas i vår trosbekännelse."
+        },
+        "honest": {
+          "title": "Inga påhittade rekommendationer",
+          "description": "Vi kommer aldrig att antyda att en organisation har anslutit sig till eller stöder One in Christ om den inte formellt har sagt ja."
+        },
+        "local": {
+          "title": "Den lokala församlingen först",
+          "description": "Nätverket finns för att visa människor till verklig, lokal kristen gemenskap."
+        }
+      }
+    },
+    "cta": {
+      "title": "Leder du en församling eller organisation?",
+      "description": "Vi vill gärna höra dina tankar medan vi planerar. Kontaktvägarna håller på att ordnas – se vår kontaktsida för det senaste.",
+      "primary": "Till kontaktsidan",
+      "secondary": "Läs vår trosbekännelse"
+    }
+  },
   "Validation": {
     "required": "Fältet är obligatoriskt.",
     "emailInvalid": "Ange en giltig e-postadress, till exempel namn@exempel.se.",
@@ -213,6 +1559,1961 @@
       "body": "Vi kunde inte slutföra begäran. Dina uppgifter är säkra – försök igen.",
       "retry": "Försök igen",
       "home": "Till startsidan"
+    }
+  },
+  "Account": {
+    "common": {
+      "save": "Spara ändringar",
+      "saving": "Sparar…",
+      "saved": "Dina ändringar har sparats.",
+      "comingSoon": "Kommer snart",
+      "onlyYou": "Bara du kan se detta",
+      "optional": "Valfritt",
+      "memberSince": "Medlem sedan {date}",
+      "back": "Tillbaka"
+    },
+    "roles": {
+      "member": "Medlem",
+      "church_leader": "Församlingsledare",
+      "ministry": "Organisation",
+      "moderator": "Moderator",
+      "admin": "Administratör",
+      "super_admin": "Huvudadministratör"
+    },
+    "visibility": {
+      "public": {
+        "label": "Offentlig",
+        "description": "Alla kan se din profil, även de som inte är inloggade."
+      },
+      "members": {
+        "label": "Bara medlemmar",
+        "description": "Bara inloggade medlemmar i One in Christ kan se din profil."
+      },
+      "private": {
+        "label": "Privat",
+        "description": "Bara du kan se din profil."
+      }
+    },
+    "avatar": {
+      "label": "Profilbild",
+      "upload": "Ladda upp en bild",
+      "change": "Byt bild",
+      "remove": "Ta bort",
+      "uploading": "Laddar upp…",
+      "removing": "Tar bort…",
+      "hint": "JPG, PNG eller WebP. Vi beskär bilden till en kvadrat och ändrar storleken åt dig.",
+      "alt": "Profilbild för {name}",
+      "success": "Din profilbild har uppdaterats.",
+      "removed": "Din profilbild har tagits bort.",
+      "errors": {
+        "missing": "Välj en bild att ladda upp.",
+        "tooLarge": "Bilden är för stor. Välj en mindre.",
+        "unsupportedType": "Välj en bild i formatet JPG, PNG eller WebP.",
+        "uploadFailed": "Bilden kunde inte sparas. Försök igen.",
+        "rateLimited": "För många uppladdningar. Vänta några minuter och försök igen."
+      }
+    },
+    "profileForm": {
+      "username": "Användarnamn",
+      "usernameHint": "Din profiladress blir {url}",
+      "usernameChecking": "Kontrollerar tillgänglighet…",
+      "usernameAvailable": "Användarnamnet är ledigt.",
+      "bio": "Kort presentation",
+      "bioPlaceholder": "En eller två meningar om dig själv",
+      "bioCount": "{count} av {max} tecken",
+      "country": "Land",
+      "countryNone": "Vill inte ange",
+      "city": "Stad"
+    },
+    "onboarding": {
+      "progress": "Steg {current} av {total}",
+      "steps": [
+        "Välkommen",
+        "Din profil",
+        "Intressen",
+        "Klart"
+      ],
+      "welcome": {
+        "title": "Välkommen till One in Christ, {name}",
+        "body": "Vi är glada att du är här. Låt oss ta en minut och ställa in ditt konto.",
+        "points": [
+          "Fyll i din profil så att andra känner igen dig",
+          "Berätta vad du vill utforska – eller hoppa över det",
+          "Gå sedan till din översikt"
+        ],
+        "cta": "Nu börjar vi"
+      },
+      "profile": {
+        "title": "Fyll i din profil",
+        "body": "Bara namn och användarnamn behövs. Allt annat är valfritt och kan ändras senare.",
+        "continue": "Spara och fortsätt"
+      },
+      "interests": {
+        "title": "Vad vill du utforska?",
+        "body": "Välj det som intresserar dig. Det hjälper oss bara att föreslå innehåll när nya funktioner kommer. Det är ingen trosförklaring, och du kan ändra det när som helst.",
+        "skip": "Hoppa över",
+        "continue": "Spara och fortsätt",
+        "items": {
+          "bible_study": {
+            "title": "Bibelstudium",
+            "description": "Att läsa och förstå Bibeln"
+          },
+          "prayer": {
+            "title": "Bön",
+            "description": "Att växa i ett liv i bön"
+          },
+          "community": {
+            "title": "Kristen gemenskap",
+            "description": "Gemenskap med andra troende"
+          },
+          "discipleship": {
+            "title": "Lärjungaskap",
+            "description": "Att följa Jesus dag för dag"
+          },
+          "evangelism": {
+            "title": "Evangelisation",
+            "description": "Att dela de goda nyheterna med andra"
+          },
+          "videos": {
+            "title": "Kristna videor",
+            "description": "Undervisning, lovsång och vittnesbörd"
+          },
+          "church_ministry": {
+            "title": "Församling och tjänst",
+            "description": "Att tjäna i församlingar och organisationer"
+          }
+        }
+      },
+      "finish": {
+        "title": "Allt är klart",
+        "body": "Ditt konto är redo. Gå till din översikt för att se vad som är på gång, eller börja med guiden Upptäck Jesus.",
+        "cta": "Till min översikt",
+        "finishing": "Slutför…",
+        "secondary": "Upptäck Jesus"
+      }
+    },
+    "dashboard": {
+      "eyebrow": "Översikt",
+      "welcome": "Välkommen, {name}",
+      "intro": "Det här är ditt hem på One in Christ. Nya funktioner visas här allt eftersom de lanseras.",
+      "justJoined": {
+        "title": "Välkommen med!",
+        "body": "Ditt konto är klart. Tack för att du går med i One in Christ."
+      },
+      "onboarding": {
+        "title": "Slutför ditt konto",
+        "body": "Välj ett användarnamn och lägg till några uppgifter för att göra din profil klar.",
+        "cta": "Fortsätt"
+      },
+      "completion": {
+        "title": "Din profil",
+        "percent": "{percent} % klart",
+        "items": {
+          "photo": "Lägg till en profilbild",
+          "username": "Välj ett användarnamn",
+          "bio": "Skriv en kort presentation",
+          "country": "Lägg till ditt land",
+          "interests": "Välj dina intressen"
+        },
+        "done": "Din profil är klar. Tack!",
+        "cta": "Fyll i din profil"
+      },
+      "quick": {
+        "title": "Snabblänkar",
+        "community": "Gemenskapens flöde",
+        "newPost": "Skapa ett inlägg",
+        "viewProfile": "Visa min profil",
+        "editProfile": "Redigera profilen",
+        "privacy": "Integritetsinställningar",
+        "security": "Lösenord och säkerhet",
+        "bible": "Läs Bibeln"
+      },
+      "account": {
+        "title": "Ditt konto",
+        "email": "E-post",
+        "emailNote": "Privat – visas aldrig på din profil",
+        "memberSince": "Medlem sedan",
+        "roles": "Kontotyp",
+        "visibility": "Profilens synlighet",
+        "manage": "Hantera kontot"
+      },
+      "upcoming": {
+        "title": "På väg till One in Christ",
+        "description": "Funktionen byggs och visas här när den lanseras.",
+        "badge": "Kommande",
+        "grow": {
+          "title": "Väx i tron",
+          "description": "Bibelstudier, kurser och lärjungavägar för varje skede av tron.",
+          "link": "Förhandsvisa Väx i tron"
+        }
+      },
+      "plans": {
+        "title": "Bibelläsningsplaner",
+        "empty": "Läs lite i Bibeln varje dag. Välj en plan så visas dina framsteg här.",
+        "cta": "Hitta en läsplan"
+      },
+      "bible": {
+        "continue": "Fortsätt läsa",
+        "start": "Börja läsa Bibeln",
+        "startText": "Öppna ett kapitel så sparas din plats här.",
+        "open": "Öppna {reference}",
+        "startCta": "Öppna Bibeln",
+        "last": "Senast öppnat i {translation}.",
+        "study": "Anteckningar, markeringar och bokmärken"
+      }
+    },
+    "profilePage": {
+      "eyebrow": "Min profil",
+      "noBio": "Du har inte skrivit någon presentation ännu.",
+      "noUsername": "Välj ett användarnamn för att få en egen profiladress.",
+      "addDetails": "Lägg till uppgifter",
+      "publicLink": "Se vad andra ser",
+      "edit": "Redigera profilen",
+      "privacy": "Integritetsinställningar",
+      "visibility": "Synlig för: {label}",
+      "location": "Plats",
+      "joined": "Gick med",
+      "futureTitle": "Aktivitet",
+      "futureBody": "Välj ett användarnamn för att börja skriva i gemenskapen. Dina inlägg visas på din offentliga profil."
+    },
+    "memberProfile": {
+      "joined": "Medlem sedan {date}",
+      "ownerNote": "Så här ser din profil ut för dem som får se den.",
+      "ownerPrivate": "Din profil är privat, så bara du kan se den här sidan.",
+      "editLink": "Redigera profilen",
+      "notFound": {
+        "title": "Profilen är inte tillgänglig",
+        "body": "Profilen finns inte, eller så har ägaren inte valt att dela den med dig.",
+        "signInHint": "Vissa profiler är bara synliga för inloggade medlemmar.",
+        "login": "Logga in",
+        "home": "Till startsidan",
+        "community": "Till gemenskapen"
+      }
+    },
+    "settings": {
+      "eyebrow": "Konto",
+      "title": "Inställningar",
+      "description": "Hantera din profil, din integritet och ditt konto.",
+      "navLabel": "Inställningar, avdelningar",
+      "nav": {
+        "overview": "Översikt",
+        "profile": "Profil",
+        "privacy": "Integritet",
+        "language": "Språk",
+        "notifications": "Aviseringar",
+        "security": "Säkerhet",
+        "account": "Konto",
+        "safety": "Trygghet"
+      },
+      "overview": {
+        "profile": "Din offentliga profil: användarnamn, presentation och plats.",
+        "privacy": "Vem som kan se din profil, och vad de ser.",
+        "language": "Språket du vill använda.",
+        "notifications": "Hur One in Christ får kontakta dig.",
+        "security": "Ditt lösenord och dina inloggade enheter.",
+        "account": "Namn, bild, e-post, språk, tidszon – och radering av kontot.",
+        "safety": "Blockerade och tystade medlemmar och modereringsbeslut."
+      },
+      "profile": {
+        "title": "Profil",
+        "description": "Vad andra medlemmar ser på din profil.",
+        "detailsTitle": "Profiluppgifter",
+        "accountHint": "Ditt namn och din profilbild finns i <link>Kontoinställningar</link>."
+      },
+      "privacy": {
+        "title": "Integritet",
+        "description": "Välj vem som kan se din profil och vad de kan se.",
+        "visibility": "Vem som kan se din profil",
+        "fields": "Vad andra kan se",
+        "showBio": "Visa min presentation",
+        "showBioHint": "När det är avstängt är presentationen bara synlig för dig.",
+        "showCountry": "Visa mitt land och min stad",
+        "showCountryHint": "När det är avstängt är platsen bara synlig för dig.",
+        "discoverable": "Låt andra hitta min profil",
+        "discoverableHint": "Tillåt att din profil visas i kommande medlemssökning och i sökmotorer som Google. Går bara att välja när profilen är offentlig.",
+        "alwaysPrivate": "Din e-postadress visas aldrig på profilen, vad du än väljer här."
+      },
+      "language": {
+        "title": "Språk",
+        "description": "Välj språket du vill använda på One in Christ.",
+        "label": "Önskat språk",
+        "available": "Tillgängliga nu",
+        "planned": "Kommer snart",
+        "note": "Språk under ”Kommer snart” är inte översatta ännu. Vi sparar ditt val och använder det så snart språket är tillgängligt."
+      },
+      "notifications": {
+        "title": "Aviseringar",
+        "description": "Välj hur One in Christ får kontakta dig.",
+        "email": "E-postaviseringar",
+        "emailHint": "Enstaka mejl om nya funktioner och ditt konto. Nödvändiga mejl, till exempel för återställning av lösenord, skickas alltid.",
+        "inApp": "Aviseringar på webbplatsen",
+        "inAppHint": "Aviseringar inne i One in Christ, när funktionen lanseras.",
+        "note": "Vi skickar inga aviseringar ännu. Dina val börjar gälla när vi gör det."
+      },
+      "security": {
+        "title": "Säkerhet",
+        "description": "Håll ditt konto säkert.",
+        "emailTitle": "E-postadress",
+        "emailNote": "Din e-postadress används för inloggning och visas aldrig på profilen. Du kan ändra den i Inställningar → Konto.",
+        "passwordTitle": "Byt lösenord",
+        "passwordDescription": "Du förblir inloggad på den här enheten. Andra enheter loggas ut.",
+        "currentPassword": "Nuvarande lösenord",
+        "newPassword": "Nytt lösenord",
+        "confirmPassword": "Bekräfta nytt lösenord",
+        "submit": "Uppdatera lösenordet",
+        "submitting": "Uppdaterar…",
+        "success": "Lösenordet har ändrats och dina andra enheter har loggats ut.",
+        "sessionsTitle": "Logga ut överallt",
+        "sessionsBody": "Logga ut från One in Christ på alla enheter, även den här. Användbart om du har använt en delad eller borttappad enhet.",
+        "sessionsCta": "Logga ut från alla enheter",
+        "emailLink": "Byt e-postadress"
+      },
+      "account": {
+        "title": "Konto",
+        "description": "Dina personuppgifter, din e-postadress för inloggning och dina kontouppgifter.",
+        "personalTitle": "Personuppgifter",
+        "personalDescription": "Ditt namn visas på din profil och dina inlägg. Tidszonen används för läsplaner och påminnelser.",
+        "photoTitle": "Profilbild",
+        "timezone": "Tidszon",
+        "timezoneHint": "Hämtades från din enhet när du gick med. Klockan är {time} där nu.",
+        "language": "Önskat språk",
+        "emailTitle": "E-postadress",
+        "emailCurrent": "Nuvarande adress",
+        "emailNote": "Används för inloggning och visas aldrig på profilen. Ange den nya adressen och ditt lösenord för att ändra den. Vi skickar en bekräftelselänk; ändringen sker först när den är bekräftad.",
+        "emailNew": "Ny e-postadress",
+        "emailPassword": "Ditt lösenord",
+        "emailSubmit": "Byt e-postadress",
+        "emailSubmitting": "Skickar bekräftelse…",
+        "emailSuccess": "Leta efter en bekräftelselänk i {email}. Om säkert e-postbyte är aktiverat får du även en länk till din nuvarande adress – öppna båda för att slutföra.",
+        "emailChanged": {
+          "title": "E-postbekräftelsen är mottagen",
+          "body": "Om du ombads bekräfta från båda adresserna, se till att du har öppnat båda länkarna. Din e-postadress nedan uppdateras när ändringen är klar."
+        },
+        "detailsTitle": "Kontouppgifter",
+        "createdAt": "Kontot skapades",
+        "status": "Kontostatus",
+        "statuses": {
+          "active": "Aktivt",
+          "suspended": "Avstängt",
+          "deactivated": "Inaktiverat"
+        },
+        "userId": "Konto-ID",
+        "dangerTitle": "Radera kontot",
+        "dangerDescription": "Radera ditt konto och din profil på One in Christ permanent.",
+        "warningTitle": "Det går inte att ångra",
+        "consequences": [
+          "Din profil, ditt användarnamn, din profilbild och dina inställningar raderas permanent.",
+          "Ditt användarnamn kan senare bli ledigt för någon annan.",
+          "Du loggas ut på alla enheter.",
+          "Du kan skapa ett nytt konto senare, men inget från det här kontot kan återställas."
+        ],
+        "retentionTitle": "Vad som kan sparas en begränsad tid",
+        "retention": [
+          "Säkerhets- och inloggningsloggar hos vår leverantör av inloggning, som skydd mot missbruk.",
+          "Säkerhetskopior av databasen, som ersätts löpande.",
+          "Allt som vi enligt lag måste spara."
+        ],
+        "retentionNote": "Lagringstiderna anges i den slutliga integritetspolicyn, som är under juridisk granskning.",
+        "formTitle": "Bekräfta raderingen",
+        "password": "Ditt lösenord",
+        "confirmation": "Skriv {word} för att bekräfta",
+        "submit": "Radera mitt konto permanent",
+        "submitting": "Raderar ditt konto…"
+      },
+      "safety": {
+        "title": "Trygghet",
+        "description": "Hantera vilka du har blockerat eller tystat, och se modereringsbeslut om ditt innehåll."
+      }
+    }
+  },
+  "Social": {
+    "common": {
+      "close": "Stäng",
+      "cancel": "Avbryt"
+    },
+    "nav": {
+      "label": "Gemenskap",
+      "feed": "Hemflöde",
+      "explore": "Utforska",
+      "following": "Följer",
+      "create": "Skapa inlägg",
+      "notifications": "Aviseringar",
+      "bookmarks": "Bokmärken",
+      "profile": "Min profil",
+      "settings": "Inställningar",
+      "moderation": "Moderering",
+      "guidelines": "Riktlinjer",
+      "newPost": "Nytt inlägg",
+      "unread": "{count, plural, one {# oläst avisering} other {# olästa aviseringar}}",
+      "joinTitle": "Gå med i gemenskapen",
+      "joinText": "Skapa ett gratis konto för att dela uppmuntran, följa andra troende och delta i samtalet.",
+      "joinCta": "Skapa konto",
+      "loginCta": "Logga in",
+      "bottomLabel": "Genvägar i gemenskapen",
+      "home": "Hem",
+      "post": "Nytt inlägg",
+      "alerts": "Aviseringar",
+      "me": "Profil",
+      "login": "Logga in"
+    },
+    "tabs": {
+      "label": "Flöden",
+      "for_you": "För dig",
+      "following": "Följer",
+      "latest": "Senaste",
+      "for_youHint": "Dina inlägg, personer du följer och offentliga inlägg om ämnen du har valt. Nyast först.",
+      "followingHint": "Inlägg från personer du följer, nyast först.",
+      "latestHint": "Alla inlägg du kan se, nyast först."
+    },
+    "feed": {
+      "title": "Gemenskap",
+      "description": "Berätta vad Gud gör, uppmuntra varandra och väx tillsammans i Kristus.",
+      "createCta": "Nytt inlägg",
+      "listLabel": "Inlägg",
+      "loadMore": "Visa fler inlägg",
+      "loading": "Laddar…",
+      "loadMoreError": "Det gick inte att ladda fler inlägg. Försök igen.",
+      "end": "Du har sett allt.",
+      "emptyTitle": "Inga inlägg här ännu",
+      "emptyText": "När medlemmar delar vittnesbörd, bibelverser och uppmuntran visas de här.",
+      "emptyCta": "Skriv det första inlägget",
+      "emptyFollowingTitle": "Ditt flöde är tomt",
+      "emptyFollowingText": "Följ medlemmar för att se deras inlägg här. Utforska gemenskapen för att hitta personer att följa.",
+      "exploreCta": "Utforska gemenskapen",
+      "joinCta": "Skapa ett gratis konto",
+      "loginCta": "Logga in",
+      "visitorTitle": "Välkommen till gemenskapen One in Christ",
+      "visitorText": "Du läser offentliga inlägg. Skapa ett gratis konto för att skriva egna, följa andra troende, kommentera och spara inlägg.",
+      "errorTitle": "Det gick inte att ladda inläggen",
+      "errorText": "Försök igen om en stund.",
+      "unavailableTitle": "Gemenskapen är inte tillgänglig ännu",
+      "unavailableText": "Inläggen lagras i vår databas, som ännu inte är ansluten till webbplatsen. Titta in igen snart.",
+      "removed": {
+        "deleted": "Ditt inlägg har raderats.",
+        "muted": "Tystad. Du ser inte personens inlägg i dina flöden.",
+        "blocked": "Blockerad. Ni ser inte varandras inlägg."
+      }
+    },
+    "categories": {
+      "faith": "Tro",
+      "testimonies": "Vittnesbörd",
+      "bible_verses": "Bibelverser",
+      "encouragement": "Uppmuntran",
+      "prayer_encouragement": "Bön och uppmuntran",
+      "bible_study": "Bibelstudium",
+      "worship": "Lovsång",
+      "christian_living": "Kristet liv",
+      "evangelism": "Evangelisation",
+      "questions": "Frågor och samtal"
+    },
+    "kinds": {
+      "text": "Inlägg",
+      "image": "Foto",
+      "bible_verse": "Bibelvers",
+      "testimony": "Vittnesbörd"
+    },
+    "visibility": {
+      "public": "Offentligt",
+      "followers": "Följare",
+      "private": "Bara jag",
+      "publicHint": "Alla som kan se din profil. Om profilen är offentlig kan även besökare utan konto läsa.",
+      "followersHint": "Bara personer som följer dig.",
+      "privateHint": "Bara du. Användbart som en personlig dagbok."
+    },
+    "post": {
+      "formerMember": "Tidigare medlem",
+      "edited": "Redigerat",
+      "visibleTo": "Synligt för: {visibility}",
+      "like": "Gilla",
+      "unlike": "Sluta gilla",
+      "likes": "{count, plural, =0 {Inga gilla-markeringar} one {# gilla-markering} other {# gilla-markeringar}}",
+      "comments": "{count, plural, =0 {Inga kommentarer} one {# kommentar} other {# kommentarer}}",
+      "share": "Dela",
+      "shareTitle": "Ett inlägg av {name} på One in Christ",
+      "copied": "Länken har kopierats.",
+      "copyFailed": "Länken kunde inte kopieras.",
+      "save": "Spara som bokmärke",
+      "unsave": "Ta bort bokmärket",
+      "savedMessage": "Sparat bland dina bokmärken.",
+      "unsavedMessage": "Borttaget från dina bokmärken.",
+      "moreActions": "Fler alternativ",
+      "edit": "Redigera inlägget",
+      "delete": "Radera inlägget",
+      "deleteTitle": "Radera inlägget?",
+      "deleteText": "Inlägget och dess bilder, kommentarer och gilla-markeringar raderas. Det går inte att ångra.",
+      "report": "Anmäl inlägget",
+      "mute": "Tysta {name}",
+      "block": "Blockera {name}",
+      "mutedMessage": "Du har tystat {name}.",
+      "readMore": "Läs mer",
+      "openImage": "Öppna bild {index} av {total} i full storlek",
+      "status": {
+        "published": "Publicerat",
+        "pending_review": "Väntar på granskning.",
+        "hidden": "Dolt av en moderator.",
+        "removed": "Borttaget av en moderator."
+      },
+      "statusHint": "Bara du kan se inlägget. Du kan läsa skälet och överklaga i <link>Trygghetsinställningar</link>.",
+      "openPassage": "Läs {reference} i Bibeln",
+      "quotedFrom": "Citat ur: {attribution}"
+    },
+    "postPage": {
+      "title": "Inlägg",
+      "documentTitle": "{name}: ”{excerpt}” · One in Christ",
+      "backToFeed": "Tillbaka till flödet",
+      "notFoundTitle": "Inlägget är inte tillgängligt",
+      "notFoundText": "Det kan ha raderats, eller så delas det bara med vissa medlemmar.",
+      "login": "Logga in"
+    },
+    "composer": {
+      "title": "Skapa ett inlägg",
+      "description": "Dela ett vittnesbörd, en bibelvers, en uppmuntran eller en fråga att samtala om.",
+      "editTitle": "Redigera inlägg",
+      "modeLabel": "Skriv eller förhandsgranska",
+      "write": "Skriv",
+      "preview": "Förhandsgranska",
+      "kindLabel": "Vad vill du dela?",
+      "kinds": {
+        "text": "Inlägg",
+        "testimony": "Vittnesbörd",
+        "bible_verse": "Bibelvers"
+      },
+      "contentLabel": {
+        "text": "Ditt inlägg",
+        "testimony": "Ditt vittnesbörd",
+        "bible_verse": "Versen och dina tankar (valfritt)"
+      },
+      "contentPlaceholder": {
+        "text": "Dela en uppmuntran, en reflektion eller en fråga…",
+        "testimony": "Berätta vad Gud har gjort i ditt liv…",
+        "bible_verse": "Skriv versen och vad den betyder för dig…"
+      },
+      "contentHint": "Lägg till #hashtaggar så att andra hittar inlägget. Länkar visas som vanliga länkar.",
+      "remaining": "{count, plural, one {# tecken kvar} other {# tecken kvar}}",
+      "verseLabel": "Bibelställe",
+      "versePlaceholder": "t.ex. John 3:16 (WEB)",
+      "verseHint": "Bok, kapitel och vers, och översättningen om du vill.",
+      "imagesLabel": "Bilder",
+      "optional": "(valfritt)",
+      "imagesHint": "Högst {max} bilder: JPEG, PNG eller WebP. Storleken ändras i webbläsaren och platsinformation tas bort.",
+      "addImages": "Lägg till bilder",
+      "processing": "Förbereder bilder…",
+      "removeImage": "Ta bort bild {index}",
+      "altLabel": "Beskriv bild {index} för den som inte kan se den",
+      "altPlaceholder": "t.ex. Vår kyrkokör sjunger på påskdagen",
+      "editImagesHint": "Du kan ta bort bilder eller ändra deras beskrivningar. Skapa ett nytt inlägg för att lägga till bilder.",
+      "categoryLabel": "Kategori",
+      "visibilityLabel": "Vem kan se detta?",
+      "previewTitle": "Förhandsgranskning",
+      "previewEmpty": "Inget skrivet ännu.",
+      "previewImages": "{count, plural, one {# bild bifogad} other {# bilder bifogade}}",
+      "previewVisibility": "Synligt för: {visibility}",
+      "guidelines": "Följ våra <link>riktlinjer för gemenskapen</link>.",
+      "publish": "Publicera",
+      "publishing": "Sparar…",
+      "save": "Spara ändringar",
+      "cancel": "Avbryt",
+      "backToFeed": "Tillbaka till flödet",
+      "cannotEditTitle": "Du kan inte redigera inlägget",
+      "cannotEditText": "Bara författaren kan redigera ett inlägg, och inlägg som moderatorer har dolt kan inte redigeras.",
+      "needUsernameTitle": "Välj ett användarnamn först",
+      "needUsernameText": "Användarnamnet är din adress i gemenskapen och visas vid dina inlägg.",
+      "needUsernameCta": "Välj ett användarnamn",
+      "restrictedTitle": "Ditt konto kan inte publicera just nu",
+      "restrictedText": "En administratör har pausat inlägg och kommentarer för ditt konto till och med {date, date, long}. Du kan läsa skälet och överklaga i Trygghetsinställningar."
+    },
+    "comments": {
+      "heading": "{count, plural, =0 {Kommentarer} one {# kommentar} other {# kommentarer}}",
+      "empty": "Inga kommentarer ännu. Bli den första att uppmuntra.",
+      "addLabel": "Skriv en kommentar",
+      "replyLabel": "Svara {name}",
+      "submit": "Kommentera",
+      "reply": "Svara",
+      "cancel": "Avbryt",
+      "save": "Spara",
+      "edit": "Redigera kommentaren",
+      "editLabel": "Redigera din kommentar",
+      "edited": "redigerad",
+      "delete": "Radera kommentaren",
+      "deleteTitle": "Radera kommentaren?",
+      "deleteText": "Kommentaren och svaren på den raderas. Det går inte att ångra.",
+      "report": "Anmäl kommentaren",
+      "moreActions": "Alternativ för kommentaren",
+      "remaining": "{count, plural, one {# tecken kvar} other {# tecken kvar}}",
+      "moreReplies": "{count, plural, one {Visa # svar till} other {Visa # svar till}}",
+      "loadMore": "Visa fler kommentarer",
+      "loading": "Laddar…",
+      "loadError": "Det gick inte att ladda fler kommentarer. Försök igen.",
+      "signIn": "<link>Logga in</link> för att delta i samtalet.",
+      "restricted": "Ditt konto kan inte kommentera just nu. Se Trygghetsinställningar för mer information.",
+      "moderated": "En moderator har dolt kommentaren. Bara du kan se den. <link>Se varför</link>",
+      "formerMember": "Tidigare medlem"
+    },
+    "people": {
+      "follow": "Följ",
+      "following": "Följer",
+      "followName": "Följ {name}",
+      "unfollowName": "Sluta följa {name}"
+    },
+    "profile": {
+      "posts": "{count, plural, one {inlägg} other {inlägg}}",
+      "followers": "{count, plural, one {följare} other {följare}}",
+      "followingCount": "följer",
+      "followsYou": "Följer dig",
+      "newPost": "Nytt inlägg",
+      "yourPosts": "Dina inlägg",
+      "postsBy": "Inlägg av {name}",
+      "noPostsTitle": "Inga inlägg ännu",
+      "noPostsText": "När medlemmen delar inlägg som du kan se visas de här.",
+      "noOwnPostsTitle": "Du har inte skrivit något ännu",
+      "noOwnPostsText": "Dela ett vittnesbörd, en bibelvers eller ett uppmuntrande ord.",
+      "blockedTitle": "Du har blockerat medlemmen",
+      "blockedText": "Ni ser inte varandras inlägg och kan inte följa varandra eller kommentera hos varandra.",
+      "followersTitle": "Personer som följer {name}",
+      "followingTitle": "Personer som {name} följer",
+      "followersHint": "Medlemmar med privata profiler visas inte.",
+      "followingHint": "Medlemmar med privata profiler visas inte.",
+      "followersEmpty": "Inga följare att visa.",
+      "followingEmpty": "Följer ingen ännu.",
+      "listsLabel": "Följare och följer",
+      "backToProfile": "Tillbaka till {name}",
+      "older": "Visa fler",
+      "removeFollower": "Ta bort {name} från dina följare",
+      "followerRemoved": "{name} följer dig inte längre."
+    },
+    "explore": {
+      "title": "Utforska",
+      "description": "Hitta vittnesbörd, bibelverser, uppmuntran, samtal och medlemmar att följa.",
+      "tabsLabel": "Utforska efter",
+      "tabs": {
+        "popular": "Mest gillat i veckan",
+        "recent": "Nyast",
+        "testimonies": "Vittnesbörd",
+        "bible_verses": "Bibelverser",
+        "encouragement": "Uppmuntran",
+        "questions": "Samtal"
+      },
+      "tabHints": {
+        "popular": "Offentliga inlägg från de senaste 7 dagarna, ordnade efter antal gilla-markeringar.",
+        "recent": "Offentliga inlägg, nyast först.",
+        "testimonies": "Offentliga vittnesbörd, nyast först.",
+        "bible_verses": "Offentliga inlägg med bibelverser, nyast först.",
+        "encouragement": "Offentliga uppmuntrande inlägg, nyast först.",
+        "questions": "Offentliga frågor och samtal, nyast först."
+      },
+      "categoryHint": "Offentliga inlägg i {category}, nyast först.",
+      "allCategories": "Se alla kategorier",
+      "postsHeading": "Inlägg",
+      "tagsTitle": "Veckans hashtaggar",
+      "tagsHint": "Mest använda i offentliga inlägg de senaste 7 dagarna.",
+      "peopleTitle": "Medlemmar att upptäcka",
+      "peopleHint": "Medlemmar du inte följer ännu, de med flest följare först.",
+      "emptyTitle": "Inget här ännu",
+      "emptyText": "Inga offentliga inlägg i den här delen ännu.",
+      "emptyPopular": "Inga offentliga inlägg har gillats de senaste 7 dagarna.",
+      "searchTypesLabel": "Sökresultat",
+      "searchTypes": {
+        "all": "Allt",
+        "posts": "Inlägg",
+        "people": "Personer",
+        "tags": "Hashtaggar"
+      },
+      "resultsFor": "Resultat för ”{query}”",
+      "peopleResults": "Personer",
+      "tagResults": "Hashtaggar",
+      "postResults": "Inlägg",
+      "tagPosts": "{count, plural, one {# inlägg} other {# inlägg}}",
+      "tooShort": "Skriv minst 2 tecken för att söka efter personer.",
+      "noPeople": "Inga medlemmar hittades. Privata profiler visas aldrig i sökningen.",
+      "noTags": "Inga hashtaggar hittades.",
+      "noPostsTitle": "Inga inlägg hittades",
+      "noPostsText": "Prova andra eller färre ord."
+    },
+    "search": {
+      "label": "Sök i gemenskapen",
+      "placeholder": "Sök personer, inlägg, #hashtaggar"
+    },
+    "discovery": {
+      "tagsTitle": "Veckans hashtaggar",
+      "tagsHint": "Mest använda i offentliga inlägg de senaste 7 dagarna.",
+      "posts": "{count, plural, one {# inlägg} other {# inlägg}}",
+      "peopleTitle": "Medlemmar att upptäcka",
+      "peopleHint": "Medlemmar du inte följer ännu, de med flest följare först.",
+      "guidelinesTitle": "Riktlinjer för gemenskapen",
+      "guidelinesText": "Så håller vi det här till en trygg och uppmuntrande plats."
+    },
+    "hashtag": {
+      "eyebrow": "Hashtagg",
+      "documentTitle": "#{tag} · One in Christ",
+      "description": "Inlägg med hashtaggen som du kan se, nyast först.",
+      "emptyTitle": "Inga inlägg med hashtaggen ännu",
+      "emptyText": "Använd den i ett inlägg för att starta samtalet.",
+      "invalidTitle": "Det är ingen giltig hashtagg",
+      "invalidText": "Hashtaggar består av bokstäver, siffror och understreck, högst 50 tecken."
+    },
+    "bookmarks": {
+      "title": "Bokmärken",
+      "description": "Inlägg du har sparat. Bara du kan se dina bokmärken.",
+      "emptyTitle": "Inga bokmärken ännu",
+      "emptyText": "Tryck på bokmärkesikonen vid ett inlägg för att spara det här."
+    },
+    "notifications": {
+      "title": "Aviseringar",
+      "description": "Gilla-markeringar, kommentarer, svar, nya följare och modereringsbeslut. Välj vad du vill få i <link>aviseringsinställningarna</link>.",
+      "markAll": "Markera alla som lästa",
+      "allRead": "Alla aviseringar är markerade som lästa.",
+      "error": "Något gick fel. Försök igen.",
+      "unread": "Oläst",
+      "unreadCount": "{count, plural, =0 {Inga olästa aviseringar} one {# oläst} other {# olästa}}",
+      "someone": "Någon",
+      "generic": "Avisering",
+      "loadMore": "Visa äldre aviseringar",
+      "emptyTitle": "Inga aviseringar ännu",
+      "emptyText": "När någon följer dig, gillar ditt inlägg eller svarar dig ser du det här.",
+      "reason": "Skäl: {reason}",
+      "types": {
+        "post_like": "{name} gillade ditt inlägg",
+        "new_follower": "{name} började följa dig",
+        "post_comment": "{name} kommenterade ditt inlägg",
+        "comment_reply": "{name} svarade på din kommentar",
+        "moderation_action": "En moderator har vidtagit en åtgärd mot ditt innehåll: {action}",
+        "appeal_upheld": "Ditt överklagande har granskats. Beslutet står fast.",
+        "appeal_reversed": "Ditt överklagande godkändes. Beslutet har ändrats."
+      }
+    },
+    "report": {
+      "title": {
+        "post": "Anmäl inlägget",
+        "comment": "Anmäl kommentaren",
+        "profile": "Anmäl medlemmen"
+      },
+      "description": "Berätta vad som är fel. En moderator granskar din anmälan.",
+      "reasonLabel": "Skäl",
+      "reasons": {
+        "harassment": {
+          "label": "Trakasserier eller mobbning",
+          "hint": "Förolämpningar, hot eller att någon blir utpekad."
+        },
+        "hate": {
+          "label": "Hat eller hot",
+          "hint": "Hot om våld eller hat mot en grupp, även religiöst hat."
+        },
+        "spam": {
+          "label": "Skräppost",
+          "hint": "Upprepad, vilseledande eller oönskad reklam."
+        },
+        "impersonation": {
+          "label": "Falsk identitet",
+          "hint": "Någon utger sig för att vara en annan person, församling eller organisation."
+        },
+        "sexual": {
+          "label": "Sexuellt eller olämpligt innehåll",
+          "hint": "Sexuellt innehåll, nakenhet eller utnyttjande."
+        },
+        "misinformation": {
+          "label": "Farlig felinformation",
+          "hint": "Falska påståenden som kan orsaka verklig skada, till exempel för hälsa eller säkerhet."
+        },
+        "scam": {
+          "label": "Bedrägeri",
+          "hint": "Begäran om pengar, falska insamlingar eller nätfiske."
+        },
+        "other": {
+          "label": "Något annat",
+          "hint": "Beskriv det nedan."
+        }
+      },
+      "detailsLabel": "Detaljer",
+      "optional": "(valfritt)",
+      "privacy": "Medlemmen ser inte vem som anmälde. Respektfull teologisk oenighet är inget skäl att anmäla. Se våra <link>riktlinjer för gemenskapen</link>.",
+      "submit": "Skicka anmälan",
+      "sending": "Skickar…",
+      "cancel": "Avbryt",
+      "close": "Stäng",
+      "doneTitle": "Tack för din anmälan",
+      "doneText": "En moderator granskar den. Om innehållet bryter mot riktlinjerna vidtar vi åtgärder."
+    },
+    "safety": {
+      "menuLabel": "Fler alternativ för {name}",
+      "report": "Anmäl",
+      "mute": "Tysta",
+      "unmute": "Sluta tysta",
+      "block": "Blockera",
+      "unblock": "Avblockera",
+      "unblockName": "Avblockera {name}",
+      "muted": "Du har tystat {name}.",
+      "unmuted": "Du tystar inte längre {name}.",
+      "blocked": "Du har blockerat {name}.",
+      "unblocked": "Du har avblockerat {name}.",
+      "blockTitle": "Blockera {name}?",
+      "blockText": "Ni ser inte varandras inlägg eller kommentarer, ni slutar följa varandra och ingen av er kan följa, gilla eller kommentera den andras inlägg. Personen får inte veta att du har blockerat.",
+      "since": "Sedan {date}",
+      "blockedTitle": "Blockerade medlemmar",
+      "blockedHint": "Blockerade medlemmar kan inte se dina inlägg eller kontakta dig, och du ser inte deras.",
+      "blockedEmpty": "Du har inte blockerat någon.",
+      "mutedTitle": "Tystade medlemmar",
+      "mutedHint": "Tystade medlemmars inlägg döljs i dina flöden. De får inte veta det.",
+      "mutedEmpty": "Du har inte tystat någon.",
+      "decisionsTitle": "Modereringsbeslut",
+      "decisionsHint": "Beslut om dina inlägg, dina kommentarer eller ditt konto. Du kan begära en omprövning av varje beslut. Se våra <link>riktlinjer för gemenskapen</link>.",
+      "restrictedTitle": "Publicering är pausad",
+      "restrictedText": "Du kan inte publicera inlägg eller kommentarer till och med {date, date, long}. Du kan fortfarande läsa, följa och spara inlägg."
+    },
+    "appeals": {
+      "none": "Inga modereringsbeslut om ditt innehåll.",
+      "reason": "Angivet skäl: {reason}",
+      "viewContent": "Visa innehållet",
+      "appeal": "Begär omprövning",
+      "label": "Varför bör beslutet omprövas?",
+      "hint": "En annan moderator eller en administratör granskar det.",
+      "submit": "Skicka överklagandet",
+      "cancel": "Avbryt",
+      "sent": "Ditt överklagande har skickats. Du får en avisering när det har granskats.",
+      "status": {
+        "open": "Överklagandet väntar på granskning",
+        "upheld": "Överklagandet är granskat: beslutet står fast",
+        "reversed": "Överklagandet godkändes: beslutet har ändrats"
+      }
+    },
+    "moderation": {
+      "eyebrow": "Personal",
+      "title": "Moderering",
+      "description": "Granska anmälningar och överklaganden. Varje åtgärd kräver ett skäl, registreras och förklaras för medlemmen.",
+      "statusLabel": "Anmälans status",
+      "forbiddenTitle": "Du har inte tillgång till modereringen",
+      "forbiddenText": "Sidan är bara för moderatorer och administratörer.",
+      "reportsTitle": "Anmälningar",
+      "noReports": "Inga anmälningar här.",
+      "appealsTitle": "Överklaganden",
+      "noAppeals": "Inga öppna överklaganden.",
+      "historyTitle": "Senaste åtgärderna",
+      "noHistory": "Inga åtgärder ännu.",
+      "history": {
+        "when": "När",
+        "action": "Åtgärd",
+        "member": "Medlem",
+        "moderator": "Moderator",
+        "reason": "Skäl"
+      },
+      "targets": {
+        "post": "Inlägg",
+        "comment": "Kommentar",
+        "profile": "Profil"
+      },
+      "reportStatus": {
+        "open": "Öppna",
+        "actioned": "Åtgärdade",
+        "dismissed": "Avvisade"
+      },
+      "contentStatus": {
+        "published": "Publicerat",
+        "pending_review": "Väntar på granskning",
+        "hidden": "Dolt",
+        "removed": "Borttaget"
+      },
+      "reportedAt": "Anmält {date}",
+      "reporter": "Anmält av @{name}",
+      "deletedAccount": "raderat konto",
+      "openReports": "{count} öppna anmälningar",
+      "details": "Anmälarens beskrivning:",
+      "reportedMember": "Anmäld medlem:",
+      "contentGone": "Innehållet finns inte längre.",
+      "openImage": "Öppna bilden",
+      "viewInContext": "Visa i sitt sammanhang",
+      "resolution": "Beslutsanteckning: {note}",
+      "reasonLabel": "Skäl till ditt beslut",
+      "reasonHint": "Krävs för alla åtgärder utom att avvisa. Medlemmen ser skälet.",
+      "restrictDays": "Begränsningens längd",
+      "days": "{count, plural, one {# dag} other {# dagar}}",
+      "buttons": {
+        "dismiss_report": "Avvisa anmälan",
+        "hide_post": "Dölj inlägget",
+        "remove_post": "Ta bort inlägget",
+        "restore_post": "Återställ inlägget",
+        "hide_comment": "Dölj kommentaren",
+        "remove_comment": "Ta bort kommentaren",
+        "restore_comment": "Återställ kommentaren",
+        "restrict_account": "Begränsa kontot",
+        "lift_restriction": "Häv begränsningen"
+      },
+      "done": {
+        "dismiss_report": "Anmälan har avvisats.",
+        "hide_post": "Inlägget har dolts.",
+        "remove_post": "Inlägget har tagits bort.",
+        "restore_post": "Inlägget har återställts.",
+        "hide_comment": "Kommentaren har dolts.",
+        "remove_comment": "Kommentaren har tagits bort.",
+        "restore_comment": "Kommentaren har återställts.",
+        "restrict_account": "Kontot har begränsats.",
+        "lift_restriction": "Begränsningen har hävts."
+      },
+      "actions": {
+        "dismiss_report": "Anmälan avvisad",
+        "hide_post": "Inlägg dolt",
+        "remove_post": "Inlägg borttaget",
+        "restore_post": "Inlägg återställt",
+        "hide_comment": "Kommentar dold",
+        "remove_comment": "Kommentar borttagen",
+        "restore_comment": "Kommentar återställd",
+        "restrict_account": "Inlägg och kommentarer pausade",
+        "lift_restriction": "Begränsning hävd"
+      },
+      "appealFrom": "Överklagande från @{name}",
+      "decidedBy": "Ursprungligt beslut av @{name}",
+      "originalReason": "Ursprungligt skäl: {reason}",
+      "noteLabel": "Meddelande till medlemmen (valfritt)",
+      "reverse": "Ändra beslutet",
+      "uphold": "Behåll beslutet",
+      "appealReversed": "Beslutet har ändrats. Medlemmen har meddelats.",
+      "appealUpheld": "Beslutet står fast. Medlemmen har meddelats."
+    },
+    "guidelines": {
+      "eyebrow": "Gemenskap",
+      "title": "Riktlinjer för gemenskapen",
+      "intro": "One in Christ är en plats för att uppmuntra varandra och växa i tron. Riktlinjerna förklarar vad vi välkomnar, vad som inte är tillåtet och hur modereringen fungerar.",
+      "welcome": {
+        "title": "Vad vi välkomnar",
+        "text": "Vittnesbörd, bibelverser, uppmuntran, ärliga frågor, samtal och stöd i bön. Tala sanning i kärlek (Efesierbrevet 4:15).",
+        "items": [
+          "Dela dina egna erfarenheter och ord, och ange källan till andras arbete.",
+          "Ställ frågor, även svåra, med goda avsikter.",
+          "Uppmuntra och bygg upp andra."
+        ]
+      },
+      "prohibited": {
+        "title": "Vad som inte är tillåtet",
+        "text": "För allas trygghet tar vi bort innehåll och kan begränsa konton vid:",
+        "items": [
+          "Trakasserier, mobbning eller hot mot någon",
+          "Hat eller uppmaning till våld, även riktat religiöst hat",
+          "Bedrägerier, falska insamlingar och nätfiske",
+          "Att utge sig för att vara en annan person, församling eller organisation",
+          "Skräppost och upprepad oönskad reklam",
+          "Utnyttjande av någon och allt sexuellt innehåll som rör minderåriga",
+          "Sexuellt eller pornografiskt innehåll",
+          "Farlig felinformation som kan orsaka verklig skada"
+        ]
+      },
+      "disagreement": {
+        "title": "Respektfull oenighet är välkommen",
+        "text": "Kristna har olika uppfattningar i många frågor. Respektfull teologisk oenighet är inte övergrepp och är inget skäl att anmäla någon. Var oense om idéer, inte om människors värdighet."
+      },
+      "reporting": {
+        "title": "Att anmäla",
+        "text": "Använd ”Anmäl” vid ett inlägg, en kommentar eller en profil. Medlemmen får inte veta vem som anmälde. Moderatorer granskar varje anmälan; upprepade likadana anmälningar ändrar inte utfallet."
+      },
+      "decisions": {
+        "title": "Modereringsbeslut och överklaganden",
+        "text": "Moderatorer kan dölja eller ta bort innehåll, och administratörer kan tillfälligt pausa publicering för ett konto. Varje beslut har ett skäl som du ser i dina aviseringar och i Trygghetsinställningar, där du kan begära omprövning. En annan moderator eller en administratör granskar överklaganden."
+      },
+      "controls": {
+        "title": "Dina egna val",
+        "text": "Välj vem som ser varje inlägg (alla, följare eller bara du), gör din profil privat och tysta eller blockera vem du vill. Blockering stoppar all kontakt åt båda håll; tystning döljer någons inlägg i dina flöden utan att det märks."
+      },
+      "updated": "Riktlinjerna kan uppdateras när gemenskapen växer."
+    },
+    "errors": {
+      "generic": "Något gick fel. Försök igen.",
+      "notConfigured": "Gemenskapen är inte tillgänglig på webbplatsen ännu.",
+      "signInRequired": "Logga in först.",
+      "profileRequired": "Välj först ett användarnamn i profilinställningarna.",
+      "rateLimited": "Du gör det för ofta. Vänta några minuter och försök igen.",
+      "duplicatePost": "Du har redan publicerat detta nyligen.",
+      "duplicateComment": "Du har redan skrivit den kommentaren.",
+      "restricted": "Inlägg och kommentarer är pausade för ditt konto.",
+      "notFound": "Innehållet är inte tillgängligt.",
+      "forbidden": "Du har inte behörighet att göra det.",
+      "blocked": "Du kan inte ha kontakt med den här medlemmen.",
+      "ownContent": "Du kan inte göra det med ditt eget innehåll.",
+      "replyDepth": "Du kan bara svara på kommentarer på översta nivån.",
+      "emptyPost": "Skriv något eller lägg till en bild.",
+      "postTooLong": "Håll inlägget till högst {max} tecken.",
+      "commentEmpty": "Skriv en kommentar först.",
+      "commentTooLong": "Håll kommentaren till högst 1 000 tecken.",
+      "verseRequired": "Ange bibelstället, till exempel John 3:16.",
+      "verseTooLong": "Håll bibelstället till högst 80 tecken.",
+      "categoryRequired": "Välj en kategori.",
+      "visibilityInvalid": "Välj vem som kan se inlägget.",
+      "kindInvalid": "Välj vad du vill dela.",
+      "tooManyImages": "Du kan lägga till högst 4 bilder.",
+      "imageTooLarge": "Bilden är för stor, även efter storleksändring. Välj en mindre.",
+      "imageType": "Välj bilder i formatet JPEG, PNG eller WebP.",
+      "uploadFailed": "Bilderna kunde inte laddas upp. Inlägget publicerades inte. Försök igen.",
+      "altTooLong": "Håll bildbeskrivningar till högst 300 tecken.",
+      "reasonRequired": "Välj ett skäl.",
+      "detailsTooLong": "Håll texten till högst 1 000 tecken.",
+      "appealEmpty": "Förklara varför beslutet bör omprövas.",
+      "appealTooLong": "Håll överklagandet till högst 1 000 tecken.",
+      "alreadyReported": "Du har redan anmält detta. En moderator granskar det.",
+      "alreadyAppealed": "Du har redan överklagat beslutet.",
+      "independentReview": "En annan moderator måste granska överklaganden av dina egna beslut."
+    }
+  },
+  "BibleBooks": {
+    "psalm": "Psaltaren",
+    "names": {
+      "GEN": "1 Mosebok",
+      "EXO": "2 Mosebok",
+      "LEV": "3 Mosebok",
+      "NUM": "4 Mosebok",
+      "DEU": "5 Mosebok",
+      "JOS": "Josua",
+      "JDG": "Domarboken",
+      "RUT": "Rut",
+      "1SA": "1 Samuelsboken",
+      "2SA": "2 Samuelsboken",
+      "1KI": "1 Kungaboken",
+      "2KI": "2 Kungaboken",
+      "1CH": "1 Krönikeboken",
+      "2CH": "2 Krönikeboken",
+      "EZR": "Esra",
+      "NEH": "Nehemja",
+      "EST": "Ester",
+      "JOB": "Job",
+      "PSA": "Psaltaren",
+      "PRO": "Ordspråksboken",
+      "ECC": "Predikaren",
+      "SNG": "Höga visan",
+      "ISA": "Jesaja",
+      "JER": "Jeremia",
+      "LAM": "Klagovisorna",
+      "EZK": "Hesekiel",
+      "DAN": "Daniel",
+      "HOS": "Hosea",
+      "JOL": "Joel",
+      "AMO": "Amos",
+      "OBA": "Obadja",
+      "JON": "Jona",
+      "MIC": "Mika",
+      "NAM": "Nahum",
+      "HAB": "Habackuk",
+      "ZEP": "Sefanja",
+      "HAG": "Haggaj",
+      "ZEC": "Sakarja",
+      "MAL": "Malaki",
+      "MAT": "Matteus",
+      "MRK": "Markus",
+      "LUK": "Lukas",
+      "JHN": "Johannes",
+      "ACT": "Apostlagärningarna",
+      "ROM": "Romarbrevet",
+      "1CO": "1 Korinthierbrevet",
+      "2CO": "2 Korinthierbrevet",
+      "GAL": "Galaterbrevet",
+      "EPH": "Efesierbrevet",
+      "PHP": "Filipperbrevet",
+      "COL": "Kolosserbrevet",
+      "1TH": "1 Thessalonikerbrevet",
+      "2TH": "2 Thessalonikerbrevet",
+      "1TI": "1 Timoteus",
+      "2TI": "2 Timoteus",
+      "TIT": "Titus",
+      "PHM": "Filemon",
+      "HEB": "Hebreerbrevet",
+      "JAS": "Jakob",
+      "1PE": "1 Petrus",
+      "2PE": "2 Petrus",
+      "1JN": "1 Johannes",
+      "2JN": "2 Johannes",
+      "3JN": "3 Johannes",
+      "JUD": "Judas",
+      "REV": "Uppenbarelseboken"
+    }
+  },
+  "BibleReader": {
+    "nav": {
+      "label": "Bibelns avdelningar",
+      "home": "Bibelns startsida",
+      "oldTestament": "Gamla testamentet",
+      "newTestament": "Nya testamentet",
+      "books": "Alla böcker",
+      "collections": "Samlingar",
+      "search": "Sök i Bibeln",
+      "bookmarks": "Bokmärken",
+      "highlights": "Markeringar",
+      "notes": "Mina anteckningar",
+      "history": "Läshistorik",
+      "progress": "Läsframsteg",
+      "translations": "Översättningar"
+    },
+    "bar": {
+      "label": "Läskontroller",
+      "previous": "Föregående kapitel: {reference}",
+      "next": "Nästa kapitel: {reference}",
+      "previousShort": "Föregående",
+      "nextShort": "Nästa",
+      "choose": "{reference}. Välj ett annat bibelställe",
+      "translation": "Bibelöversättning",
+      "settings": "Läsinställningar",
+      "home": "Bibelns startsida",
+      "planned": "{language} (inte tillgänglig ännu)"
+    },
+    "picker": {
+      "title": "Gå till ett bibelställe",
+      "description": "Välj bok, kapitel och, om du vill, en vers.",
+      "book": "Bok",
+      "chapter": "Kapitel",
+      "verse": "Vers",
+      "anyVerse": "Kapitlets början",
+      "oldTestament": "Gamla testamentet",
+      "newTestament": "Nya testamentet",
+      "go": "Öppna bibelstället"
+    },
+    "settings": {
+      "fontSize": "Textstorlek",
+      "smaller": "Mindre text",
+      "larger": "Större text",
+      "lineSpacing": "Radavstånd",
+      "spacings": {
+        "tight": "Tätt",
+        "normal": "Lagom",
+        "wide": "Luftigt"
+      },
+      "width": "Läsbredd",
+      "widths": {
+        "narrow": "Smal",
+        "normal": "Medel",
+        "wide": "Bred"
+      },
+      "theme": "Tema",
+      "themes": {
+        "light": "Ljust",
+        "sepia": "Sepia",
+        "dark": "Mörkt"
+      },
+      "savedAccount": "Sparat i ditt konto.",
+      "savedDevice": "Sparat på den här enheten."
+    },
+    "verse": {
+      "label": "Vers {verse}",
+      "highlighted": "markerad i {color}",
+      "bookmarked": "bokmärkt",
+      "hasNote": "har en anteckning"
+    },
+    "colors": {
+      "yellow": "gult",
+      "green": "grönt",
+      "blue": "blått",
+      "pink": "rosa",
+      "purple": "lila"
+    },
+    "menu": {
+      "label": "Åtgärder för {reference}",
+      "highlight": "Markera",
+      "highlightColor": "Markera i {color}",
+      "removeHighlight": "Ta bort markeringen",
+      "bookmark": "Bokmärk",
+      "bookmarked": "Bokmärkt",
+      "note": "Lägg till anteckning",
+      "copyReference": "Kopiera bibelstället",
+      "copyText": "Kopiera versen",
+      "share": "Dela",
+      "post": "Dela i gemenskapen",
+      "close": "Stäng",
+      "signIn": "<link>Logga in</link> för att markera, bokmärka och skriva privata anteckningar."
+    },
+    "messages": {
+      "highlighted": "Markerat.",
+      "highlightRemoved": "Markeringen har tagits bort.",
+      "bookmarked": "Bokmärket har sparats.",
+      "bookmarkRemoved": "Bokmärket har tagits bort.",
+      "copiedReference": "Bibelstället har kopierats.",
+      "copiedText": "Versen har kopierats.",
+      "copiedLink": "Versen och länken har kopierats.",
+      "copyFailed": "Din webbläsare tillät inte kopiering.",
+      "noteSaved": "Anteckningen har sparats.",
+      "noteDeleted": "Anteckningen har raderats.",
+      "markedRead": "Kapitlet är markerat som läst.",
+      "markedCompleted": "Kapitlet är markerat som slutfört.",
+      "progressUndone": "Markeringen har tagits bort.",
+      "loadFailed": "Dina sparade markeringar och anteckningar kunde inte laddas. Du kan fortfarande läsa; försök igen senare."
+    },
+    "notes": {
+      "title": "Dina anteckningar till kapitlet",
+      "private": "Bara du kan se dem.",
+      "addChapter": "Lägg till en kapitelanteckning",
+      "wholeChapter": "Hela kapitlet",
+      "newTitle": "Ny anteckning till {reference}",
+      "editTitle": "Redigera anteckningen till {reference}",
+      "description": "Privat: bara du kan läsa dina anteckningar.",
+      "titleLabel": "Rubrik",
+      "optional": "(valfritt)",
+      "contentLabel": "Anteckning",
+      "save": "Spara anteckningen",
+      "saving": "Sparar…",
+      "edit": "Redigera",
+      "delete": "Radera",
+      "deleteTitle": "Radera anteckningen?",
+      "deleteText": "Det går inte att ångra.",
+      "updated": "Uppdaterad"
+    },
+    "progress": {
+      "title": "Klar med kapitlet?",
+      "hint": "Att öppna ett kapitel räknas aldrig som att läsa det. Markera det själv när du har läst.",
+      "markRead": "Markera som läst",
+      "markCompleted": "Markera som slutfört",
+      "read": "Läst",
+      "completed": "Slutfört",
+      "undo": "Ångra",
+      "completedHint": "Använd ”slutfört” när du har studerat klart ett kapitel.",
+      "guest": "<link>Skapa ett gratis konto</link> för att spara markeringar, anteckningar och din plats i Bibeln."
+    },
+    "omitted": "{count, plural, one {Vers {verses} finns} other {Verserna {verses} finns}} inte i översättningens huvudtext. Utgivaren återger {count, plural, one {den} other {dem}} bara i en fotnot.",
+    "aboutTranslation": "Om översättningen",
+    "lists": {
+      "open": "Öppna bibelstället",
+      "remove": "Ta bort",
+      "label": "Etikett",
+      "addLabel": "Lägg till etikett",
+      "editLabel": "Redigera etikett",
+      "saveLabel": "Spara",
+      "cancel": "Avbryt",
+      "changeColor": "Byt färg till {color}",
+      "textUnavailable": "Texten är inte tillgänglig just nu.",
+      "removeBookmark": "Ta bort bokmärket för {reference}",
+      "removeHighlight": "Ta bort markeringen för {reference}",
+      "removeHistory": "Ta bort {reference} från historiken",
+      "clear": "Rensa historiken",
+      "clearTitle": "Rensa din läshistorik?",
+      "clearText": "Listan över kapitel du har öppnat tas bort. Kapitel som du har markerat som lästa eller slutförda förblir markerade.",
+      "opened": "Öppnat"
+    },
+    "daily": {
+      "bookmark": "Bokmärk",
+      "bookmarked": "Bokmärkt",
+      "share": "Dela",
+      "post": "Publicera",
+      "open": "Läs hela kapitlet",
+      "copy": "Kopiera"
+    },
+    "errors": {
+      "notConfigured": "Konton är inte tillgängliga på webbplatsen ännu.",
+      "signInRequired": "Logga in för att spara.",
+      "invalidReference": "Bibelstället finns inte.",
+      "invalidInput": "Något i begäran var ogiltigt.",
+      "noteRequired": "Skriv något innan du sparar.",
+      "noteTooLong": "Anteckningar får vara högst 10 000 tecken.",
+      "titleTooLong": "Rubriker får vara högst 120 tecken.",
+      "labelTooLong": "Etiketter får vara högst 80 tecken.",
+      "notFound": "Det finns inte längre.",
+      "rateLimited": "För många ändringar på en gång. Vänta en minut och försök igen.",
+      "generic": "Det gick inte att spara. Försök igen."
+    },
+    "suggestions": {
+      "label": "Föreslagna bibelställen",
+      "passage": "Gå till bibelstället",
+      "chapters": "{count, plural, one {# kapitel} other {# kapitel}}"
+    },
+    "library": {
+      "continue": "Fortsätt läsa",
+      "continueAt": "Du öppnade senast {reference} på den här enheten.",
+      "recent": "Nyligen öppnat",
+      "clear": "Rensa",
+      "onDevice": "Finns bara på den här enheten.",
+      "favorites": "Favoritböcker",
+      "favoritesEmpty": "Öppna en bok och välj ”Favorit” för att spara den här.",
+      "favorite": "Favorit"
+    },
+    "failure": {
+      "title": "Sidan kunde inte laddas",
+      "text": "Något gick fel hos oss. Försök igen om en stund.",
+      "retry": "Försök igen",
+      "home": "Bibelns startsida"
+    }
+  },
+  "Bible": {
+    "home": {
+      "eyebrow": "Bibeln",
+      "title": "Välkommen till Guds ord",
+      "description": "Läs och sök i hela Bibeln, gratis och utan konto. Bibeltexten finns än så länge bara på engelska.",
+      "continue": "Fortsätt läsa",
+      "continueAt": "Du öppnade senast {reference} i {translation}.",
+      "startTitle": "Börja läsa",
+      "startText": "Är Bibeln ny för dig? Johannesevangeliet är en bra plats att möta Jesus.",
+      "startCta": "Läs Johannes 1",
+      "oldTestament": "39 böcker, från Första Moseboken till Malaki",
+      "newTestament": "27 böcker, från Matteus till Uppenbarelseboken",
+      "recent": "Nyligen öppnat",
+      "yourStudy": "Ditt bibelstudium",
+      "counts": {
+        "bookmarks": "{count, plural, =0 {Inga ännu} one {# vers} other {# verser}}",
+        "highlights": "{count, plural, =0 {Inga ännu} one {# vers} other {# verser}}",
+        "notes": "{count, plural, =0 {Inga ännu} one {# anteckning} other {# anteckningar}}",
+        "progress": "{count, plural, =0 {Inga kapitel markerade ännu} one {# kapitel markerat} other {# kapitel markerade}}",
+        "history": "{count, plural, =0 {Inget öppnat ännu} one {# kapitel öppnat} other {# kapitel öppnade}}"
+      },
+      "guestTitle": "Spara din plats och dina anteckningar",
+      "guestText": "Med ett gratis konto kan du markera, bokmärka, skriva privata anteckningar och fortsätta där du slutade. För att läsa behövs aldrig något konto.",
+      "guestRegister": "Skapa ett konto",
+      "guestLogin": "Logga in",
+      "translation": "Översättning",
+      "translationHint": "Används när du öppnar en bok från de här sidorna.",
+      "aboutTranslations": "Om översättningarna"
+    },
+    "daily": {
+      "title": "Dagens bibelord",
+      "unavailable": "Dagens bibelord är inte tillgängligt just nu.",
+      "unavailableCta": "Öppna Bibeln"
+    },
+    "books": {
+      "allTitle": "Alla böcker",
+      "allDescription": "De 66 böckerna i den protestantiska kanon, i sin vanliga ordning.",
+      "oldTitle": "Gamla testamentet",
+      "oldDescription": "39 böcker, från skapelsen till profeterna.",
+      "newTitle": "Nya testamentet",
+      "newDescription": "27 böcker, från Jesu liv till Uppenbarelseboken.",
+      "chapters": "{count, plural, one {# kapitel} other {# kapitel}}",
+      "groups": {
+        "law": "Lagen",
+        "history": "Historia",
+        "wisdom": "Poesi och vishet",
+        "majorProphets": "De stora profeterna",
+        "minorProphets": "De mindre profeterna",
+        "gospels": "Evangelierna",
+        "acts": "Den första kyrkan",
+        "letters": "Breven",
+        "prophecy": "Profetia"
+      },
+      "chooseChapter": "Välj ett kapitel",
+      "chapterLabel": "{book} kapitel {chapter}",
+      "previousBook": "Föregående bok",
+      "nextBook": "Nästa bok"
+    },
+    "passage": {
+      "metaTitle": "{reference} ({abbreviation})",
+      "metaDescription": "Läs {reference} i {translation}.",
+      "bookMetaTitle": "{book} ({abbreviation})",
+      "bookMetaDescription": "Välj ett kapitel i {book} att läsa i {translation}.",
+      "unavailableTitle": "Översättningen är inte tillgänglig",
+      "unavailableText": "Vi visar bara översättningar som vi har rätt att publicera. Du kan läsa det här bibelstället i {translation} i stället.",
+      "unavailableCta": "Läs {reference} i {abbreviation}"
+    },
+    "search": {
+      "title": "Sök i Bibeln",
+      "description": "Slå upp ett bibelställe, eller hitta alla verser som innehåller dina ord. Sök med engelska ord, eftersom bibeltexten är på engelska.",
+      "label": "Bibelställe, ord eller fras",
+      "placeholder": "John 3:16, Psalm 23, hope…",
+      "submit": "Sök",
+      "scopeLabel": "Sök i",
+      "scopes": {
+        "all": "Hela Bibeln",
+        "old": "Gamla testamentet",
+        "new": "Nya testamentet"
+      },
+      "tipsTitle": "Söktips",
+      "tips": {
+        "reference": "Skriv ett bibelställe, till exempel John 3:16 eller Psalm 23, för att gå direkt till det.",
+        "words": "Skriv ett eller flera engelska ord för att hitta verser som innehåller alla. ”Love” hittar också ”loved”.",
+        "phrase": "Använd citattecken för en exakt fras, till exempel ”the Lord is my shepherd”."
+      },
+      "tryLabel": "Prova",
+      "suggestions": [
+        "John 3:16",
+        "Romans 8:1",
+        "Psalm 23",
+        "Love",
+        "Faith",
+        "Hope",
+        "Forgiveness"
+      ],
+      "tooShort": "Skriv minst två bokstäver.",
+      "passage": "Bibelställe",
+      "book": "Bok",
+      "results": "{total, plural, one {# vers} other {# verser}} som innehåller {query}",
+      "inTranslation": "{translation}. Träffarna är exakta ordmatchningar i Bibelns ordning.",
+      "noneTitle": "Inga verser hittades",
+      "noneText": "Inget i {translation} innehåller alla de orden. Kontrollera stavningen eller prova färre ord.",
+      "pageTitle": "{query}: sökning",
+      "snippetsUnavailable": "Översättningens licens tillåter inte text i sökresultat."
+    },
+    "translations": {
+      "title": "Översättningar",
+      "description": "Vilka bibelöversättningar du kan läsa här, och på vilka villkor.",
+      "language": "Språk",
+      "owner": "Upphovsrätt",
+      "ownerNone": "Ingen: fri från upphovsrätt",
+      "license": "Licens",
+      "attribution": "Källangivelse",
+      "regions": "Tillgänglig i",
+      "worldwide": "Hela världen",
+      "source": "Källa",
+      "read": "Läs {abbreviation}",
+      "moreTitle": "Varför inte fler översättningar?",
+      "moreText": "De flesta moderna översättningar skyddas av upphovsrätt. Vi lägger till en först när förlaget har gett tillstånd eller när vi har kontrollerat att licensen tillåter det. Webbplatsens språk och den översättning du läser är två separata val.",
+      "planned": "Vi hoppas kunna lägga till biblar på {languages} härnäst, när vi har rätt att publicera en."
+    },
+    "lists": {
+      "filterBook": "Bok",
+      "allBooks": "Alla böcker",
+      "filterColor": "Färg",
+      "allColors": "Alla färger",
+      "apply": "Visa",
+      "failedTitle": "Det gick inte att ladda",
+      "failedText": "Försök igen om en stund.",
+      "emptyFilterTitle": "Inget här",
+      "emptyFilterText": "Inget sparat matchar filtret.",
+      "browse": "Öppna Bibeln"
+    },
+    "bookmarks": {
+      "title": "Bokmärken",
+      "description": "Verser du har sparat. Bara du kan se dem.",
+      "emptyTitle": "Inga bokmärken ännu",
+      "emptyText": "Välj en vers medan du läser och tryck på Bokmärk."
+    },
+    "highlights": {
+      "title": "Markeringar",
+      "description": "Verser du har markerat med färg. Bara du kan se dem.",
+      "emptyTitle": "Inga markeringar ännu",
+      "emptyText": "Välj en vers medan du läser och välj en färg."
+    },
+    "notes": {
+      "title": "Mina anteckningar",
+      "description": "Dina privata anteckningar. De delas eller publiceras aldrig.",
+      "searchLabel": "Sök i dina anteckningar",
+      "emptyTitle": "Inga anteckningar ännu",
+      "emptyText": "Välj en vers medan du läser och tryck på Lägg till anteckning, eller skriv en för hela kapitlet."
+    },
+    "history": {
+      "title": "Läshistorik",
+      "description": "Kapitel du har öppnat, de senaste först. Bara du kan se detta.",
+      "emptyTitle": "Inget öppnat ännu",
+      "emptyText": "Kapitel du öppnar när du är inloggad visas här."
+    },
+    "progress": {
+      "title": "Läsframsteg",
+      "description": "En privat översikt över kapitlen du har markerat. Att öppna ett kapitel räknas inte som att läsa det.",
+      "opened": "Öppnat",
+      "read": "Läst",
+      "completed": "Slutfört",
+      "lastRead": "Senast öppnat",
+      "never": "Inte ännu",
+      "booksStarted": "Påbörjade böcker",
+      "marked": "{marked} av {total} kapitel markerade",
+      "ofBible": "Kapitel i Bibeln som är markerade som lästa eller slutförda",
+      "byBook": "Böcker du har påbörjat",
+      "emptyTitle": "Inga böcker påbörjade ännu",
+      "emptyText": "Öppna ett kapitel och markera det när du har läst det.",
+      "viewChapters": "Kapitel i {book}",
+      "legend": "Förklaring",
+      "notOpened": "Inte öppnat",
+      "close": "Stäng"
+    },
+    "pagination": {
+      "label": "Sidor",
+      "previous": "Föregående",
+      "next": "Nästa",
+      "status": "Sida {page} av {pages}",
+      "page": "Sida {page}"
+    },
+    "popular": {
+      "books": "Populära böcker",
+      "featured": "Utvalda bibelställen",
+      "passages": "Populära bibelställen",
+      "reference": "{reference} ({abbreviation})",
+      "items": {
+        "creation": "Skapelsen",
+        "tenCommandments": "Tio Guds bud",
+        "shepherd": "Herren är min herde",
+        "sermon": "Bergspredikan",
+        "lordsPrayer": "Fader vår",
+        "birth": "Jesu födelse",
+        "prodigal": "Den förlorade sonen",
+        "love": "Vad kärlek är",
+        "fruit": "Andens frukt"
+      }
+    },
+    "collections": {
+      "title": "Samlingar av bibelord",
+      "description": "Några verser på ett tema, att läsa långsamt.",
+      "themes": "Teman",
+      "count": "{count, plural, one {# bibelställe} other {# bibelställen}}",
+      "items": {
+        "hope": "Hopp",
+        "peace": "Frid",
+        "forgiveness": "Förlåtelse",
+        "courage": "Mod",
+        "love": "Guds kärlek",
+        "prayer": "Bön"
+      }
+    }
+  },
+  "Reading": {
+    "tools": {
+      "label": "Läsverktyg",
+      "smaller": "Mindre text",
+      "larger": "Större text",
+      "sizeStatus": "Textstorlek {percent} %",
+      "save": "Spara",
+      "notes": "Anteckningar",
+      "share": "Dela",
+      "savedStatus": "Sparat på den här enheten",
+      "removed": "Borttaget från sparade",
+      "notStored": "Sparat tills du stänger sidan. Din webbläsare lagrar inga data.",
+      "copied": "Länken har kopierats",
+      "copiedText": "Kopierat",
+      "failed": "Det fungerade inte. Försök igen."
+    },
+    "notes": {
+      "title": "Mina anteckningar",
+      "about": "Bara du kan se den här anteckningen. Den sparas i webbläsaren på den här enheten, inte i ditt konto, och försvinner om du rensar webbläsarens data.",
+      "label": "Din anteckning",
+      "placeholder": "Vad fastnade du för?",
+      "save": "Spara anteckningen",
+      "delete": "Radera anteckningen",
+      "saved": "Sparat på den här enheten.",
+      "deleted": "Anteckningen har raderats.",
+      "notStored": "Din webbläsare lagrar inga data, så anteckningen försvinner när du stänger sidan."
+    },
+    "saved": {
+      "title": "Sparat till senare",
+      "onDevice": "Finns bara på den här enheten, inte i ditt konto.",
+      "devotional": "Andakt",
+      "article": "Artikel",
+      "remove": "Ta bort {title}"
+    }
+  },
+  "Content": {
+    "readingTime": "{minutes} min läsning",
+    "featuredLabel": "Utvalt",
+    "read": {
+      "devotional": "Läs andakten",
+      "article": "Läs artikeln"
+    },
+    "copyPassage": "Kopiera bibeltexten",
+    "copyReferences": "Kopiera alla bibelställen",
+    "passageUnavailable": "Bibeltexten kan inte visas just nu.",
+    "sample": {
+      "badge": "Exempel",
+      "pieceTitle": "Exempelinnehåll",
+      "pieceText": "Den här texten skrevs för att visa hur publiceringen på One in Christ fungerar. Den har inte granskats av någon redaktör, pastor eller teolog, och författaren är påhittad. Bibelställena citeras ur den översättning som anges bredvid dem.",
+      "listTitle": "Det här är exempel",
+      "listText": "Allt som är märkt ”Exempel” skrevs för att visa hur den här delen fungerar. Det har inte granskats redaktionellt eller teologiskt, och författarna är påhittade.",
+      "authorTitle": "Författaren är påhittad",
+      "authorText": "Namnet och presentationen hittades på för att visa hur författarsidor fungerar. De beskriver ingen verklig person."
+    },
+    "devotionals": {
+      "name": "Andakter",
+      "eyebrow": "Andakter",
+      "title": "En stilla stund med Gud",
+      "description": "Korta reflektioner över Bibeln, med en fråga att bära med dig och en bön att avsluta med. De flesta tar mindre än fem minuter.",
+      "today": "Dagens andakt",
+      "todayText": "En för varje dag. Alla här läser samma.",
+      "todayNone": "Det finns ingen andakt för i dag ännu.",
+      "featured": "Utvald andakt",
+      "latest": "Nyligen publicerat",
+      "categoriesText": "Hitta en andakt för där du är i dag.",
+      "browse": "Alla andakter",
+      "all": "Se alla andakter",
+      "recommended": "Lästips",
+      "recommendedText": "Artiklar för att gå djupare, när du har lite mer tid.",
+      "related": "Fler liknande andakter",
+      "relatedOther": "Artiklar att läsa härnäst",
+      "categoryTitle": "Andakter: {category}",
+      "count": "{count, plural, one {# andakt} other {# andakter}}"
+    },
+    "articles": {
+      "name": "Artiklar",
+      "eyebrow": "Artiklar",
+      "title": "Tänk djupt. Följ troget.",
+      "description": "Längre läsning om Bibeln, vad kristna tror och hur man lever det, med länkar till varje bibelställe så att du kan läsa själv.",
+      "featured": "Utvald artikel",
+      "latest": "Senaste artiklarna",
+      "categoriesText": "Bläddra efter ämne.",
+      "browse": "Alla artiklar",
+      "all": "Se alla artiklar",
+      "recommended": "Något kortare",
+      "recommendedText": "Andakter som du läser på några minuter.",
+      "related": "Relaterade artiklar",
+      "relatedOther": "Andakter på liknande teman",
+      "categoryTitle": "Artiklar: {category}",
+      "count": "{count, plural, one {# artikel} other {# artiklar}}"
+    },
+    "popular": {
+      "title": "Populärt",
+      "text": "En bra plats att börja. Än så länge är listan vald för hand, eftersom vi inte mäter vad människor läser."
+    },
+    "categories": {
+      "title": "Kategorier",
+      "all": "Alla kategorier",
+      "emptyTitle": "Inget här ännu",
+      "emptyText": "Det finns inget i den här kategorin just nu. Prova en annan, eller se allt."
+    },
+    "sections": {
+      "scripture": "Bibeltexten",
+      "reflection": "Reflektion",
+      "application": "I vardagen",
+      "questions": "Frågor att fundera på",
+      "prayer": "En avslutande bön",
+      "references": "Bibelställen i texten",
+      "referencesText": "Öppna ett bibelställe för att läsa det i sitt kapitel.",
+      "relatedPassages": "Fler bibelställen att läsa",
+      "contents": "I den här artikeln"
+    },
+    "author": {
+      "eyebrow": "Författare",
+      "listTitle": "Författare",
+      "interests": "Skriver om",
+      "devotionals": "Andakter",
+      "articles": "Artiklar",
+      "more": "Mer av {name}",
+      "noDevotionals": "{name} har inte publicerat några andakter ännu.",
+      "noArticles": "{name} har inte publicerat några artiklar ännu."
+    },
+    "search": {
+      "title": "Sök",
+      "description": "Sök bland alla andakter, artiklar och författare.",
+      "submit": "Sök",
+      "label": {
+        "all": "Sök andakter och artiklar",
+        "devotional": "Sök andakter",
+        "article": "Sök artiklar"
+      },
+      "typeLabel": "Typ",
+      "types": {
+        "all": "Allt",
+        "devotional": "Andakter",
+        "article": "Artiklar"
+      },
+      "results": "{total, plural, =0 {Inga träffar} one {# träff} other {# träffar}} på ”{query}”",
+      "everything": "{total, plural, one {# text} other {# texter}} att läsa",
+      "noneTitle": "Inget matchade din sökning",
+      "noneText": "Prova färre eller andra ord, eller ta bort ett filter. Letar du efter en vers? <bible>Sök i Bibeln</bible> i stället."
+    }
+  },
+  "PlanProgress": {
+    "actions": {
+      "start": "Börja läsa",
+      "continue": "Fortsätt med dag {day}",
+      "finished": "Planen är slutförd",
+      "save": "Spara till senare",
+      "saved": "Sparad"
+    },
+    "menu": {
+      "label": "Alternativ för {title}",
+      "cancel": "Avbryt",
+      "restart": {
+        "action": "Börja om",
+        "title": "Börja om med planen?",
+        "text": "Alla slutförda dagar i ”{title}” nollställs och du börjar på dag 1. Dina reflektioner finns kvar."
+      },
+      "remove": {
+        "action": "Ta bort planen",
+        "title": "Ta bort planen?",
+        "text": "”{title}” och dess slutförda dagar tas bort från dina planer på den här enheten. Dina reflektioner finns kvar."
+      }
+    },
+    "figures": {
+      "completed": "Slutförda dagar",
+      "remaining": "Dagar kvar",
+      "current": "Nuvarande dag",
+      "streak": "Dagar i rad"
+    },
+    "calendar": {
+      "previous": "Föregående månad",
+      "next": "Nästa månad",
+      "caption": "{month}: du läste {count, plural, =0 {inga dagar} one {# dag} other {# dagar}}",
+      "read": "{count, plural, one {# läsning slutförd} other {# läsningar slutförda}}",
+      "summary": "{count, plural, =0 {Inga läsningar slutförda den här månaden.} one {Du läste # dag den här månaden.} other {Du läste # dagar den här månaden.}}"
+    },
+    "card": {
+      "title": "Dina framsteg",
+      "started": "Påbörjad {date}",
+      "percent": "{percent, number} %",
+      "notStarted": "Starta planen för att hålla reda på vilka dagar du har läst. Läs i din egen takt: en missad dag är inget problem, du fortsätter bara där du var.",
+      "onDevice": "Dina framsteg finns bara på den här enheten, inte i ditt konto. De försvinner om du rensar webbläsarens data."
+    },
+    "schedule": {
+      "day": "Dag",
+      "done": "slutförd",
+      "next": "Nästa",
+      "minutes": "{minutes} min",
+      "part": "Dag {from} till {to}",
+      "partDone": "{done} av {total} lästa"
+    },
+    "daily": {
+      "dayOf": "Dag {day} av {total}",
+      "progress": "Framsteg i planen",
+      "textSize": "Textstorlek",
+      "ready": "Läst klart?",
+      "readyText": "Markera dagen som slutförd när du har läst den. Det är ingen brådska.",
+      "complete": "Markera som slutförd",
+      "completed": "Dag {day} är slutförd",
+      "completedText": "{completed} av {total} dagar slutförda. Kom tillbaka i morgon, eller läs vidare om du vill.",
+      "completedAll": "Alla {total} dagar är slutförda.",
+      "goTo": "Gå till dag {day}",
+      "undo": "Markera som inte slutförd",
+      "notStored": "Din webbläsare lagrar inga data, så dina framsteg försvinner när du stänger sidan."
+    },
+    "reflection": {
+      "title": "Min reflektion",
+      "about": "Bara du kan se den här. Den sparas i webbläsaren på den här enheten, inte i ditt konto.",
+      "label": "Din reflektion över läsningen",
+      "placeholder": "Vad fastnade du för? Vad vill du be om?",
+      "save": "Spara reflektionen",
+      "delete": "Radera",
+      "saved": "Sparat på den här enheten.",
+      "deleted": "Reflektionen har raderats.",
+      "notStored": "Din webbläsare lagrar inga data, så texten försvinner när du stänger sidan."
+    },
+    "completion": {
+      "title": "Du har läst allt",
+      "text": "Du har nått slutet av planen. Tacka Gud för det du har läst, och ta god tid på dig innan du börjar på något nytt.",
+      "facts": {
+        "days": "Slutförda dagar",
+        "finishedOn": "Slutförd",
+        "startedOn": "Påbörjad",
+        "dates": "Dagar då du läste",
+        "coverage": "Läst ur"
+      },
+      "share": "Dela planen",
+      "shareNote": "Bara planen delas, inte dina framsteg eller reflektioner.",
+      "shareText": "Jag har precis läst klart den här bibelläsningsplanen: {title}",
+      "copied": "Länken till planen har kopierats.",
+      "failed": "Det fungerade inte. Försök igen.",
+      "next": "När du är redo för mer",
+      "nextText": "Andra planer du kan tycka om."
+    },
+    "dashboard": {
+      "yours": "Dina läsplaner",
+      "open": "Alla mina planer och påminnelser",
+      "noneActive": "Du följer ingen plan just nu.",
+      "active": "Aktiva planer",
+      "activeEmptyTitle": "Inga aktiva planer",
+      "activeEmptyText": "Starta en läsplan så visas den här, med dagen du har kommit till.",
+      "find": "Hitta en läsplan",
+      "currentDay": "Dag {day} av {total}",
+      "progressOf": "Framsteg i {title}",
+      "doneAndLeft": "{completed, plural, one {# dag slutförd} other {# dagar slutförda}}, {remaining} kvar",
+      "figures": "Din läsning i siffror",
+      "figuresNote": "Siffrorna är bara till för dig. Det viktiga är inte hur många dagar du läser, utan vem du möter när du gör det.",
+      "figure": {
+        "readings": "Slutförda läsningar",
+        "dates": "Dagar med läsning",
+        "streak": "Dagar i rad",
+        "plans": "Slutförda planer"
+      },
+      "calendar": "Kalender",
+      "history": "Läshistorik",
+      "historyEmpty": "Läsningar du slutför visas här.",
+      "historyEntry": "{title}, dag {day}",
+      "historyAll": "Visa alla {count}",
+      "completed": "Slutförda planer",
+      "completedEmpty": "Planer du slutför visas här.",
+      "completedOn": "Slutförd {date}",
+      "saved": "Sparade planer",
+      "savedEmpty": "Spara en plan så hittar du den här senare.",
+      "unsave": "Ta bort {title} från sparade planer",
+      "days": "{count, plural, one {# dag} other {# dagar}}"
+    },
+    "reminders": {
+      "title": "Läspåminnelser",
+      "noticeTitle": "Påminnelser skickas inte ännu",
+      "noticeText": "Du kan välja dina inställningar nu, och de sparas på den här enheten. One in Christ kan inte skicka påminnelser än. Fram till dess fungerar ett alarm i telefonen bra.",
+      "enabled": "Påminn mig om att läsa",
+      "enabledHint": "Börjar gälla när påminnelser blir tillgängliga.",
+      "when": "När jag vill bli påmind",
+      "time": "Önskad lästid",
+      "timeZone": "Tidszon",
+      "deviceZone": "Samma som enheten ({zone})",
+      "deviceZoneUnknown": "Samma som enheten",
+      "frequency": "Hur ofta",
+      "frequencies": {
+        "daily": "Varje dag",
+        "weekdays": "Måndag till fredag",
+        "custom": "Valda dagar"
+      },
+      "days": "Veckodagar",
+      "noDays": "Välj minst en dag.",
+      "save": "Spara inställningarna",
+      "saved": "Inställningarna har sparats på den här enheten.",
+      "notStored": "Din webbläsare lagrar inga data, så inställningarna försvinner när du stänger sidan."
+    }
+  },
+  "Plans": {
+    "name": "Bibelläsningsplaner",
+    "hero": {
+      "eyebrow": "Bibelläsningsplaner",
+      "title": "Bibeln, lite varje dag",
+      "description": "En läsplan talar om vad du ska läsa i dag, så att allt du behöver göra är att börja. Välj en vecka med Jesus, en månad i Psaltaren eller ett år genom hela Bibeln.",
+      "browse": "Se alla planer",
+      "mine": "Mina läsplaner"
+    },
+    "intro": {
+      "title": "Så fungerar en läsplan",
+      "text": "Du behöver inget konto, och du kan inte hamna efter. Planen väntar på dig.",
+      "steps": {
+        "choose": {
+          "title": "Välj en plan",
+          "text": "Se hur lång tid den tar och hur mycket det är att läsa varje dag. Om Bibeln är ny för dig kan du börja med en kort plan."
+        },
+        "read": {
+          "title": "Läs dagens text",
+          "text": "Varje dag öppnas i bibelläsaren. Efteråt finns frågor att fundera på och plats för dina egna tankar."
+        },
+        "continue": {
+          "title": "Fortsätt där du var",
+          "text": "Markera dagarna du har läst. Om du missar en dag fortsätter du bara därifrån. Dina framsteg stannar på din enhet."
+        }
+      }
+    },
+    "sections": {
+      "featured": {
+        "title": "Utvalda planer",
+        "text": "Bra platser att börja."
+      },
+      "browse": {
+        "title": "Hitta en plan",
+        "text": "Alla planer, eller bara de av en viss typ."
+      },
+      "popular": {
+        "title": "Populära planer",
+        "text": "Valda av redaktionen. Vi räknar inte vad besökare läser."
+      },
+      "kinds": {
+        "title": "Planer för varje läsare",
+        "text": "Efter erfarenhet, del av Bibeln och ämne."
+      }
+    },
+    "shelves": {
+      "beginner": {
+        "title": "För nybörjare",
+        "text": "Tydliga texter att börja med.",
+        "more": "Alla planer för nybörjare"
+      },
+      "short": {
+        "title": "Korta dagliga läsningar",
+        "text": "Tre veckor eller mindre, några minuter om dagen.",
+        "more": "Alla planer"
+      },
+      "old": {
+        "title": "Gamla testamentet",
+        "text": "Den bibel som Jesus läste.",
+        "more": "Alla planer i Gamla testamentet"
+      },
+      "new": {
+        "title": "Nya testamentet",
+        "text": "Jesus och de första församlingarna.",
+        "more": "Alla planer i Nya testamentet"
+      },
+      "complete": {
+        "title": "Hela Bibeln",
+        "text": "Från första sidan till den sista.",
+        "more": "Alla planer genom hela Bibeln"
+      },
+      "topical": {
+        "title": "Efter ämne",
+        "text": "Tro, bön, förlåtelse, hopp och årets högtider.",
+        "more": "Alla planer"
+      },
+      "recent": {
+        "title": "Nyligen tillagda",
+        "text": "De nyaste planerna.",
+        "more": "Alla planer"
+      }
+    },
+    "categories": {
+      "label": "Plankategorier",
+      "all": "Alla planer"
+    },
+    "search": {
+      "label": "Sök läsplaner",
+      "submit": "Sök",
+      "results": "{total, plural, =0 {Inga planer} one {# plan} other {# planer}} för ”{query}”",
+      "count": "{total, plural, one {# plan} other {# planer}}",
+      "clear": "Rensa sökningen",
+      "noneTitle": "Inga planer hittades",
+      "noneText": "Prova ett annat ord, till exempel namnet på en bibelbok, eller titta igenom alla planer."
+    },
+    "experience": {
+      "sequential": "Från början till slut",
+      "chronological": "I händelsernas ordning",
+      "thematic": "Efter tema",
+      "gospel": "Med Jesus i evangelierna",
+      "book": "Bok för bok",
+      "family": "För familjer",
+      "short": "Korta dagliga läsningar"
+    },
+    "coverage": {
+      "bible": "Hela Bibeln",
+      "old": "Hela Gamla testamentet",
+      "new": "Hela Nya testamentet",
+      "count": "{count, plural, one {# bok} other {# böcker}} i Bibeln"
+    },
+    "facts": {
+      "duration": "{count, plural, one {# dag} other {# dagar}}",
+      "readings": "{count, plural, one {# daglig läsning} other {# dagliga läsningar}}",
+      "minutes": "Ungefär {minutes} min om dagen",
+      "difficulty": {
+        "easy": "Lätt",
+        "moderate": "Medel",
+        "challenging": "Utmanande"
+      }
+    },
+    "details": {
+      "about": "Om planen",
+      "audience": "Vem den är för",
+      "learn": "Vad du får lära dig",
+      "objectives": "Vad du kommer att göra",
+      "how": "Så läser du",
+      "books": "{count, plural, one {Bibelbok} other {Bibelböcker}} i planen",
+      "schedule": "Lässchema",
+      "scheduleText": "Du kan öppna vilken dag som helst, i valfri ordning. Lästiderna är uppskattningar.",
+      "more": "Andra planer du kan tycka om"
+    },
+    "daily": {
+      "day": "Dag {day}",
+      "minutes": "Ungefär {minutes} {minutes, plural, one {minuts} other {minuters}} läsning",
+      "passages": "Dagens läsning",
+      "open": "Öppna i bibelläsaren",
+      "questions": "Att fundera på",
+      "navigation": "Planens dagar",
+      "previous": "Föregående: dag {day}",
+      "next": "Nästa: dag {day}",
+      "schedule": "Se hela schemat",
+      "metaTitle": "Dag {day}: {plan}",
+      "metaDescription": "Dag {day} i bibelläsningsplanen {plan}: {passages}."
+    },
+    "mine": {
+      "eyebrow": "Bibelläsningsplaner",
+      "title": "Mina läsplaner",
+      "description": "Var du är i dina planer, vad du har läst och vad du har sparat. Allt finns bara på den här enheten, inte i ditt konto.",
+      "all": "Alla läsplaner"
+    },
+    "sample": {
+      "planTitle": "Det här är en demonstrationsplan",
+      "planText": "Bibelställena har kontrollerats mot Bibelns text, men ingen redaktör, pastor eller teolog har ännu granskat schemat, ordningen eller frågorna.",
+      "listTitle": "Det här är demonstrationsplaner",
+      "listText": "Planer märkta ”Exempel” visar hur den här delen fungerar. Bibelställena har kontrollerats mot Bibelns text, men scheman och frågor har inte granskats redaktionellt."
+    },
+    "groups": {
+      "title": "Läsa tillsammans",
+      "text": "En dag ska familjer, vänner och församlingar kunna följa en plan tillsammans här. Det är planerat och ännu inte tillgängligt.",
+      "items": {
+        "plan": {
+          "title": "Delade planer",
+          "description": "Välj en plan för hela gruppen."
+        },
+        "schedule": {
+          "title": "Ett gemensamt schema",
+          "description": "Kom överens om startdatum och vilka dagar ni läser."
+        },
+        "progress": {
+          "title": "Gruppens framsteg",
+          "description": "Se var gruppen är, bara som en helhet."
+        },
+        "members": {
+          "title": "Gruppmedlemmar",
+          "description": "Bjud in människor och bestäm själv om de ser dina framsteg."
+        },
+        "reflections": {
+          "title": "Delade reflektioner",
+          "description": "Dela en tanke om dagens läsning med gruppen."
+        },
+        "statistics": {
+          "title": "Genomfört tillsammans",
+          "description": "Se tillbaka på vad ni har läst som grupp, utan rangordning."
+        }
+      }
     }
   }
 }

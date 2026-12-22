@@ -7,13 +7,16 @@ import { ScriptureQuote } from "@/components/shared/scripture-quote";
 import { Section } from "@/components/shared/section";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { StatusBadge } from "@/components/shared/status-badge";
+import { Link } from "@/i18n/navigation";
+import { contentRoutes } from "@/lib/content/paths";
 import { routes } from "@/lib/site";
 
 const features = [
-  { key: "bible", icon: BookOpen },
-  { key: "devotionals", icon: CalendarDays },
-  { key: "studies", icon: Library },
-  { key: "discipleship", icon: Compass },
+  { key: "bible", icon: BookOpen, href: routes.bible },
+  { key: "devotionals", icon: CalendarDays, href: contentRoutes.devotionals },
+  // Planned: no page yet, so these cards carry a badge instead of a link.
+  { key: "studies", icon: Library, href: null },
+  { key: "discipleship", icon: Compass, href: null },
 ] as const;
 
 export function GrowSection() {
@@ -22,15 +25,12 @@ export function GrowSection() {
   return (
     <Section id="grow" tone="canvas" aria-labelledby="grow-title">
       <Container>
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <SectionHeading
-            id="grow-title"
-            eyebrow={t("eyebrow")}
-            title={t("title")}
-            description={t("description")}
-          />
-          <StatusBadge>{t("status")}</StatusBadge>
-        </div>
+        <SectionHeading
+          id="grow-title"
+          eyebrow={t("eyebrow")}
+          title={t("title")}
+          description={t("description")}
+        />
 
         <div className="mt-14 grid gap-5 lg:grid-cols-12">
           <div
@@ -52,15 +52,26 @@ export function GrowSection() {
           </div>
 
           <ul className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
-            {features.map(({ key, icon: Icon }) => (
+            {features.map(({ key, icon: Icon, href }) => (
               <li
                 key={key}
-                className="group rounded-2xl border border-line bg-white p-7 shadow-soft transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-lift"
+                className="group relative rounded-2xl border border-line bg-white p-7 shadow-soft transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-lift"
               >
-                <span className="flex size-11 items-center justify-center rounded-xl bg-gold-soft/60 text-navy">
-                  <Icon aria-hidden="true" className="size-5" />
-                </span>
-                <h3 className="mt-6 text-lg font-bold text-navy">{t(`features.${key}.title`)}</h3>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="flex size-11 items-center justify-center rounded-xl bg-gold-soft/60 text-navy">
+                    <Icon aria-hidden="true" className="size-5" />
+                  </span>
+                  {!href && <StatusBadge>{t("status")}</StatusBadge>}
+                </div>
+                <h3 className="mt-6 text-lg font-bold text-navy">
+                  {href ? (
+                    <Link href={href} className="after:absolute after:inset-0 after:rounded-2xl group-hover:text-blue">
+                      {t(`features.${key}.title`)}
+                    </Link>
+                  ) : (
+                    t(`features.${key}.title`)
+                  )}
+                </h3>
                 <p className="mt-2 text-[0.95rem] leading-7 text-slate">
                   {t(`features.${key}.description`)}
                 </p>

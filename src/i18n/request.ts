@@ -10,9 +10,8 @@ export default getRequestConfig(async ({ locale: override }) => {
     ? candidate
     : routing.defaultLocale;
 
-  // English is complete. Other languages may be partial while they are
-  // translated (Albanian and Swedish currently cover sign-in and account
-  // creation): anything missing falls back to English.
+  // English is the source. A test keeps the other enabled languages complete;
+  // a key that is still missing falls back to English instead of failing.
   const english = (await import("../messages/en.json")).default as Messages;
   const messages =
     locale === routing.defaultLocale

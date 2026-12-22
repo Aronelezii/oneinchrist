@@ -257,7 +257,8 @@
     "translationAbbr": "WEB",
     "photoBy": "Photo: {name} / Unsplash",
     "planned": "Planned",
-    "plannedFeature": "Planned feature"
+    "plannedFeature": "Planned feature",
+    "englishOnly": "The texts themselves are only in English for now."
   },
   "Navigation": {
     "mainLabel": "Main navigation",
@@ -325,7 +326,7 @@
     "socialNote": "Official social channels will be announced here. Please be cautious of accounts claiming to represent One in Christ before then.",
     "copyright": "© {year} One in Christ. All rights reserved.",
     "photoCredits": "Photo credits",
-    "builtWith": "Phase 1 · Public preview",
+    "builtWith": "Public preview",
     "login": "Log in",
     "register": "Create an account"
   },
@@ -811,7 +812,7 @@
     },
     "status": {
       "title": "Where we are today",
-      "description": "The public website, member accounts and the community (posts, comments, follows, notifications, reporting and moderation) are live, and so is the Bible reader, with search, highlights, bookmarks and private notes. Groups, prayer communities and the church network are in development and will launch in later phases."
+      "description": "The public website, the Bible reader with search, the reading plans, devotionals and articles are open to everyone. Member accounts and the community are built but not switched on yet. Groups, prayer communities and the church network are in development and will come later."
     },
     "credits": {
       "title": "Photo credits",
@@ -1082,7 +1083,7 @@
   },
   "Legal": {
     "draftTitle": "Draft — not yet in effect",
-    "draftBody": "This document is a draft placeholder prepared for Phase 1. It has not been reviewed by a lawyer and must be legally reviewed and finalized before One in Christ launches publicly. It does not create any legal obligations in its current form.",
+    "draftBody": "This document is a draft. It has not been reviewed by a lawyer and must be legally reviewed and finalized before One in Christ launches publicly. It does not create any legal obligations in its current form.",
     "lastUpdated": "Draft prepared: {date}",
     "privacy": {
       "eyebrow": "Legal",
@@ -1175,85 +1176,6 @@
     "description": "The link may be broken, or the page may have moved. Let us help you find your way.",
     "home": "Go to the homepage",
     "discover": "Discover Jesus"
-  },
-  "CommunityPage": {
-    "hero": {
-      "eyebrow": "Community",
-      "title": "A home for Christian fellowship, online.",
-      "description": "We are designing a Christian social space built for encouragement, honest conversation, and prayer — a place that helps believers grow together and points them toward local churches."
-    },
-    "status": {
-      "title": "Planned feature — not yet available",
-      "body": "The community is in design. There are no accounts, posts, or groups yet. Everything on this page describes what we intend to build."
-    },
-    "intro": {
-      "title": "Why a Christian community?",
-      "paragraphs": [
-        "Many Christians feel isolated, and many people exploring faith have no one to ask. Social media often rewards outrage and distraction rather than encouragement and truth.",
-        "The One in Christ community will be designed differently: centered on Jesus, shaped by Scripture, and built to strengthen real relationships — online and in local churches."
-      ]
-    },
-    "features": {
-      "title": "Planned features",
-      "description": "What the community is being designed to include.",
-      "items": {
-        "posts": {
-          "title": "Christian posts",
-          "description": "Share encouragement, reflections, and Scripture with people who share your faith."
-        },
-        "testimonies": {
-          "title": "Testimonies",
-          "description": "Tell the story of what God has done in your life, and be encouraged by the stories of others."
-        },
-        "groups": {
-          "title": "Christian groups",
-          "description": "Gather around a church, a Bible study, a city, a language, or a shared calling."
-        },
-        "prayer": {
-          "title": "Prayer communities",
-          "description": "Share prayer requests with trusted communities and commit to praying for one another."
-        },
-        "videos": {
-          "title": "Christian videos",
-          "description": "Short teachings, worship, and testimonies from Christian creators and ministries."
-        },
-        "discussions": {
-          "title": "Discussions",
-          "description": "Thoughtful conversations about faith, the Bible, and everyday Christian life."
-        },
-        "global": {
-          "title": "Global connections",
-          "description": "Meet believers from other countries, cultures, and languages, and pray for the worldwide Church."
-        }
-      }
-    },
-    "principles": {
-      "title": "Designed with care",
-      "items": {
-        "healthy": {
-          "title": "Encouragement over outrage",
-          "description": "Features will be designed to build people up, not to maximize time spent scrolling."
-        },
-        "safe": {
-          "title": "Safety and moderation",
-          "description": "Clear community standards, reporting tools, and protections for young people will be in place before launch."
-        },
-        "church": {
-          "title": "Connected to the local church",
-          "description": "Online fellowship should support participation in a local church, not replace it."
-        },
-        "privacy": {
-          "title": "Respect for privacy",
-          "description": "Prayer requests and personal stories deserve care. Privacy controls are a core requirement."
-        }
-      }
-    },
-    "cta": {
-      "title": "Start with the most important step.",
-      "description": "While the community is being built, you can explore who Jesus is today.",
-      "primary": "Discover Jesus",
-      "secondary": "Read our mission"
-    }
   },
   "GrowPage": {
     "hero": {
@@ -1917,7 +1839,7 @@
         "label": "Preferred language",
         "available": "Available now",
         "planned": "Coming soon",
-        "note": "One in Christ is currently available in English. We’ll save your choice and use it as soon as your language is available."
+        "note": "Languages under “Coming soon” are not translated yet. We’ll save your choice and use it as soon as the language is available."
       },
       "notifications": {
         "title": "Notifications",

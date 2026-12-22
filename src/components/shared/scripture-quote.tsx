@@ -1,4 +1,5 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { quotedTranslation } from "@/lib/scripture-quotes";
 import { cn } from "@/lib/utils";
 
 export type VerseKey =
@@ -38,10 +39,12 @@ export function ScriptureQuote({
 }: ScriptureQuoteProps) {
   const t = useTranslations("Scripture");
   const tCommon = useTranslations("Common");
+  const quoted = quotedTranslation[useLocale()];
 
   return (
     <figure className={cn("relative", className)}>
       <blockquote
+        lang={quoted.language}
         className={cn(
           "font-serif leading-relaxed text-pretty italic",
           size === "lg" ? "text-xl sm:text-2xl lg:text-[1.7rem]" : "text-lg sm:text-xl",
@@ -60,7 +63,7 @@ export function ScriptureQuote({
         <cite className="not-italic">
           {t(`${verse}.reference`)}{" "}
           <abbr
-            title="World English Bible"
+            title={quoted.name}
             className={cn("font-medium no-underline", tone === "dark" ? "text-slate" : "text-white/60")}
           >
             ({tCommon("translationAbbr")})

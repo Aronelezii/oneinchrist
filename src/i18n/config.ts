@@ -2,10 +2,10 @@
  * Central locale registry.
  *
  * To activate a language: translate `src/messages/<code>.json` completely,
- * then set `enabled: true` below. Until then a file may be partial; missing
- * keys fall back to English (see request.ts). Albanian (sq) and Swedish (sv)
- * already cover sign-in, registration and validation messages. Nothing else needs to change — routing,
- * the language selector, sitemap and metadata all read from this list.
+ * name the Bible translation it quotes in `src/lib/scripture-quotes.ts`, and
+ * set `enabled: true` below. A test checks that every enabled language is
+ * complete. Routing, the language selector, sitemap and metadata all read from
+ * this list.
  */
 export type LocaleDefinition = {
   /** BCP 47 language code, also used as the URL prefix. */
@@ -20,8 +20,8 @@ export type LocaleDefinition = {
 
 export const localeDefinitions = [
   { code: "en", nativeName: "English", dir: "ltr", enabled: true },
-  { code: "sq", nativeName: "Shqip", dir: "ltr", enabled: false },
-  { code: "sv", nativeName: "Svenska", dir: "ltr", enabled: false },
+  { code: "sq", nativeName: "Shqip", dir: "ltr", enabled: true },
+  { code: "sv", nativeName: "Svenska", dir: "ltr", enabled: true },
   { code: "de", nativeName: "Deutsch", dir: "ltr", enabled: false },
   { code: "es", nativeName: "Español", dir: "ltr", enabled: false },
   { code: "fr", nativeName: "Français", dir: "ltr", enabled: false },

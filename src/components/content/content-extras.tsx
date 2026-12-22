@@ -1,8 +1,9 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { UserAvatar } from "@/components/account/user-avatar";
 import { Container } from "@/components/shared/container";
 import { Notice } from "@/components/shared/notice";
 import { Photo } from "@/components/shared/photo";
+import { defaultLocale } from "@/i18n/config";
 import { Link } from "@/i18n/navigation";
 import { authorPath, categoryPath } from "@/lib/content/paths";
 import { getAuthor, getCategories } from "@/lib/content/repository";
@@ -64,10 +65,11 @@ export async function AuthorProfile({ slug }: { slug: string }) {
 
 /** Explains that a piece, list or author is a sample. */
 export async function SampleNotice({ subject, className }: { subject: "piece" | "list" | "author"; className?: string }) {
-  const t = await getTranslations("Content.sample");
+  const [t, tCommon, locale] = await Promise.all([getTranslations("Content.sample"), getTranslations("Common"), getLocale()]);
   return (
     <Notice title={t(`${subject}Title`)} className={className}>
       {t(`${subject}Text`)}
+      {locale !== defaultLocale && <p className="mt-2">{tCommon("englishOnly")}</p>}
     </Notice>
   );
 }

@@ -2,6 +2,9 @@ import { BookOpen, Church, MessageCircleHeart, Users } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ButtonLink } from "@/components/shared/button-link";
 import { Eyebrow } from "@/components/shared/eyebrow";
+import { Link } from "@/i18n/navigation";
+import { passagePath } from "@/lib/bible/reference";
+import { getDefaultTranslation } from "@/lib/bible/translations";
 import { discoverAnchors } from "@/lib/discover";
 import { routes } from "@/lib/site";
 
@@ -24,12 +27,23 @@ export function NextSteps() {
       <p className="mt-3 text-lg leading-8 text-slate">{t("description")}</p>
       <ol className="mt-8 grid gap-4 sm:grid-cols-2">
         {steps.map(({ key, icon: Icon }, i) => (
-          <li key={key} className="rounded-2xl border border-line bg-white p-6 shadow-soft">
+          <li key={key} className="group relative rounded-2xl border border-line bg-white p-6 shadow-soft">
             <div className="flex items-center justify-between">
               <Icon aria-hidden="true" className="size-6 text-blue" />
               <span className="font-heading text-sm font-bold text-gold">0{i + 1}</span>
             </div>
-            <h3 className="mt-4 text-lg font-bold text-navy">{t(`items.${key}.title`)}</h3>
+            <h3 className="mt-4 text-lg font-bold text-navy">
+              {key === "read" ? (
+                <Link
+                  href={passagePath(getDefaultTranslation().id, "JHN", 1)}
+                  className="underline decoration-gold decoration-2 underline-offset-4 after:absolute after:inset-0 after:rounded-2xl group-hover:text-blue"
+                >
+                  {t(`items.${key}.title`)}
+                </Link>
+              ) : (
+                t(`items.${key}.title`)
+              )}
+            </h3>
             <p className="mt-2 text-[0.95rem] leading-7 text-slate">{t(`items.${key}.description`)}</p>
           </li>
         ))}
