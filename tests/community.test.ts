@@ -67,10 +67,10 @@ describe("community demo data", () => {
 });
 
 describe("community pages", () => {
-  const root = "src/app/[locale]/(community)";
+  const root = "src/app/[locale]/(social)";
   it("exist for every address in the menu", () => {
-    const { home } = routes.platform;
-    for (const { href } of communityNavigation.filter((item) => item.href !== home && !item.href.startsWith(routes.community.members))) {
+    // Messages and connections have their own test.
+    for (const { href } of communityNavigation.filter((item) => item.href.startsWith(routes.community.feed) && !item.href.startsWith(routes.community.members))) {
       expect(existsSync(`${root}${href}/page.tsx`), href).toBe(true);
     }
   });

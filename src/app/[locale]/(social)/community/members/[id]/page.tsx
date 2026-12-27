@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { ConnectionActions } from "@/features/communication/components/connection-actions";
 import { FeedSkeleton } from "@/features/community/components/feed-skeleton";
 import { getMember } from "@/features/community/data";
 import { demoMembers } from "@/features/community/data/demo-members";
@@ -19,7 +20,7 @@ async function Content({ params }: Pick<PageProps<"/[locale]/community/members/[
   const { id } = await params;
   const member = getMember(id);
   if (!member) notFound();
-  return <MemberProfilePage member={member} />;
+  return <MemberProfilePage member={member} actions={<ConnectionActions member={member} withMessage withReport />} />;
 }
 
 /** The outline shows at once while the address is read. */

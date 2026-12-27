@@ -2,7 +2,7 @@
 
 One in Christ brings people closer to Jesus Christ by connecting Christians, churches, ministries and communities around the world.
 
-This repository is the web platform. The foundation, the public website and **Phase 4 of 11: the community** are in place; Phase 3 has not been built. The community is a demonstration: its people and posts are fictional, and what a visitor adds is lost on reload. There are no accounts, no database and no backend.
+This repository is the web platform. The foundation, the public website and **Phases 4 and 5 of 11: the community, messages and connections** are in place. Phase 3, accounts, is postponed until the final integration. The community, messages and connections are a demonstration: the people, posts and conversations are fictional, nothing is sent, and what a visitor adds is lost on reload. There are no accounts, no database and no backend.
 
 ## Run it
 
@@ -39,6 +39,9 @@ Open http://localhost:3000. No environment variables are required. To set the pu
 | `/community` | Community | Demonstration feed |
 | `/community/discover`, `/testimonies`, `/prayer`, `/following`, `/saved`, `/search`, `/notifications`, `/settings` | Community | The other community pages, all below `/community` |
 | `/community/posts/…`, `/testimonies/…`, `/prayer/…`, `/members/…` | Community | One post, or one person's profile |
+| `/messages`, `/messages/…`, `/messages/groups/…` | Messages | The inbox, one personal conversation, one group conversation |
+| `/messages/groups`, `/requests`, `/notifications`, `/search`, `/settings` | Messages | The other message pages, all below `/messages` |
+| `/connections`, `/connections/requests`, `/connections/suggestions` | Connections | Connected people, open requests and suggestions |
 | `/admin` | Admin | Preview of the admin shell |
 
 `/admin` is **not protected**, because there is no sign-in yet. It holds no data. See [Architecture](docs/ARCHITECTURE.md#permissions) before adding anything to it.

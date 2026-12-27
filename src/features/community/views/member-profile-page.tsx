@@ -19,7 +19,8 @@ const tabs = ["posts", "testimonies", "verses"] as const;
 
 const bold = (chunks: ReactNode) => <strong className="font-semibold text-ink">{chunks}</strong>;
 
-export function MemberProfilePage({ member }: { member: Member }) {
+/** `actions` comes from the page, for what other features can do with this person. */
+export function MemberProfilePage({ member, actions }: { member: Member; actions?: ReactNode }) {
   const t = useTranslations("CommunityApp");
   const locale = useLocale();
   const { posts, following } = useCommunity();
@@ -55,6 +56,7 @@ export function MemberProfilePage({ member }: { member: Member }) {
             <span>{t.rich("profile.followers", { count: member.followers + (following.includes(member.id) ? 1 : 0), b: bold })}</span>
             <span>{t.rich("profile.following", { count: me ? following.length : member.following, b: bold })}</span>
           </div>
+          {actions && !me && <div className="mt-5">{actions}</div>}
           <h2 className="sr-only">{t("profile.interests")}</h2>
           <ul className="mt-4 flex flex-wrap gap-2">
             {member.interests.map((topic) => (

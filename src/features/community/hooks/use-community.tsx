@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { createContext, useContext, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
-import { useToast } from "@/components/ui/toast";
+import { useNotify } from "@/hooks/use-notify";
 import { useRouter } from "@/i18n/navigation";
 import { demoNow, getMember } from "../data";
 import { currentMemberId } from "../data/demo-members";
@@ -57,7 +57,7 @@ export function CommunityProvider({ children }: { children: ReactNode }) {
   const [overlay, setOverlay] = useState<Overlay | null>(null);
   const sequence = useRef(0);
   const opener = useRef<HTMLElement | null>(null);
-  const { add, close: closeToast } = useToast();
+  const notify = useNotify();
   const router = useRouter();
 
   const actions = useMemo<Actions>(() => {
@@ -66,32 +66,22 @@ export function CommunityProvider({ children }: { children: ReactNode }) {
       sequence.current += 1;
       return { id: `local-${sequence.current}`, publishedAt: new Date(demoNow.getTime() + sequence.current * 1000).toISOString() };
     };
-    const notify = (title: string, action: { label: string; run: () => void }, description?: string) => {
-      const id: string = add({
-        title,
-        description,
-        actionProps: {
-          children: action.label,
-          onClick: () => {
-            closeToast(id);
-            action.run();
-          },
-        },
-      });
-    };
     return {
       publish(draft) {
         const { id, publishedAt } = stamp();
         const post: Post = draftToPost(draft, id, publishedAt);
         dispatch({ type: "publish", post });
         setOverlay(null);
-        notify(t("composer.publishedTitle"), { label: t("composer.view"), run: () => router.push(postHref(post)) }, t("composer.publishedBody"));
+        notify(t("composer.publishedTitle"), {
+          description: t("composer.publishedBody"),
+          action: { label: t("composer.view"), run: () => router.push(postHref(post)) },
+        });
       },
       react: (postId, reaction) => dispatch({ type: "react", postId, reaction }),
       toggleSaved: (postId) => dispatch({ type: "toggleSaved", postId }),
       hide(postId) {
         dispatch({ type: "hide", postId });
-        notify(t("hidden.title"), { label: t("hidden.undo"), run: () => dispatch({ type: "unhide", postId }) });
+        notify(t("hidden.title"), { action: { label: t("hidden.undo"), run: () => dispatch({ type: "unhide", postId }) } });
       },
       restoreHidden: () => dispatch({ type: "restoreHidden" }),
       toggleFollow: (memberId) => dispatch({ type: "toggleFollow", memberId }),
@@ -107,7 +97,7 @@ export function CommunityProvider({ children }: { children: ReactNode }) {
       close: () => setOverlay(null),
       returnFocus: () => (opener.current?.isConnected ? opener.current : true),
     };
-  }, [add, closeToast, router, t]);
+  }, [notify, router, t]);
 
   return (
     <ActionsContext value={actions}>

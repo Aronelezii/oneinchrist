@@ -8,10 +8,12 @@ export type NavLinkProps = ComponentProps<typeof Link> & {
   href: string;
   /** Current on this address only, not on pages below it. */
   exact?: boolean;
+  /** Addresses below this one that belong to other links. */
+  except?: readonly string[];
 };
 
-function CurrentAwareLink({ exact, ...props }: NavLinkProps) {
-  const current = isCurrentPath(usePathname(), props.href, exact);
+function CurrentAwareLink({ exact, except, ...props }: NavLinkProps) {
+  const current = isCurrentPath(usePathname(), props.href, exact, except);
   return <Link aria-current={current ? "page" : undefined} {...props} />;
 }
 
@@ -20,10 +22,10 @@ function CurrentAwareLink({ exact, ...props }: NavLinkProps) {
  * `aria-[current=page]:`. Reading the address waits behind Suspense so layouts
  * above dynamic routes can still be prerendered.
  */
-export function NavLink({ exact, ...props }: NavLinkProps) {
+export function NavLink({ exact, except, ...props }: NavLinkProps) {
   return (
     <Suspense fallback={<Link {...props} />}>
-      <CurrentAwareLink exact={exact} {...props} />
+      <CurrentAwareLink exact={exact} except={except} {...props} />
     </Suspense>
   );
 }

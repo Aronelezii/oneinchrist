@@ -6,16 +6,20 @@ import { Button } from "@/components/ui/button";
 import { DialogDescription, DialogFooter, DialogTitle } from "@/components/ui/dialog";
 import { Field } from "@/components/ui/field";
 import { Textarea } from "@/components/ui/textarea";
-import { useCommunityActions } from "../hooks/use-community";
-import type { Post } from "../types/community";
 
 const reasons = ["unkind", "private", "misleading", "harm", "spam", "other"] as const;
 type Reason = (typeof reasons)[number];
 
+export type ReportDialogProps = {
+  title: string;
+  /** What someone can do for themselves afterwards, such as hiding the post. */
+  next?: { label: string; run: () => void };
+  onClose: () => void;
+};
+
 /** DEMO ONLY. Shows the steps of a report and then says plainly that none was sent. */
-export function ReportDialog({ post }: { post: Post }) {
+export function ReportDialog({ title, next, onClose }: ReportDialogProps) {
   const t = useTranslations("CommunityApp.report");
-  const { hide, close } = useCommunityActions();
   const [reason, setReason] = useState<Reason>();
   const [tried, setTried] = useState(false);
   const [done, setDone] = useState(false);
@@ -40,16 +44,12 @@ export function ReportDialog({ post }: { post: Post }) {
         </p>
         {reason === "harm" && <p className="mt-4 rounded-md bg-danger-soft p-4 text-body-sm font-medium text-danger">{t("danger")}</p>}
         <DialogFooter>
-          <Button
-            variant="outline"
-            onClick={() => {
-              hide(post.id);
-              close();
-            }}
-          >
-            {t("hide")}
-          </Button>
-          <Button onClick={close}>{t("done")}</Button>
+          {next && (
+            <Button variant="outline" onClick={next.run}>
+              {next.label}
+            </Button>
+          )}
+          <Button onClick={onClose}>{t("done")}</Button>
         </DialogFooter>
       </>
     );
@@ -57,7 +57,7 @@ export function ReportDialog({ post }: { post: Post }) {
 
   return (
     <form onSubmit={submit} noValidate>
-      <DialogTitle>{t("title")}</DialogTitle>
+      <DialogTitle>{title}</DialogTitle>
       <DialogDescription>{t("description")}</DialogDescription>
       <fieldset className="mt-4">
         <legend className="sr-only">{t("description")}</legend>

@@ -33,6 +33,8 @@ export type NavItem = {
   requires?: Permission;
   /** Current on its own page only, for a page whose address starts all the others. */
   exact?: boolean;
+  /** Pages below this address that belong to other items. */
+  except?: readonly string[];
   /** Also shown in the bottom bar on small screens. */
   inBottomBar?: boolean;
   /** One-line name for the bottom bar, when the usual one is too long. */
@@ -90,7 +92,7 @@ export const platformNavigation: NavItem[] = [
   { key: "media", href: routes.platform.media, icon: Clapperboard, status: "planned" },
   { key: "missions", href: routes.platform.missions, icon: Globe, status: "planned" },
   { key: "churches", href: routes.platform.churches, icon: Church, status: "planned" },
-  { key: "messages", href: routes.platform.messages, icon: MessageCircle, status: "planned", inBottomBar: true },
+  { key: "messages", href: routes.platform.messages, icon: MessageCircle, status: "available", inBottomBar: true },
   { key: "profile", href: routes.platform.profile, icon: CircleUserRound, status: "planned" },
 ];
 

@@ -13,6 +13,7 @@ import explore from "./explore.json";
 import home from "./home.json";
 import legal from "./legal.json";
 import media from "./media.json";
+import messaging from "./messaging.json";
 import mission from "./mission.json";
 import missions from "./missions.json";
 import navigation from "./navigation.json";
@@ -37,6 +38,7 @@ const messages = {
   Home: home,
   Legal: legal,
   Media: media,
+  Messaging: messaging,
   Mission: mission,
   Missions: missions,
   Navigation: navigation,

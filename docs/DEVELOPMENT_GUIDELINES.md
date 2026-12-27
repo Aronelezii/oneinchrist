@@ -44,7 +44,7 @@ Import `Link`, `useRouter`, `usePathname` and `redirect` from `@/i18n/navigation
 
 ## Honest interfaces
 
-Quote Scripture word for word, name the translation, and keep quotations in `messages/en/scripture.json`. Do not show features that do not work, or invented people, numbers and testimonials. Mark previews as previews. The community demonstration is the one exception for invented people and stories: they stay in `features/community/data`, stories are labeled as fictional, and no real person's face is given an invented story.
+Quote Scripture word for word, name the translation, and keep quotations in `messages/en/scripture.json`. Do not show features that do not work, or invented people, numbers and testimonials. Mark previews as previews. The community and messages demonstrations are the one exception for invented people and stories: they stay in the `data` folders of `features/community` and `features/communication`, stories are labeled as fictional, and no real person's face is given an invented story.
 
 ## Add a page
 

@@ -65,12 +65,13 @@ Each utility also sets line height; headings set weight and letter spacing. Larg
 | `IconButton` | Same, with a required `label` |
 | `Field` | `label`, `hint`, `error`, `disabled`; wraps one control |
 | `Input`, `Textarea` | Native attributes; place inside `Field` |
+| `Switch` | `label`, `checked`, `onChange`; for a setting that takes effect at once |
 | `Select` | Native select; `options`, `value`; place inside `Field` |
 | `Card`, `CardTitle`, `CardFooter` | `variant`: outlined, raised, muted. `padding`: none, md, lg |
 | `Badge` | `tone`: neutral, brand, success, warning, danger |
 | `Avatar` | `name`, `src`, `size`: sm, md, lg; shows initials without a photo |
 | `Dropdown` | `DropdownTrigger`, `DropdownContent`, `DropdownItem`, `DropdownGroup`, `DropdownLabel`, `DropdownSeparator` |
-| `Dialog` | `DialogTrigger`, `DialogContent` (`placement`: center, side), `DialogTitle`, `DialogDescription`, `DialogFooter`, `DialogClose` |
+| `Dialog` | `DialogTrigger`, `DialogContent` (`placement`: center, side, end), `DialogTitle`, `DialogDescription`, `DialogFooter`, `DialogClose` |
 | `Popover` | `PopoverTrigger`, `PopoverContent`, `PopoverTitle`; for a panel that isn't a menu |
 | `ToastProvider`, `useToast` | Short confirmations with an optional action. Never the only place for something important |
 | `Tabs` | `TabsList`, `TabsTrigger`, `TabsContent` |

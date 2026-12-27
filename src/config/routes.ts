@@ -44,6 +44,20 @@ export const routes = {
     notifications: "/community/notifications",
     settings: "/community/settings",
   },
+  /** Private conversations. The inbox and groups each add an id. */
+  messages: {
+    inbox: "/messages",
+    groups: "/messages/groups",
+    requests: "/messages/requests",
+    search: "/messages/search",
+    notifications: "/messages/notifications",
+    settings: "/messages/settings",
+  },
+  connections: {
+    mine: "/connections",
+    requests: "/connections/requests",
+    suggestions: "/connections/suggestions",
+  },
   admin: {
     overview: "/admin",
     people: "/admin/people",

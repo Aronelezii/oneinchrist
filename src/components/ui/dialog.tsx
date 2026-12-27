@@ -21,6 +21,8 @@ const popupVariants = cva(
           "top-1/2 left-1/2 max-h-[calc(100dvh-2rem)] w-[calc(100vw-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 rounded-xl p-6 data-ending-style:opacity-0 data-starting-style:scale-98 data-starting-style:opacity-0 sm:p-7",
         /** A panel along the start edge, used for navigation on small screens. */
         side: "inset-y-0 start-0 w-[min(20rem,calc(100vw-3rem))] data-ending-style:-translate-x-full data-starting-style:-translate-x-full rtl:data-ending-style:translate-x-full rtl:data-starting-style:translate-x-full",
+        /** A panel along the end edge, for details beside the page. */
+        end: "inset-y-0 end-0 w-[min(22rem,calc(100vw-2rem))] data-ending-style:translate-x-full data-starting-style:translate-x-full rtl:data-ending-style:-translate-x-full rtl:data-starting-style:-translate-x-full",
       },
     },
     defaultVariants: { placement: "center" },

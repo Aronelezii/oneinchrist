@@ -120,8 +120,10 @@
   --container-content: 64rem;
   --container-reading: 42rem;
 
-  /* Layout sizes: h-header, w-sidebar, h-bottom-nav */
+  /* Layout sizes: h-header, w-sidebar, w-rail, w-inbox, h-bottom-nav */
   --spacing-header: 4.25rem;
   --spacing-sidebar: 16.5rem;
+  --spacing-rail: 6.5rem;
+  --spacing-inbox: 21.5rem;
   --spacing-bottom-nav: 4.25rem;
 }

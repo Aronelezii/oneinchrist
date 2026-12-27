@@ -200,7 +200,7 @@
     "reasonRequired": "Choose a reason.",
     "submit": "Finish report",
     "doneTitle": "No report was sent",
-    "doneBody": "Reporting isn't connected in this demonstration. When the community opens, a person will review every report. You can hide the post for now.",
+    "doneBody": "Reporting isn't connected in this demonstration. When the community opens, a person will review every report.",
     "hide": "Hide post",
     "done": "Done"
   },

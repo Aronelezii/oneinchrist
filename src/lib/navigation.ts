@@ -5,7 +5,8 @@ export function visibleItems(items: readonly NavItem[], permissions: readonly Pe
   return items.filter((item) => !item.requires || permissions.includes(item.requires));
 }
 
-/** A section is current on its own page and on the pages below it. */
-export function isCurrentPath(pathname: string, href: string, exact = false) {
-  return pathname === href || (!exact && href !== "/" && pathname.startsWith(`${href}/`));
+/** A section is current on its own page and on the pages below it, unless another item claims them. */
+export function isCurrentPath(pathname: string, href: string, exact = false, except: readonly string[] = []): boolean {
+  if (pathname === href) return true;
+  return !exact && href !== "/" && pathname.startsWith(`${href}/`) && !except.some((other) => isCurrentPath(pathname, other));
 }

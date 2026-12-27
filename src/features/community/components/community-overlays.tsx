@@ -10,10 +10,10 @@ import { ShareDialog } from "./share-dialog";
 
 /** The community's dialogs, once for the whole area instead of once per post. */
 export function CommunityOverlays() {
-  const t = useTranslations("Common");
+  const t = useTranslations();
   const overlay = useOverlay();
   const { posts } = useCommunity();
-  const { close, returnFocus } = useCommunityActions();
+  const { close, hide, returnFocus } = useCommunityActions();
   // Kept while the dialog fades out, so it doesn't empty before it is gone.
   const [last, setLast] = useState(overlay);
   if (overlay && overlay !== last) setLast(overlay);
@@ -23,8 +23,20 @@ export function CommunityOverlays() {
     <>
       <PostComposer />
       <Dialog open={overlay?.type === "share" || overlay?.type === "report"} onOpenChange={(open) => !open && close()}>
-        <DialogContent closeLabel={t("close")} finalFocus={returnFocus}>
-          {post && (last?.type === "share" ? <ShareDialog post={post} /> : <ReportDialog post={post} />)}
+        <DialogContent closeLabel={t("Common.close")} finalFocus={returnFocus}>
+          {post && (last?.type === "share" ? <ShareDialog post={post} /> : (
+            <ReportDialog
+              title={t("CommunityApp.report.title")}
+              onClose={close}
+              next={{
+                label: t("CommunityApp.report.hide"),
+                run() {
+                  hide(post.id);
+                  close();
+                },
+              }}
+            />
+          ))}
         </DialogContent>
       </Dialog>
     </>
