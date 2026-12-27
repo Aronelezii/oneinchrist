@@ -1,0 +1,73 @@
+# Architecture
+
+## Rendering
+
+Components run on the server unless they need state, effects or browser events. `cacheComponents` is on, so every page is prerendered and later phases can stream personal content into it with `<Suspense>`.
+
+Client components are limited to: the Base UI wrappers in `components/ui`, `MenuDrawer`, `NavLink`, `error.tsx` and the overlay examples on the design system page. `MenuDrawer` receives its links as children rendered on the server.
+
+## Routing
+
+All pages live under `app/[locale]`. Each area has its own layout:
+
+| Area | Folder | Layout |
+|---|---|---|
+| Website | `(public)` | `PublicHeader`, `PublicFooter` |
+| Sign-in | `(auth)` | Brand panel beside the content |
+| Members | `(platform)` | `AppShell` |
+| Administration | `admin` | `AppShell` with the dark tone |
+
+- `admin` is a real folder, not a group, so its addresses start with `/admin`.
+- The website home page is `/`. The member home is `/home`.
+- Unknown addresses reach `(public)/[...rest]`, which shows the translated not-found page with status 404.
+- Addresses are written once, in `config/routes.ts`.
+
+## Navigation
+
+`config/navigation.ts` defines the website, platform and admin menus as typed `NavItem` lists. Sidebar, menu drawer and bottom bar all read from it.
+
+- `status: "planned"` items are shown as "Soon" and are not links, so no menu leads to a missing page. Change it to `"available"` when the page exists.
+- `inBottomBar` puts an item in the bottom bar on small screens.
+- `NavLink` sets `aria-current="page"`, on a section and the pages below it. `exact` limits it to one page.
+
+### Permissions
+
+An item can name a permission in `requires`. `visibleItems(items, permissions)` removes items the person may not see.
+
+This only hides links. **It does not protect pages.** `admin/layout.tsx` currently passes `admin.access` to everyone, because no accounts exist and the shell holds no data. The authentication phase must:
+
+1. check the session on the server in the admin pages and in every admin action,
+2. pass the person's real permissions to `visibleItems`.
+
+## Languages
+
+English is the only language switched on. Albanian, Swedish, German, Spanish and French are registered in `i18n/config.ts`.
+
+- English is served without a prefix (`/home`). Others get one (`/sq/home`).
+- Text lives in `messages/<code>/`. English defines the message types, so a wrong key fails the type check.
+- A key missing from a translation shows the English text.
+- Dates and numbers use the named formats in `i18n/formats.ts` through `useFormatter`.
+- Layouts use logical properties (`ps-`, `ms-`, `start-`), so right-to-left languages can be added.
+- Client components receive only the `Common` messages. Pass other text to them as props, or add the namespace in the root layout.
+
+### Switch a language on
+
+1. Create `messages/sq/index.ts` with the same shape as `messages/en`.
+2. Add its loader to `translations` in `messages/index.ts`.
+3. Set `enabled: true` in `i18n/config.ts`. A test fails if step 2 is missing.
+4. Check that the font covers the script. Latin and extended Latin are loaded.
+5. Add a language switcher to the header. There is none yet, because there is nothing to switch to.
+
+## Backend
+
+There is none. When it arrives, data access belongs in the feature that owns it (`features/<name>/`), called from server components. Components in `components/` receive data as props and never fetch it.
+
+## Decisions
+
+| Decision | Reason |
+|---|---|
+| Planned areas are text, not placeholder pages | Nothing pretends to work |
+| One `AppShell` for platform and admin | Both need the same behavior; only items and tone differ |
+| Base UI for overlays and fields | Focus handling and keyboard support are hard to get right by hand |
+| Tailwind's default colors and scales removed | Only One in Christ tokens can be used |
+| Light theme only | The brief defines one palette. Components use token names, so a second theme can be added in the tokens |

@@ -1,414 +1,63 @@
 @import "tailwindcss";
-@import "tw-animate-css";
-@import "shadcn/tailwind.css";
-
-@custom-variant dark (&:is(.dark *));
-
-/* ------------------------------------------------------------------ */
-/* One in Christ — design tokens                                       */
-/* ------------------------------------------------------------------ */
-@theme inline {
-  /* Brand palette */
-  --color-navy: #172b4d;
-  --color-navy-deep: #101d35;
-  --color-blue: #294c78;
-  --color-gold: #d5b36a;
-  --color-gold-soft: #efe3c4;
-  --color-canvas: #f7f9fc;
-  --color-ink: #182230;
-  --color-slate: #64748b;
-  --color-line: #e5eaf1;
-  --color-success: #24845d;
-
-  /* shadcn semantic mapping */
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-
-  /* Typography */
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
-
-  /* Radii */
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.4);
-
-  /* Elevation */
-  --shadow-soft: 0 1px 2px rgb(16 29 53 / 0.04), 0 8px 24px -12px rgb(16 29 53 / 0.12);
-  --shadow-lift: 0 2px 4px rgb(16 29 53 / 0.04), 0 24px 48px -20px rgb(16 29 53 / 0.22);
-}
-
-:root {
-  --radius: 0.625rem;
-  --background: #f7f9fc;
-  --foreground: #182230;
-  --card: #ffffff;
-  --card-foreground: #182230;
-  --popover: #ffffff;
-  --popover-foreground: #182230;
-  --primary: #172b4d;
-  --primary-foreground: #ffffff;
-  --secondary: #eef2f8;
-  --secondary-foreground: #172b4d;
-  --muted: #eef2f8;
-  --muted-foreground: #64748b;
-  --accent: #eef2f8;
-  --accent-foreground: #172b4d;
-  --destructive: #b42318;
-  --border: #e5eaf1;
-  --input: #d5dce7;
-  --ring: #294c78;
-}
+@import "../styles/tokens.css";
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-line);
   }
+
+  /* No smooth scrolling: a closing menu interrupts it, and the link then goes nowhere. */
   html {
-    @apply font-sans scroll-smooth;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: calc(var(--spacing-header) + 1.5rem);
     -webkit-text-size-adjust: 100%;
   }
+
   body {
-    @apply bg-background text-foreground antialiased;
-    font-feature-settings: "cv11", "ss01";
-    text-rendering: optimizeLegibility;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    -webkit-font-smoothing: antialiased;
+    /* Long words in other languages wrap instead of overflowing. */
+    overflow-wrap: break-word;
   }
+
   h1,
   h2,
   h3,
   h4 {
-    @apply font-heading text-balance;
-    letter-spacing: -0.02em;
+    text-wrap: balance;
   }
+
   p {
-    @apply text-pretty;
+    text-wrap: pretty;
   }
-  ::selection {
-    background: rgb(213 179 106 / 0.35);
-  }
+
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-blue;
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* On dark panels the green focus ring would disappear. */
+  .on-dark :focus-visible {
+    outline-color: var(--color-white);
+  }
+
+  ::selection {
+    background: var(--color-sage);
+    color: var(--color-ink);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
   *,
-  *::before,
-  *::after {
+  ::before,
+  ::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-@layer components {
-  /* Long-form reading text (legal drafts, statement of faith). */
-  .prose-oic {
-    @apply max-w-none text-[1.0625rem] leading-8 text-ink/85;
-  }
-  .prose-oic h2 {
-    @apply mt-14 mb-4 text-2xl font-bold text-navy sm:text-3xl;
-  }
-  .prose-oic h3 {
-    @apply mt-10 mb-3 text-xl font-semibold text-navy;
-  }
-  .prose-oic p {
-    @apply my-5;
-  }
-  .prose-oic ul {
-    @apply my-5 list-disc space-y-2 pl-6 marker:text-gold;
-  }
-  .prose-oic a {
-    @apply font-medium text-blue underline decoration-gold/60 underline-offset-4 hover:decoration-blue;
-  }
-}
-
-/* Devotionals and articles. --reading-scale is the reader's text size. */
-@layer components {
-  .reading {
-    @apply text-ink/90;
-    font-size: calc(1.125rem * var(--reading-scale, 1));
-    line-height: 1.8;
-  }
-  .reading > p,
-  .reading section > p {
-    @apply my-6;
-  }
-  .reading ul {
-    @apply my-6 list-disc space-y-3 pl-6 marker:text-gold;
-  }
-  .reading h2 {
-    @apply mt-14 mb-4 scroll-mt-36 text-[1.5em] leading-tight font-bold text-navy;
-  }
-  .reading p a,
-  .reading li a {
-    @apply text-blue underline decoration-gold underline-offset-4 hover:decoration-blue;
-  }
-  .reading-scripture {
-    @apply font-serif;
-    font-size: calc(1.15rem * var(--reading-scale, 1));
-    line-height: 1.75;
-  }
-  .reading-scripture-lg {
-    font-size: calc(1.3rem * var(--reading-scale, 1));
-  }
-}
-
-@utility text-eyebrow {
-  @apply font-heading text-xs font-semibold tracking-[0.18em] uppercase;
-}
-
-@utility bg-grain {
-  background-image: radial-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px);
-  background-size: 22px 22px;
-}
-
-/* Keep the footer clear of the fixed community bar on small screens. */
-@media (width < 64rem) {
-  body:has([data-bottom-nav]) footer {
-    padding-bottom: 5rem;
-  }
-}
-
-/* ------------------------------------------------------------------ */
-/* Bible reader: themes, text size, spacing and width are set with      */
-/* data attributes from the reader's preferences.                       */
-/* ------------------------------------------------------------------ */
-[data-swatch="yellow"] {
-  background: #fbe58a;
-}
-[data-swatch="green"] {
-  background: #b5e0ae;
-}
-[data-swatch="blue"] {
-  background: #b6d5f8;
-}
-[data-swatch="pink"] {
-  background: #f8bfd2;
-}
-[data-swatch="purple"] {
-  background: #d6c3f3;
-}
-
-.bible-reader {
-  --reader-bg: #ffffff;
-  --reader-text: #182230;
-  --reader-strong: #172b4d;
-  --reader-muted: #56657c;
-  --reader-line: #e5eaf1;
-  --reader-panel: #f7f9fc;
-  --reader-accent: #294c78;
-  --reader-selected: rgb(41 76 120 / 0.1);
-  --mark-yellow: #fdefaa;
-  --mark-green: #cdebc8;
-  --mark-blue: #cfe3fb;
-  --mark-pink: #fbd5e1;
-  --mark-purple: #e4d8f8;
-  --reader-size: 1.1875rem;
-  --reader-leading: 1.85;
-  --reader-measure: 42rem;
-  min-height: 70vh;
-  background: var(--reader-bg);
-  color: var(--reader-text);
-}
-.bible-reader[data-theme="sepia"] {
-  --reader-bg: #f8f1e3;
-  --reader-text: #3b2f20;
-  --reader-strong: #463417;
-  --reader-muted: #6b5a41;
-  --reader-line: #e3d5b8;
-  --reader-panel: #f1e7d2;
-  --reader-accent: #765518;
-  --reader-selected: rgb(118 85 24 / 0.14);
-  --mark-yellow: #f6dc82;
-  --mark-green: #c6dfae;
-  --mark-blue: #c4d9e6;
-  --mark-pink: #f2c8c8;
-  --mark-purple: #dccbe2;
-}
-.bible-reader[data-theme="dark"] {
-  color-scheme: dark;
-  --reader-bg: #101d35;
-  --reader-text: #dfe6f1;
-  --reader-strong: #ffffff;
-  --reader-muted: #a5b3c8;
-  --reader-line: #2b3b59;
-  --reader-panel: #172b4d;
-  --reader-accent: #d5b36a;
-  --reader-selected: rgb(213 179 106 / 0.18);
-  --mark-yellow: #5b4d12;
-  --mark-green: #21502e;
-  --mark-blue: #1f4b7c;
-  --mark-pink: #6a2a46;
-  --mark-purple: #48367b;
-}
-.bible-reader[data-size="0"] {
-  --reader-size: 1rem;
-}
-.bible-reader[data-size="1"] {
-  --reader-size: 1.0625rem;
-}
-.bible-reader[data-size="3"] {
-  --reader-size: 1.3125rem;
-}
-.bible-reader[data-size="4"] {
-  --reader-size: 1.5rem;
-}
-.bible-reader[data-size="5"] {
-  --reader-size: 1.75rem;
-}
-.bible-reader[data-spacing="0"] {
-  --reader-leading: 1.6;
-}
-.bible-reader[data-spacing="2"] {
-  --reader-leading: 2.15;
-}
-.bible-reader[data-width="0"] {
-  --reader-measure: 34rem;
-}
-.bible-reader[data-width="2"] {
-  --reader-measure: 54rem;
-}
-
-.bible-page {
-  max-width: calc(var(--reader-measure) + 4rem);
-  margin-inline: auto;
-}
-.bible-text {
-  font-family: var(--font-serif);
-  font-size: var(--reader-size);
-  line-height: var(--reader-leading);
-}
-.bible-text p {
-  text-wrap: wrap;
-  overflow-wrap: break-word;
-}
-.bible-text [data-style="p"],
-.bible-text [data-style="m"] {
-  margin-bottom: 0.9em;
-}
-.bible-text [data-style="i"],
-.bible-text [data-style="l"] {
-  margin-bottom: 0.4em;
-  padding-left: 1.5em;
-}
-/* Poetry: wrapped lines hang, second-level lines start further in. */
-.bible-text [data-style="q"] {
-  padding-left: 2.5em;
-  text-indent: -1.5em;
-}
-.bible-text [data-style="r"] {
-  padding-left: 3.75em;
-  text-indent: -1.5em;
-}
-.bible-text [data-style="q"] + [data-style="p"],
-.bible-text [data-style="r"] + [data-style="p"],
-.bible-text [data-style="q"] + [data-style="m"],
-.bible-text [data-style="r"] + [data-style="m"],
-.bible-text [data-gap] {
-  margin-top: 0.9em;
-}
-.bible-text [data-style="d"],
-.bible-text [data-style="sp"],
-.bible-text [data-style="ms"] {
-  margin-block: 1em 0.5em;
-  color: var(--reader-muted);
-  font-size: 0.9em;
-  font-style: italic;
-}
-.bible-text [data-style="ms"] {
-  font-family: var(--font-heading);
-  font-style: normal;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-}
-.bible-text [data-verse] {
-  scroll-margin-top: 10rem;
-  cursor: pointer;
-  border-radius: 0.2em;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
-.bible-text [data-linked] {
-  background: var(--reader-selected);
-}
-.bible-text [data-highlight="yellow"] {
-  background: var(--mark-yellow);
-}
-.bible-text [data-highlight="green"] {
-  background: var(--mark-green);
-}
-.bible-text [data-highlight="blue"] {
-  background: var(--mark-blue);
-}
-.bible-text [data-highlight="pink"] {
-  background: var(--mark-pink);
-}
-.bible-text [data-highlight="purple"] {
-  background: var(--mark-purple);
-}
-.bible-text [data-selected] {
-  text-decoration: underline dotted var(--reader-accent);
-  text-decoration-thickness: 0.1em;
-  text-underline-offset: 0.3em;
-}
-.bible-text [data-verse] > button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.2em;
-  margin-right: 0.3em;
-  padding: 0.25em 0.2em;
-  border-radius: 0.3em;
-  color: var(--reader-accent);
-  font-family: var(--font-heading);
-  font-size: 0.68em;
-  font-weight: 700;
-  line-height: 1;
-  text-indent: 0;
-  vertical-align: 0.35em;
-  user-select: none;
-}
-.bible-text [data-verse] > button svg {
-  width: 1em;
-  height: 1em;
-}
-.bible-text [data-verse] > button:focus-visible {
-  outline: 2px solid var(--reader-accent);
-  outline-offset: 1px;
-}
-@media (width < 40rem) {
-  .bible-text [data-style="q"] {
-    padding-left: 1.5em;
-  }
-  .bible-text [data-style="r"] {
-    padding-left: 2.5em;
-  }
-}
-/* The translucent site header would turn grey over the dark reader. */
-body:has(.bible-reader[data-theme="dark"]) header.sticky {
-  background: #ffffff;
 }

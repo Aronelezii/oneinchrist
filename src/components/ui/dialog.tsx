@@ -1,50 +1,62 @@
 "use client";
 
-import { Dialog as DialogPrimitive } from "@base-ui/react/dialog";
-import { XIcon } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { Dialog as BaseDialog } from "@base-ui/react/dialog";
+import { cva, type VariantProps } from "class-variance-authority";
+import { X } from "lucide-react";
+import type { ReactNode } from "react";
+import { cn } from "@/lib/cn";
+import { IconButton } from "./icon-button";
 
-/** Accessible modal dialog (focus trap, Escape to close, labelled title). */
-function Dialog(props: DialogPrimitive.Root.Props) {
-  return <DialogPrimitive.Root {...props} />;
-}
+export const Dialog = BaseDialog.Root;
+/** Pass a Button through `render` to style the trigger or close control. */
+export const DialogTrigger = BaseDialog.Trigger;
+export const DialogClose = BaseDialog.Close;
 
-function DialogContent({
-  className,
-  children,
-  closeLabel,
-  ...props
-}: DialogPrimitive.Popup.Props & { closeLabel: string }) {
+const popupVariants = cva(
+  "fixed z-50 flex flex-col overflow-y-auto overscroll-contain bg-surface shadow-overlay outline-none transition duration-200",
+  {
+    variants: {
+      placement: {
+        center:
+          "top-1/2 left-1/2 max-h-[calc(100dvh-2rem)] w-[calc(100vw-2rem)] max-w-lg -translate-x-1/2 -translate-y-1/2 rounded-xl p-6 data-ending-style:opacity-0 data-starting-style:scale-98 data-starting-style:opacity-0 sm:p-7",
+        /** A panel along the start edge, used for navigation on small screens. */
+        side: "inset-y-0 start-0 w-[min(20rem,calc(100vw-3rem))] data-ending-style:-translate-x-full data-starting-style:-translate-x-full rtl:data-ending-style:translate-x-full rtl:data-starting-style:translate-x-full",
+      },
+    },
+    defaultVariants: { placement: "center" },
+  },
+);
+
+export type DialogContentProps = VariantProps<typeof popupVariants> & {
+  /** Translated name of the close button. */
+  closeLabel: string;
+  className?: string;
+  children: ReactNode;
+};
+
+export function DialogContent({ placement, closeLabel, className, children }: DialogContentProps) {
   return (
-    <DialogPrimitive.Portal>
-      <DialogPrimitive.Backdrop className="fixed inset-0 z-50 bg-navy-deep/40 transition-opacity duration-150 data-ending-style:opacity-0 data-starting-style:opacity-0 supports-backdrop-filter:backdrop-blur-xs" />
-      <DialogPrimitive.Popup
-        className={cn(
-          "fixed inset-x-3 bottom-3 z-50 max-h-[calc(100dvh-1.5rem)] overflow-y-auto rounded-2xl border border-line bg-white p-6 text-ink shadow-lift transition duration-200 outline-none data-ending-style:translate-y-4 data-ending-style:opacity-0 data-starting-style:translate-y-4 data-starting-style:opacity-0 sm:inset-x-auto sm:top-1/2 sm:bottom-auto sm:left-1/2 sm:w-full sm:max-w-lg sm:-translate-x-1/2 sm:-translate-y-1/2 sm:p-7",
-          className,
-        )}
-        {...props}
-      >
+    <BaseDialog.Portal>
+      <BaseDialog.Backdrop className="fixed inset-0 z-50 bg-forest/50 transition-opacity duration-200 data-ending-style:opacity-0 data-starting-style:opacity-0" />
+      <BaseDialog.Popup className={cn(popupVariants({ placement }), className)}>
         {children}
-        <DialogPrimitive.Close
-          aria-label={closeLabel}
-          className="absolute top-4 right-4 flex size-9 items-center justify-center rounded-full text-slate transition-colors hover:bg-canvas hover:text-navy focus-visible:ring-3 focus-visible:ring-blue/40 focus-visible:outline-none"
-        >
-          <XIcon aria-hidden="true" className="size-4.5" />
-        </DialogPrimitive.Close>
-      </DialogPrimitive.Popup>
-    </DialogPrimitive.Portal>
+        <BaseDialog.Close render={<IconButton label={closeLabel} className="absolute end-3 top-3" />}>
+          <X aria-hidden="true" />
+        </BaseDialog.Close>
+      </BaseDialog.Popup>
+    </BaseDialog.Portal>
   );
 }
 
-function DialogTitle({ className, ...props }: DialogPrimitive.Title.Props) {
-  return <DialogPrimitive.Title className={cn("pr-10 font-heading text-xl font-bold text-navy", className)} {...props} />;
+/** Every dialog needs a title; it is what screen readers announce. */
+export function DialogTitle({ className, children }: { className?: string; children: ReactNode }) {
+  return <BaseDialog.Title className={cn("pe-10 text-heading-3", className)}>{children}</BaseDialog.Title>;
 }
 
-function DialogDescription({ className, ...props }: DialogPrimitive.Description.Props) {
-  return <DialogPrimitive.Description className={cn("mt-2 leading-7 text-slate", className)} {...props} />;
+export function DialogDescription({ className, children }: { className?: string; children: ReactNode }) {
+  return <BaseDialog.Description className={cn("mt-2 text-ink-muted", className)}>{children}</BaseDialog.Description>;
 }
 
-const DialogClose = DialogPrimitive.Close;
-
-export { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle };
+export function DialogFooter({ children }: { children: ReactNode }) {
+  return <div className="mt-6 flex flex-wrap justify-end gap-3">{children}</div>;
+}

@@ -1,0 +1,23 @@
+{
+  "siteName": "One in Christ",
+  "description": "Bringing people closer to Jesus Christ by connecting Christians, churches, ministries and communities around the world.",
+  "skipToContent": "Skip to content",
+  "close": "Close",
+  "loading": "Loading",
+  "soon": "Soon",
+  "preview": "Preview",
+  "verse": {
+    "text": "That they all may be one.",
+    "reference": "John 17:21, KJV"
+  },
+  "notFound": {
+    "title": "We can't find that page",
+    "description": "The address may be mistyped, or the page may have moved.",
+    "action": "Go to the home page"
+  },
+  "error": {
+    "title": "This page didn't load",
+    "description": "Something went wrong on our side. Try again, or come back in a few minutes.",
+    "action": "Try again"
+  }
+}

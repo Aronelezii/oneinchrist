@@ -1,26 +1,13 @@
 import { hasLocale } from "next-intl";
 import { getRequestConfig } from "next-intl/server";
 import { locale as rootLocale } from "next/root-params";
-import { mergeMessages, type Messages } from "./merge-messages";
+import { loadMessages } from "@/messages";
+import { formats } from "./formats";
 import { routing } from "./routing";
 
 export default getRequestConfig(async ({ locale: override }) => {
   const candidate = override ?? (await rootLocale());
-  const locale = hasLocale(routing.locales, candidate)
-    ? candidate
-    : routing.defaultLocale;
+  const locale = hasLocale(routing.locales, candidate) ? candidate : routing.defaultLocale;
 
-  // English is the source. A test keeps the other enabled languages complete;
-  // a key that is still missing falls back to English instead of failing.
-  const english = (await import("../messages/en.json")).default as Messages;
-  const messages =
-    locale === routing.defaultLocale
-      ? english
-      : mergeMessages(english, (await import(`../messages/${locale}.json`)).default as Messages);
-
-  return {
-    locale,
-    timeZone: "UTC",
-    messages,
-  };
+  return { locale, messages: await loadMessages(locale), formats, timeZone: "UTC" };
 });

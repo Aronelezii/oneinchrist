@@ -1,50 +1,49 @@
-import { Button as ButtonPrimitive } from "@base-ui/react/button"
-import { cva, type VariantProps } from "class-variance-authority"
+import { cva, type VariantProps } from "class-variance-authority";
+import { LoaderCircle } from "lucide-react";
+import type { ComponentProps } from "react";
+import { cn } from "@/lib/cn";
 
-import { cn } from "@/lib/utils"
-
-const buttonVariants = cva(
-  "group/button inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-transparent font-heading font-semibold whitespace-nowrap transition-[background-color,color,border-color,box-shadow,transform] duration-200 outline-none select-none focus-visible:ring-3 focus-visible:ring-blue/40 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+export const buttonVariants = cva(
+  "inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-md border border-transparent text-center font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-55 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        default: "bg-navy text-white shadow-soft hover:bg-navy-deep",
-        gold: "bg-gold text-navy-deep shadow-soft hover:bg-[#cba65a]",
+        primary: "bg-primary text-on-dark enabled:hover:bg-primary-hover [a&]:hover:bg-primary-hover active:bg-forest",
+        secondary: "bg-sage-soft text-forest enabled:hover:bg-sage [a&]:hover:bg-sage active:bg-sage",
         outline:
-          "border-line bg-white text-navy hover:border-navy/30 hover:bg-canvas",
-        inverse: "bg-white text-navy shadow-soft hover:bg-gold-soft",
-        "outline-inverse":
-          "border-white/30 bg-white/5 text-white backdrop-blur-sm hover:border-white/60 hover:bg-white/10",
-        ghost: "text-navy hover:bg-navy/5",
-        link: "rounded-none px-0 text-blue underline-offset-4 hover:underline",
+          "border-line-strong bg-surface text-ink enabled:hover:border-primary enabled:hover:text-primary [a&]:hover:border-primary [a&]:hover:text-primary active:bg-surface-muted",
+        ghost: "text-ink enabled:hover:bg-surface-muted [a&]:hover:bg-surface-muted active:bg-sage-soft",
+        danger: "bg-danger text-on-dark enabled:hover:bg-danger-hover [a&]:hover:bg-danger-hover active:bg-danger-hover",
       },
       size: {
-        sm: "h-9 px-4 text-sm",
-        default: "h-11 px-5 text-sm",
-        lg: "h-12 px-6 text-[0.95rem] sm:h-13 sm:px-7",
-        icon: "size-10",
+        sm: "min-h-9 px-3 py-1.5 text-body-sm [&_svg]:size-4",
+        md: "min-h-11 px-4.5 py-2 text-body-sm [&_svg]:size-4.5",
+        lg: "min-h-13 px-6 py-3 text-body [&_svg]:size-5",
       },
     },
-    defaultVariants: {
-      variant: "default",
-      size: "default",
-    },
-  }
-)
+    defaultVariants: { variant: "primary", size: "md" },
+  },
+);
 
-function Button({
-  className,
-  variant = "default",
-  size = "default",
-  ...props
-}: ButtonPrimitive.Props & VariantProps<typeof buttonVariants>) {
+export type ButtonVariantProps = VariantProps<typeof buttonVariants>;
+
+export type ButtonProps = ComponentProps<"button"> &
+  ButtonVariantProps & {
+    /** Shows a spinner and blocks clicks while work is under way. */
+    loading?: boolean;
+  };
+
+export function Button({ className, variant, size, loading = false, disabled, children, type = "button", ...props }: ButtonProps) {
   return (
-    <ButtonPrimitive
-      data-slot="button"
-      className={cn(buttonVariants({ variant, size, className }))}
+    <button
+      type={type}
+      disabled={disabled || loading}
+      aria-busy={loading || undefined}
+      className={cn(buttonVariants({ variant, size }), className)}
       {...props}
-    />
-  )
+    >
+      {loading && <LoaderCircle aria-hidden="true" className="animate-spin" />}
+      {children}
+    </button>
+  );
 }
-
-export { Button, buttonVariants }

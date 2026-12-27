@@ -1,35 +1,25 @@
+import { useTranslations } from "next-intl";
+import { routes } from "@/config/routes";
 import { Link } from "@/i18n/navigation";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/cn";
 import { LogoMark } from "./logo-mark";
 
-type LogoProps = {
-  /** Accessible name for the home link (translated). */
-  label: string;
-  tone?: "dark" | "light";
-  className?: string;
-  onClick?: () => void;
-};
+export type LogoProps = { tone?: "default" | "on-dark"; href?: string; className?: string };
 
-export function Logo({ label, tone = "dark", className, onClick }: LogoProps) {
+export function Logo({ tone = "default", href = routes.public.home, className }: LogoProps) {
+  const t = useTranslations();
   return (
     <Link
-      href="/"
-      aria-label={label}
-      onClick={onClick}
+      href={href}
+      aria-label={t("Navigation.homeLink")}
       className={cn(
-        "group inline-flex items-center gap-2.5 rounded-lg focus-visible:outline-offset-4",
+        "inline-flex min-h-11 items-center gap-2.5 rounded-sm text-heading-4 whitespace-nowrap",
+        tone === "on-dark" ? "text-on-dark" : "text-forest",
         className,
       )}
     >
-      <LogoMark className="transition-transform duration-300 group-hover:-rotate-3" />
-      <span
-        className={cn(
-          "font-heading text-[1.05rem] leading-none font-extrabold tracking-[-0.02em] whitespace-nowrap",
-          tone === "dark" ? "text-navy" : "text-white",
-        )}
-      >
-        One in Christ
-      </span>
+      <LogoMark className={cn("size-8", tone === "on-dark" ? "text-sage" : "text-primary")} />
+      {t("Common.siteName")}
     </Link>
   );
 }

@@ -1,0 +1,87 @@
+{
+  "title": "Design system",
+  "description": "The colors, type and components every part of One in Christ is built from. The content here is sample content.",
+  "sections": {
+    "colors": "Colors",
+    "type": "Typography",
+    "buttons": "Buttons",
+    "forms": "Forms",
+    "display": "Cards, badges and avatars",
+    "overlays": "Menus, dialogs and tooltips",
+    "tabs": "Tabs",
+    "states": "States",
+    "formats": "Dates and numbers"
+  },
+  "type": {
+    "display": "Display",
+    "heading1": "Heading 1",
+    "heading2": "Heading 2",
+    "heading3": "Heading 3",
+    "heading4": "Heading 4",
+    "bodyLg": "Large body text for introductions",
+    "body": "Body text for reading",
+    "bodySm": "Small body text for controls and lists",
+    "caption": "Caption text for details"
+  },
+  "buttons": {
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "outline": "Outline",
+    "ghost": "Ghost",
+    "danger": "Danger",
+    "small": "Small",
+    "large": "Large",
+    "disabled": "Disabled",
+    "loading": "Loading",
+    "favorite": "Add to favorites"
+  },
+  "forms": {
+    "name": "Name",
+    "nameHint": "As you'd like others to see it.",
+    "email": "Email",
+    "emailError": "Enter an address like name@example.com.",
+    "message": "Message",
+    "locked": "Can't be edited"
+  },
+  "display": {
+    "cardTitle": "Card title",
+    "cardBody": "Cards group content that belongs together.",
+    "cardAction": "Action",
+    "neutral": "Neutral",
+    "brand": "Brand",
+    "success": "Success",
+    "warning": "Warning",
+    "danger": "Danger",
+    "personOne": "Sample Person",
+    "personTwo": "Example Member"
+  },
+  "overlays": {
+    "menu": "Open menu",
+    "menuLabel": "Sample menu",
+    "edit": "Edit",
+    "copy": "Copy link",
+    "remove": "Remove",
+    "dialog": "Open dialog",
+    "dialogTitle": "Sample dialog",
+    "dialogBody": "Focus stays inside until the dialog closes. Press Escape or choose a button to close it.",
+    "dialogConfirm": "Got it",
+    "tooltip": "Helpful detail"
+  },
+  "tabs": {
+    "label": "Sample tabs",
+    "first": "First",
+    "second": "Second",
+    "third": "Third",
+    "firstBody": "Use the arrow keys to move between tabs.",
+    "secondBody": "Only the selected panel is shown.",
+    "thirdBody": "This tab is disabled."
+  },
+  "states": {
+    "emptyTitle": "Nothing here yet",
+    "emptyBody": "Say what will appear here and how to begin.",
+    "emptyAction": "Begin",
+    "errorTitle": "That didn't load",
+    "errorBody": "Say what happened and what to do next.",
+    "errorAction": "Try again"
+  }
+}

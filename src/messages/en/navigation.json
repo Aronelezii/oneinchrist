@@ -1,0 +1,35 @@
+{
+  "publicLabel": "Website",
+  "platformLabel": "Platform",
+  "bottomBarLabel": "Quick navigation",
+  "adminLabel": "Administration",
+  "homeLink": "One in Christ, home page",
+  "openMenu": "Open menu",
+  "menuTitle": "Menu",
+  "openPlatform": "Preview the platform",
+  "visitWebsite": "Visit website",
+  "items": {
+    "vision": "Our vision",
+    "divisions": "What we're building",
+    "home": "Home",
+    "community": "Community",
+    "bible": "Bible",
+    "grow": "Grow",
+    "media": "Media",
+    "missions": "Missions",
+    "churches": "Churches",
+    "messages": "Messages",
+    "profile": "Profile",
+    "overview": "Overview",
+    "people": "People",
+    "organizations": "Organizations",
+    "moderation": "Moderation",
+    "settings": "Settings"
+  },
+  "footer": {
+    "statement": "One home for Christians, churches and ministries around the world.",
+    "label": "Footer",
+    "designSystem": "Design system",
+    "copyright": "© {year} One in Christ"
+  }
+}

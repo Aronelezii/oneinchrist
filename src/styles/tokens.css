@@ -1,0 +1,116 @@
+/*
+ * One in Christ design tokens.
+ *
+ * The single source for colour, type, radius, shadow and layout sizes. Every
+ * token becomes a Tailwind utility (--color-primary -> bg-primary). Tailwind's
+ * own palettes and scales are cleared first, so only these values are usable.
+ * Contrast between text and background tokens is checked in tests/tokens.test.ts.
+ */
+@theme {
+  --color-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+
+  /* Brand */
+  --color-forest: #193b35;
+  --color-green: #285b4c;
+  --color-sage: #a9c2ad;
+  --color-sage-soft: #e3ebe1;
+  --color-ivory: #f8f7f2;
+  --color-white: #ffffff;
+
+  /* Surfaces */
+  --color-canvas: #f8f7f2;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0f1ea;
+
+  /* Text */
+  --color-ink: #202a27;
+  --color-ink-muted: #5c6661;
+  --color-on-dark: #ffffff;
+  --color-on-dark-muted: #c9d8cc;
+
+  /* Lines */
+  --color-line: #e6e9e4;
+  --color-line-strong: #87918b;
+  --color-line-dark: #35554e;
+
+  /* Actions */
+  --color-primary: #285b4c;
+  --color-primary-hover: #193b35;
+  --color-focus: #285b4c;
+
+  /* Status */
+  --color-success: #2b6841;
+  --color-success-soft: #e4f0e5;
+  --color-warning: #7d5210;
+  --color-warning-soft: #faf0da;
+  --color-danger: #a4342a;
+  --color-danger-hover: #82271f;
+  --color-danger-soft: #fbebe8;
+
+  /* Families: set by next/font in the root layout */
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+  --font-scripture: var(--font-literata), ui-serif, Georgia, serif;
+
+  /* Type scale: size, line height, letter spacing, weight */
+  --text-display: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  --text-display--line-height: 1.04;
+  --text-display--letter-spacing: -0.035em;
+  --text-display--font-weight: 600;
+  --text-heading-1: clamp(1.875rem, 1.6rem + 1.2vw, 2.5rem);
+  --text-heading-1--line-height: 1.12;
+  --text-heading-1--letter-spacing: -0.025em;
+  --text-heading-1--font-weight: 600;
+  --text-heading-2: clamp(1.5rem, 1.35rem + 0.7vw, 1.875rem);
+  --text-heading-2--line-height: 1.2;
+  --text-heading-2--letter-spacing: -0.02em;
+  --text-heading-2--font-weight: 600;
+  --text-heading-3: 1.25rem;
+  --text-heading-3--line-height: 1.35;
+  --text-heading-3--letter-spacing: -0.012em;
+  --text-heading-3--font-weight: 600;
+  --text-heading-4: 1.0625rem;
+  --text-heading-4--line-height: 1.45;
+  --text-heading-4--letter-spacing: -0.006em;
+  --text-heading-4--font-weight: 600;
+  --text-body-lg: 1.1875rem;
+  --text-body-lg--line-height: 1.6;
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+  --text-body-sm: 0.9375rem;
+  --text-body-sm--line-height: 1.5;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.45;
+
+  /* Radii: controls use md, cards lg, dialogs xl */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+
+  /* Shadows are for things that float above the page only */
+  --shadow-raised: 0 1px 2px rgb(25 59 53 / 0.06), 0 6px 16px -8px rgb(25 59 53 / 0.14);
+  --shadow-overlay: 0 4px 12px rgb(25 59 53 / 0.08), 0 24px 56px -16px rgb(25 59 53 / 0.28);
+
+  /* Motion: used once, by the large brand mark */
+  --animate-gather: gather 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes gather {
+    from {
+      opacity: 0;
+      transform: translate(var(--from-x), var(--from-y));
+    }
+  }
+
+  /* Content widths: max-w-page, max-w-content, max-w-reading */
+  --container-page: 80rem;
+  --container-content: 64rem;
+  --container-reading: 42rem;
+
+  /* Layout sizes: h-header, w-sidebar, h-bottom-nav */
+  --spacing-header: 4.25rem;
+  --spacing-sidebar: 16.5rem;
+  --spacing-bottom-nav: 4.25rem;
+}

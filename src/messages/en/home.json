@@ -1,0 +1,48 @@
+{
+  "title": "Many people, one in Christ",
+  "intro": "One in Christ is a new home for Christians, churches and ministries around the world. We're building it now, one part at a time.",
+  "primaryAction": "See what we're building",
+  "secondaryAction": "Preview the platform",
+  "vision": {
+    "title": "Our vision",
+    "body": "Bring people closer to Jesus Christ by connecting Christians, churches, ministries and communities around the world."
+  },
+  "divisions": {
+    "title": "What we're building",
+    "intro": "Eight parts, joined in one place. None of them are open yet.",
+    "items": {
+      "community": {
+        "title": "Christian community",
+        "description": "Meet other believers, share life and encourage one another."
+      },
+      "bible": {
+        "title": "Bible and Scripture",
+        "description": "Read, search and study God's word."
+      },
+      "discipleship": {
+        "title": "Faith and discipleship",
+        "description": "Grow through devotionals, reading plans and courses."
+      },
+      "media": {
+        "title": "Christian media",
+        "description": "Sermons, music, podcasts and video."
+      },
+      "missions": {
+        "title": "Missions and serving",
+        "description": "Find ways to serve, near home and across the world."
+      },
+      "churches": {
+        "title": "Churches and organizations",
+        "description": "Find a church, and give churches and ministries a home online."
+      },
+      "communication": {
+        "title": "Communication and connections",
+        "description": "Stay in touch through messages and groups."
+      },
+      "administration": {
+        "title": "Platform administration",
+        "description": "Care for the platform and keep people safe."
+      }
+    }
+  }
+}

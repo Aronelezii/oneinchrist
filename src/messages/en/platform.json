@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "Home",
+    "description": "The place members will land when they open One in Christ.",
+    "emptyTitle": "Nothing here yet",
+    "emptyDescription": "This is a preview of the platform's layout. Community, Bible and the other areas will appear here as they are built.",
+    "emptyAction": "See what we're building"
+  }
+}

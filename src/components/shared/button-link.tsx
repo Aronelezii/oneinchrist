@@ -1,31 +1,11 @@
-import { ArrowRight } from "lucide-react";
 import type { ComponentProps } from "react";
-import type { VariantProps } from "class-variance-authority";
-import { buttonVariants } from "@/components/ui/button";
+import { buttonVariants, type ButtonVariantProps } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/cn";
 
-type ButtonLinkProps = ComponentProps<typeof Link> &
-  VariantProps<typeof buttonVariants> & { arrow?: boolean };
+export type ButtonLinkProps = ComponentProps<typeof Link> & ButtonVariantProps;
 
-/** A navigation link styled as a button. */
-export function ButtonLink({
-  variant,
-  size = "lg",
-  arrow = false,
-  className,
-  children,
-  ...props
-}: ButtonLinkProps) {
-  return (
-    <Link className={cn(buttonVariants({ variant, size }), "group", className)} {...props}>
-      {children}
-      {arrow && (
-        <ArrowRight
-          aria-hidden="true"
-          className="transition-transform duration-200 group-hover:translate-x-0.5"
-        />
-      )}
-    </Link>
-  );
+/** A link that looks like a Button. Use it to go somewhere, and Button to do something. */
+export function ButtonLink({ variant, size, className, ...props }: ButtonLinkProps) {
+  return <Link className={cn(buttonVariants({ variant, size }), className)} {...props} />;
 }

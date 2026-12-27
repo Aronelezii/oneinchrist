@@ -1,18 +1,12 @@
-export type Messages = Record<string, unknown>;
+export type MessageTree = { [key: string]: string | MessageTree };
 
-/**
- * Deep-merge `override` onto `base`: nested objects merge, everything else
- * (strings, arrays) replaces. Used to fall back to English for keys a
- * partial translation does not have yet.
- */
-export function mergeMessages(base: Messages, override: Messages): Messages {
-  const result: Messages = { ...base };
+/** Lays a translation over English, so a missing key shows English text. */
+export function mergeMessages(base: MessageTree, override: MessageTree): MessageTree {
+  const result: MessageTree = { ...base };
   for (const [key, value] of Object.entries(override)) {
     const current = result[key];
-    result[key] = isObject(value) && isObject(current) ? mergeMessages(current, value) : value;
+    result[key] =
+      typeof value === "object" && typeof current === "object" ? mergeMessages(current, value) : value;
   }
   return result;
 }
-
-const isObject = (value: unknown): value is Messages =>
-  Boolean(value) && typeof value === "object" && !Array.isArray(value);

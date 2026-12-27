@@ -2,27 +2,28 @@
 
 import { Suspense, type ComponentProps } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
+import { isCurrentPath } from "@/lib/navigation";
 
-type NavLinkProps = ComponentProps<typeof Link> & { href: string };
+export type NavLinkProps = ComponentProps<typeof Link> & {
+  href: string;
+  /** Current on this address only, not on pages below it. */
+  exact?: boolean;
+};
 
-function PlainLink({ current, ...props }: NavLinkProps & { current?: boolean }) {
-  return <Link aria-current={current ? "page" : undefined} data-current={current || undefined} {...props} />;
-}
-
-function ActiveLink(props: NavLinkProps) {
-  const pathname = usePathname();
-  return <PlainLink {...props} current={!props.href.includes("#") && pathname === props.href} />;
+function CurrentAwareLink({ exact, ...props }: NavLinkProps) {
+  const current = isCurrentPath(usePathname(), props.href, exact);
+  return <Link aria-current={current ? "page" : undefined} {...props} />;
 }
 
 /**
- * Link that marks itself as the current page (aria-current). The pathname
- * read sits behind Suspense so routes with request-time params (such as
- * member profiles) still prerender their header.
+ * Link that marks the page you are on with aria-current; style it with
+ * `aria-[current=page]:`. Reading the address waits behind Suspense so layouts
+ * above dynamic routes can still be prerendered.
  */
-export function NavLink(props: NavLinkProps) {
+export function NavLink({ exact, ...props }: NavLinkProps) {
   return (
-    <Suspense fallback={<PlainLink {...props} />}>
-      <ActiveLink {...props} />
+    <Suspense fallback={<Link {...props} />}>
+      <CurrentAwareLink exact={exact} {...props} />
     </Suspense>
   );
 }
