@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { adminNavigation, platformNavigation, publicNavigation } from "@/config/navigation";
+import { communityNavigation } from "@/features/community/navigation";
 import { isCurrentPath, visibleItems } from "@/lib/navigation";
 
 describe("visibleItems", () => {
@@ -33,7 +34,7 @@ it("lists the platform areas in the agreed order", () => {
 });
 
 it("uses each key and address once per menu", () => {
-  for (const items of [publicNavigation, platformNavigation, adminNavigation]) {
+  for (const items of [publicNavigation, platformNavigation, communityNavigation, adminNavigation]) {
     expect(new Set(items.map((i) => i.key)).size).toBe(items.length);
     expect(new Set(items.map((i) => i.href)).size).toBe(items.length);
   }

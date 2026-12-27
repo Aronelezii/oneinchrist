@@ -35,6 +35,8 @@ export type NavItem = {
   exact?: boolean;
   /** Also shown in the bottom bar on small screens. */
   inBottomBar?: boolean;
+  /** One-line name for the bottom bar, when the usual one is too long. */
+  shortKey?: NavLabelKey;
 };
 
 export const publicNavigation: NavItem[] = [
@@ -82,7 +84,7 @@ export const legalNavigation: NavItem[] = [
 
 export const platformNavigation: NavItem[] = [
   { key: "home", href: routes.platform.home, icon: House, status: "available", inBottomBar: true },
-  { key: "community", href: routes.platform.community, icon: UsersRound, status: "planned", inBottomBar: true },
+  { key: "community", href: routes.platform.community, icon: UsersRound, status: "available", inBottomBar: true },
   { key: "bible", href: routes.platform.bible, icon: BookOpen, status: "planned", inBottomBar: true },
   { key: "grow", href: routes.platform.grow, icon: Sprout, status: "planned" },
   { key: "media", href: routes.platform.media, icon: Clapperboard, status: "planned" },

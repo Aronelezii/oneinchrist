@@ -3,7 +3,7 @@
 import { Dialog as BaseDialog } from "@base-ui/react/dialog";
 import { cva, type VariantProps } from "class-variance-authority";
 import { X } from "lucide-react";
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { IconButton } from "./icon-button";
 
@@ -30,15 +30,17 @@ const popupVariants = cva(
 export type DialogContentProps = VariantProps<typeof popupVariants> & {
   /** Translated name of the close button. */
   closeLabel: string;
+  /** Where focus goes on closing, for dialogs opened without a DialogTrigger. */
+  finalFocus?: ComponentProps<typeof BaseDialog.Popup>["finalFocus"];
   className?: string;
   children: ReactNode;
 };
 
-export function DialogContent({ placement, closeLabel, className, children }: DialogContentProps) {
+export function DialogContent({ placement, closeLabel, finalFocus, className, children }: DialogContentProps) {
   return (
     <BaseDialog.Portal>
       <BaseDialog.Backdrop className="fixed inset-0 z-50 bg-forest/50 transition-opacity duration-200 data-ending-style:opacity-0 data-starting-style:opacity-0" />
-      <BaseDialog.Popup className={cn(popupVariants({ placement }), className)}>
+      <BaseDialog.Popup finalFocus={finalFocus} className={cn(popupVariants({ placement }), className)}>
         {children}
         <BaseDialog.Close render={<IconButton label={closeLabel} className="absolute end-3 top-3" />}>
           <X aria-hidden="true" />

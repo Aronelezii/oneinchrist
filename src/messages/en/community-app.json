@@ -1,0 +1,359 @@
+{
+  "metaTitle": "Community",
+  "demo": {
+    "badge": "Demo",
+    "notice": "This is a demonstration. The people and stories are fictional, and anything you add stays in this tab until you reload.",
+    "example": "Fictional example",
+    "yours": "Added by you"
+  },
+  "header": {
+    "search": "Search the community",
+    "notifications": "{count, plural, =0 {Notifications} other {Notifications, # unread}}"
+  },
+  "create": "Create a post",
+  "createShort": "Post",
+  "createLabels": { "testimony": "Share a testimony", "prayer": "Ask for prayer" },
+  "kinds": {
+    "general": "Post",
+    "testimony": "Testimony",
+    "prayer": "Prayer request",
+    "verse": "Bible verse",
+    "encouragement": "Encouragement",
+    "question": "Question"
+  },
+  "topics": {
+    "bibleStudy": "Bible study",
+    "prayer": "Prayer",
+    "worship": "Worship",
+    "discipleship": "Discipleship",
+    "missions": "Missions",
+    "christianLiving": "Christian living",
+    "fellowship": "Fellowship"
+  },
+  "testimonyCategories": {
+    "comingToChrist": "Coming to Christ",
+    "faithAndTrust": "Faith and trust",
+    "healingAndHope": "Healing and hope",
+    "lifeTransformation": "Life transformation",
+    "prayerAnswered": "Prayer answered",
+    "overcomingChallenges": "Overcoming challenges",
+    "faithfulness": "God's faithfulness"
+  },
+  "prayerCategories": {
+    "family": "Family",
+    "health": "Health",
+    "struggles": "Personal struggles",
+    "growth": "Spiritual growth",
+    "relationships": "Relationships",
+    "work": "Work and education",
+    "church": "Church and ministry",
+    "general": "General prayer"
+  },
+  "feed": {
+    "title": "Community",
+    "greeting": "Peace be with you, {name}",
+    "intro": "Share what God is doing, carry someone's burden, or ask the question you've been keeping.",
+    "tabsLabel": "Choose what to read",
+    "tabs": {
+      "forYou": "For you",
+      "following": "Following",
+      "latest": "Latest",
+      "testimonies": "Testimonies",
+      "prayer": "Prayer requests"
+    },
+    "loadMore": "Show more posts",
+    "shown": "Showing {shown} of {total}",
+    "allShown": "You've reached the end.",
+    "emptyTitle": "Nothing here yet",
+    "emptyFollowing": "Posts from people you follow will appear here.",
+    "emptyOther": "There are no posts to show in this view.",
+    "findPeople": "Find people to follow"
+  },
+  "post": {
+    "by": "{kind} by {name}",
+    "anonymous": "Someone in the community",
+    "justNow": "Just now",
+    "readTestimony": "Read the testimony",
+    "openRequest": "Open the request",
+    "openDiscussion": "Open the discussion",
+    "guarded": "Shared with care. Open the request to read it.",
+    "communityOnly": "Community only",
+    "public": "Public",
+    "reactionsLabel": "Reactions",
+    "reactions": { "like": "Like", "encourage": "Encourage", "love": "Love" },
+    "reactionCount": "{label}, {count, number}",
+    "comments": "{count, plural, =0 {Comment} one {# comment} other {# comments}}",
+    "share": "Share",
+    "save": "Save",
+    "saved": "Saved",
+    "saveLabel": "Save this post",
+    "unsaveLabel": "Remove from saved posts",
+    "more": "More options",
+    "copyLink": "Copy link",
+    "hide": "Hide post",
+    "report": "Report",
+    "back": "Back",
+    "missingTitle": "This post isn't available",
+    "missingBody": "Posts you add in the demonstration are cleared when the page reloads.",
+    "missingAction": "Go to the community"
+  },
+  "prayer": {
+    "pray": "I'm praying for you",
+    "praying": "You're praying",
+    "count": "{count, plural, =0 {Be the first to pray} one {# person is praying} other {# people are praying}}"
+  },
+  "comments": {
+    "title": "Comments",
+    "encouragements": "Words of encouragement",
+    "label": "Write a comment",
+    "encouragementLabel": "Write an encouragement",
+    "replyLabel": "Reply to {name}",
+    "submit": "Comment",
+    "submitReply": "Reply",
+    "reply": "Reply",
+    "cancel": "Cancel",
+    "empty": "No comments yet. Yours could be the first.",
+    "emptyPrayer": "No one has written yet. A short line can mean a lot.",
+    "required": "Write something first.",
+    "tooLong": "Keep it to {limit, number} characters or fewer.",
+    "showsName": "Comments show your name, even on a request you posted without it."
+  },
+  "composer": {
+    "title": "Create a post",
+    "description": "Your post is added to this demonstration only. Nothing is uploaded.",
+    "kindLabel": "What would you like to share?",
+    "hints": {
+      "general": "Something from your day, your church or your week.",
+      "testimony": "What has God done? Tell it plainly, in your own words.",
+      "prayer": "Share only what you're comfortable with others reading.",
+      "verse": "Copy the words exactly and say which translation it is.",
+      "encouragement": "A few words to lift someone up.",
+      "question": "Ask honestly. Good questions start good conversations."
+    },
+    "titleLabel": "Title",
+    "bodyLabels": {
+      "general": "Your post",
+      "testimony": "Your testimony",
+      "prayer": "Your request",
+      "verse": "The verse",
+      "encouragement": "Your encouragement",
+      "question": "Tell us more"
+    },
+    "reference": "Reference",
+    "referenceHint": "For example: John 3:16, KJV",
+    "category": "Category",
+    "counter": "{used, number} of {limit, number} characters",
+    "image": {
+      "add": "Add a photo",
+      "remove": "Remove photo",
+      "alt": "Describe the photo",
+      "altHint": "For people who can't see it.",
+      "note": "JPEG, PNG, WebP or GIF, up to {limit} MB. It stays on your device."
+    },
+    "visibility": "Who can see it",
+    "visibilityOptions": {
+      "public": { "title": "Public", "body": "Anyone, including visitors" },
+      "community": { "title": "Community only", "body": "Members only. It can't be shared by link" }
+    },
+    "anonymous": "Don't show my name",
+    "anonymousHint": "Your name and picture are left out. Leave out details that could identify you or others.",
+    "preview": "Preview",
+    "edit": "Keep editing",
+    "publish": "Publish",
+    "cancel": "Cancel",
+    "errors": {
+      "titleRequired": "Add a title.",
+      "titleLong": "Keep the title to 100 characters or fewer.",
+      "bodyRequired": "Write something before you publish.",
+      "bodyLong": "This is too long. Shorten it to fit the limit.",
+      "bodyShort": "Tell a little more. A testimony needs at least 80 characters.",
+      "referenceRequired": "Add the book, chapter and verse.",
+      "imageType": "Choose a JPEG, PNG, WebP or GIF photo.",
+      "imageSize": "That photo is too large. Choose one under 8 MB."
+    },
+    "publishedTitle": "Added to the demo",
+    "publishedBody": "Only you can see it, and it's gone when you reload.",
+    "view": "View post"
+  },
+  "share": {
+    "title": "Share this post",
+    "description": "A demonstration link. Anyone who opens it sees the same fictional content.",
+    "descriptionLocal": "This post exists in this tab only, so the link won't work for anyone else.",
+    "linkLabel": "Link",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "failed": "Couldn't copy. Select the link and copy it yourself."
+  },
+  "report": {
+    "title": "Report this post",
+    "description": "What's wrong with it?",
+    "reasons": {
+      "unkind": "Unkind or hateful",
+      "private": "Shares someone's private information",
+      "misleading": "False or misleading",
+      "harm": "Someone may be in danger",
+      "spam": "Spam or asking for money",
+      "other": "Something else"
+    },
+    "details": "Anything else we should know? (optional)",
+    "danger": "If someone is in immediate danger, contact your local emergency services now.",
+    "reasonRequired": "Choose a reason.",
+    "submit": "Finish report",
+    "doneTitle": "No report was sent",
+    "doneBody": "Reporting isn't connected in this demonstration. When the community opens, a person will review every report. You can hide the post for now.",
+    "hide": "Hide post",
+    "done": "Done"
+  },
+  "hidden": { "title": "Post hidden", "undo": "Undo" },
+  "follow": {
+    "follow": "Follow",
+    "following": "Following",
+    "followLabel": "Follow {name}",
+    "unfollowLabel": "Unfollow {name}"
+  },
+  "rail": {
+    "label": "More from the community",
+    "verse": "Bible verse of the day",
+    "people": "People you may enjoy following",
+    "peopleEmpty": "You follow everyone in this demonstration.",
+    "trending": "People are talking about",
+    "testimony": "A testimony to read",
+    "announcements": "From the team",
+    "announcement": "The community is still being built. You're looking at an early demonstration of it.",
+    "announcementLink": "What we're building"
+  },
+  "discover": {
+    "title": "Discover",
+    "description": "Find people to walk with and conversations worth joining.",
+    "topicsTitle": "Topics",
+    "allTopics": "All topics",
+    "peopleTitle": "People",
+    "contentTitle": "Conversations",
+    "contentFilters": {
+      "discussions": "Popular discussions",
+      "testimonies": "Featured testimonies",
+      "encouragement": "Encouragement",
+      "bible": "Bible"
+    },
+    "contentLabel": "Type of conversation",
+    "searchLabel": "Search people, posts and topics",
+    "noPeople": "No one matches yet. Try another topic or a shorter search.",
+    "noContent": "Nothing matches here. Try another topic or type."
+  },
+  "testimonies": {
+    "title": "Testimonies",
+    "description": "Stories of what God has done, told by the people it happened to.",
+    "featured": "Featured",
+    "all": "All testimonies",
+    "searchLabel": "Search testimonies",
+    "categoryLabel": "Category",
+    "allCategories": "All",
+    "sortLabel": "Order",
+    "sorts": { "latest": "Latest", "discussed": "Most discussed" },
+    "results": "{count, plural, =0 {No testimonies} one {# testimony} other {# testimonies}}",
+    "emptyTitle": "No testimonies match",
+    "emptyBody": "Try another category, or clear your search.",
+    "ctaTitle": "Your story might be the one someone needs",
+    "ctaBody": "It doesn't have to be dramatic. It only has to be true."
+  },
+  "testimonyCard": {
+    "activity": "{reactions, plural, one {# reaction} other {# reactions}}, {comments, plural, one {# comment} other {# comments}}"
+  },
+  "prayerPage": {
+    "title": "Prayer requests",
+    "description": "Bring what's heavy, and help carry what others bring.",
+    "searchLabel": "Search prayer requests",
+    "categoryLabel": "Category",
+    "allCategories": "All",
+    "sortLabel": "Order",
+    "sorts": { "latest": "Latest", "fewest": "Needs prayer most" },
+    "results": "{count, plural, =0 {No requests} one {# request} other {# requests}}",
+    "emptyTitle": "No requests match",
+    "emptyBody": "Try another category, or clear your search.",
+    "care": "This space is for prayer, not for emergencies. If you or someone else is in danger, contact your local emergency services."
+  },
+  "followingPage": {
+    "title": "Following",
+    "description": "People you've chosen to hear from.",
+    "count": "{count, plural, =0 {You don't follow anyone yet} one {You follow # person} other {You follow # people}}",
+    "emptyTitle": "You don't follow anyone yet",
+    "emptyBody": "When you follow someone, they appear here and their posts appear in your Following feed.",
+    "suggested": "You may enjoy following"
+  },
+  "saved": {
+    "title": "Saved posts",
+    "description": "Posts you've kept to come back to. Only you see this list.",
+    "emptyTitle": "Nothing saved yet",
+    "emptyBody": "Choose Save on any post to keep it here.",
+    "emptyAction": "Browse the community"
+  },
+  "profile": {
+    "followers": "{count, plural, one {<b>#</b> follower} other {<b>#</b> followers}}",
+    "following": "<b>{count, number}</b> following",
+    "interests": "Interests",
+    "you": "This is your demonstration profile",
+    "tabsLabel": "What {name} has shared",
+    "tabs": { "posts": "Posts", "testimonies": "Testimonies", "verses": "Bible verses" },
+    "empty": {
+      "posts": "{name} hasn't shared any posts yet.",
+      "testimonies": "{name} hasn't shared a testimony yet.",
+      "verses": "{name} hasn't shared a Bible verse yet."
+    }
+  },
+  "search": {
+    "title": "Search",
+    "label": "Search the community",
+    "placeholder": "Try a name, a topic or a word",
+    "clear": "Clear search",
+    "suggestions": "Suggestions",
+    "filterLabel": "Show",
+    "filters": {
+      "all": "Everything",
+      "people": "People",
+      "posts": "Posts",
+      "testimonies": "Testimonies",
+      "prayer": "Prayer requests",
+      "topics": "Topics"
+    },
+    "startTitle": "What are you looking for?",
+    "startBody": "Search people, posts, testimonies, prayer requests and topics.",
+    "results": "{count, plural, =0 {No results} one {# result} other {# results}} for “{query}”",
+    "noneTitle": "No results for “{query}”",
+    "noneBody": "Check the spelling, try fewer words, or search everything.",
+    "showAll": "Search everything"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "What's happened around your posts and requests.",
+    "kinds": {
+      "comment": "{name} commented on “{title}”",
+      "reaction": "{name} reacted to “{title}”",
+      "follow": "{name} started following you",
+      "reply": "{name} replied to your comment on “{title}”",
+      "praying": "{name} is praying for “{title}”"
+    },
+    "yourPost": "your post",
+    "unread": "Unread",
+    "markAll": "Mark all as read",
+    "seeAll": "See all",
+    "filterLabel": "Show",
+    "filters": { "all": "All", "unread": "Unread" },
+    "emptyTitle": "You're all caught up",
+    "emptyBody": "New activity around your posts will appear here."
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "How the community works for you on this device.",
+    "startTitle": "Opening view",
+    "startBody": "The tab the community opens on. This is the only choice saved on your device.",
+    "hiddenTitle": "Hidden posts",
+    "hiddenBody": "{count, plural, =0 {You haven't hidden any posts.} one {You've hidden # post.} other {You've hidden # posts.}}",
+    "restore": "Show them again",
+    "resetTitle": "Start the demo over",
+    "resetBody": "Clears your posts, comments, reactions, saved posts and follows from this demonstration.",
+    "reset": "Start over",
+    "resetDone": "The demo has started over",
+    "accountTitle": "Account and privacy",
+    "accountBody": "These settings will arrive together with accounts."
+  }
+}

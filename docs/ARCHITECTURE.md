@@ -15,6 +15,7 @@ All pages live under `app/[locale]`. Each area has its own layout:
 | Website | `(public)` | `PublicHeader`, `PublicFooter` |
 | Sign-in | `(auth)` | Brand panel beside the content |
 | Members | `(platform)` | `AppShell` |
+| Community | `(community)` | `CommunityLayout`, which fills in `AppShell` |
 | Administration | `admin` | `AppShell` with the dark tone |
 
 - `admin` is a real folder, not a group, so its addresses start with `/admin`.
@@ -32,12 +33,26 @@ All pages live under `app/[locale]`. Each area has its own layout:
 - The contact form does not send anything. Connecting it means replacing the "done" step with a server action, and updating the form's notice, the privacy policy and a test that guards the demo wording.
 - The privacy policy describes real behavior. Update it, and its date, before adding analytics, cookies or anything that stores data.
 
+## Community
+
+The community in `features/community` is a demonstration without a server.
+
+- `data/` holds the fictional members, posts, testimonies, prayer requests and notifications, typed by `types/community.ts`. Time stands still at `demoNow`, so ages like "3 days ago" stay the same.
+- `CommunityProvider` in `hooks/use-community.tsx` keeps reactions, comments, follows, saved posts and new posts in memory, using the reducer in `utils/reducer.ts`. A reload clears them. Components only call `useCommunityActions()`, so connecting a server means replacing those actions.
+- The only thing stored on the device is the opening tab (`hooks/use-start-tab.ts`). Do not store posts or prayer requests in the browser.
+- New posts get `local-…` ids. The server does not know them, so the detail pages let those ids through and the view looks them up.
+- A demo request that is anonymous or for the community only hides its text in lists. A community-only request cannot be shared by link. **These rules are display only.** With accounts, the server must enforce them.
+- An anonymous request has `author: null`. The name must never reach the browser.
+- Member ids use underscores, because `proxy.ts` skips addresses with a dot.
+- The pages are not indexed and not in the sitemap.
+- Next.js keeps recently visited pages mounted but hidden, so filters are still set when someone returns.
+
 ## Navigation
 
-`config/navigation.ts` defines the website, footer, platform and admin menus as typed `NavItem` lists. Header, footer, sidebar, menu drawer and bottom bar all read from it.
+`config/navigation.ts` defines the website, footer, platform and admin menus as typed `NavItem` lists. The community's menu is in `features/community/navigation.ts`. Header, footer, sidebar, menu drawer and bottom bar all read from it.
 
 - `status: "planned"` items are shown as "Soon" and are not links, so no menu leads to a missing page. Change it to `"available"` when the page exists.
-- `inBottomBar` puts an item in the bottom bar on small screens.
+- `inBottomBar` puts an item in the bottom bar on small screens. `shortKey` gives it a shorter name there.
 - `NavLink` sets `aria-current="page"`, on a section and the pages below it. `exact` limits it to one page.
 
 ### Permissions

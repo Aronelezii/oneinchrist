@@ -10,6 +10,7 @@ src/
       (public)/            Website pages, not-found page, design system
       (auth)/              Sign-in area
       (platform)/          Member area
+      (community)/         Community pages
       admin/               Administration
       opengraph-image.tsx  Social preview image
     sitemap.ts, robots.ts  For search engines
@@ -21,6 +22,7 @@ src/
   features/
     website/               Sections of the public pages
     contact/               Contact form and its checks
+    community/             Feed, posts, testimonies, prayer, profiles, with demo data
   config/
     routes.ts              Every address in the app
     navigation.ts          Every menu, and the permission names
@@ -43,7 +45,7 @@ Folders in parentheses are route groups. They choose a layout and do not appear 
 
 These do not exist yet, because they would be empty:
 
-- `src/features/<name>/`: the components, data access and types of one division (`community`, `bible`, `discipleship`, `media`, `missions`, `churches`, `communication`). The [development guidelines](DEVELOPMENT_GUIDELINES.md#add-a-feature) explain how to add one.
+- `src/features/<name>/`: the components, data access and types of one division (`bible`, `discipleship`, `media`, `missions`, `churches`, `communication`). The [development guidelines](DEVELOPMENT_GUIDELINES.md#add-a-feature) explain how to add one.
 - `src/hooks/`: React hooks used by more than one feature.
 - `public/`: images and files served as they are. Photos are loaded through `config/photos.ts` instead. The browser icon is `src/app/icon.svg`, and fonts are managed by `next/font`.
 

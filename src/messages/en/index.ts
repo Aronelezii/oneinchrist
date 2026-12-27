@@ -5,6 +5,7 @@ import bible from "./bible.json";
 import churches from "./churches.json";
 import common from "./common.json";
 import community from "./community.json";
+import communityApp from "./community-app.json";
 import contact from "./contact.json";
 import designSystem from "./design-system.json";
 import divisions from "./divisions.json";
@@ -28,6 +29,7 @@ const messages = {
   Churches: churches,
   Common: common,
   Community: community,
+  CommunityApp: communityApp,
   Contact: contact,
   DesignSystem: designSystem,
   Divisions: divisions,

@@ -2,7 +2,7 @@
 
 One in Christ brings people closer to Jesus Christ by connecting Christians, churches, ministries and communities around the world.
 
-This repository is the web platform. It is at **Phase 2 of 11: public website**. The foundation (design system, components, layouts, navigation, languages) and the twelve website pages are in place. No platform features exist yet: there are no accounts, no database and no backend.
+This repository is the web platform. The foundation, the public website and **Phase 4 of 11: the community** are in place; Phase 3 has not been built. The community is a demonstration: its people and posts are fictional, and what a visitor adds is lost on reload. There are no accounts, no database and no backend.
 
 ## Run it
 
@@ -36,6 +36,9 @@ Open http://localhost:3000. No environment variables are required. To set the pu
 | `/design-system` | Public | Every component, with sample content |
 | `/welcome` | Authentication | Notice that accounts are not open yet |
 | `/home` | Platform | Preview of the app shell |
+| `/community` | Community | Demonstration feed |
+| `/community/discover`, `/testimonies`, `/prayer`, `/following`, `/saved`, `/search`, `/notifications`, `/settings` | Community | The other community pages, all below `/community` |
+| `/community/posts/…`, `/testimonies/…`, `/prayer/…`, `/members/…` | Community | One post, or one person's profile |
 | `/admin` | Admin | Preview of the admin shell |
 
 `/admin` is **not protected**, because there is no sign-in yet. It holds no data. See [Architecture](docs/ARCHITECTURE.md#permissions) before adding anything to it.

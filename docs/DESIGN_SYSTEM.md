@@ -65,11 +65,14 @@ Each utility also sets line height; headings set weight and letter spacing. Larg
 | `IconButton` | Same, with a required `label` |
 | `Field` | `label`, `hint`, `error`, `disabled`; wraps one control |
 | `Input`, `Textarea` | Native attributes; place inside `Field` |
+| `Select` | Native select; `options`, `value`; place inside `Field` |
 | `Card`, `CardTitle`, `CardFooter` | `variant`: outlined, raised, muted. `padding`: none, md, lg |
 | `Badge` | `tone`: neutral, brand, success, warning, danger |
 | `Avatar` | `name`, `src`, `size`: sm, md, lg; shows initials without a photo |
 | `Dropdown` | `DropdownTrigger`, `DropdownContent`, `DropdownItem`, `DropdownGroup`, `DropdownLabel`, `DropdownSeparator` |
 | `Dialog` | `DialogTrigger`, `DialogContent` (`placement`: center, side), `DialogTitle`, `DialogDescription`, `DialogFooter`, `DialogClose` |
+| `Popover` | `PopoverTrigger`, `PopoverContent`, `PopoverTitle`; for a panel that isn't a menu |
+| `ToastProvider`, `useToast` | Short confirmations with an optional action. Never the only place for something important |
 | `Tabs` | `TabsList`, `TabsTrigger`, `TabsContent` |
 | `Separator` | `orientation`, `decorative` |
 | `Tooltip` | `content`, `side`; extra help only, as touch screens do not show it |
@@ -82,6 +85,7 @@ Each utility also sets line height; headings set weight and letter spacing. Larg
 | `Photo` | `id` from `config/photos.ts`, `sizes`, `eager`, `decorative`; set the shape with `className` |
 | `Verse` | `name` from `messages/en/scripture.json` |
 | `ButtonLink` | A link with Button's variants and sizes |
+| `AppShell` | `items`, `areaLabel`, `tone`; optional `badge`, `headerEnd`, `sidebarEnd`, `bottomAction`, and `aside` for a third column on wide screens |
 
 `Field` and `ButtonLink` are additions to the Phase 1 list: an input needs a label, and navigation needs a real link.
 

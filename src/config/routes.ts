@@ -30,6 +30,20 @@ export const routes = {
     messages: "/messages",
     profile: "/profile",
   },
+  /** The member community. Posts, testimonies, requests and members each add an id. */
+  community: {
+    feed: "/community",
+    posts: "/community/posts",
+    discover: "/community/discover",
+    testimonies: "/community/testimonies",
+    prayer: "/community/prayer",
+    following: "/community/following",
+    saved: "/community/saved",
+    members: "/community/members",
+    search: "/community/search",
+    notifications: "/community/notifications",
+    settings: "/community/settings",
+  },
   admin: {
     overview: "/admin",
     people: "/admin/people",
