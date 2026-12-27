@@ -1,0 +1,24 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Deploys the branch chosen when the Blueprint is created in the Render
+# dashboard (New → Blueprint).
+services:
+  - type: web
+    name: oneinchrist
+    runtime: node
+    # The free plan sleeps after inactivity and has 512 MB of memory, which
+    # can be tight for `next build`. Use "starter" or higher for production.
+    plan: free
+    buildCommand: npm ci && npm run build
+    # `next start` listens on the PORT that Render provides.
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # Public address of the site, without a trailing slash. Render asks for
+      # it when the Blueprint is created. Used at build time.
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false

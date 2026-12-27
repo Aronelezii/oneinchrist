@@ -49,6 +49,10 @@ Open http://localhost:3000. No environment variables are required. To set the pu
 
 ESLint stays on version 9 because the React plugin inside `eslint-config-next` does not support version 10 yet.
 
+## Deploy
+
+`render.yaml` describes a Render web service: `npm ci && npm run build`, then `npm start`. Render deploys the branch the service is set to. Set `NEXT_PUBLIC_SITE_URL` to the public address there; it is read at build time.
+
 ## Documentation
 
 - [Project structure](docs/PROJECT_STRUCTURE.md): what each folder is for
