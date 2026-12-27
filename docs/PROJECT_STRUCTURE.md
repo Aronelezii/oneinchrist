@@ -11,15 +11,21 @@ src/
       (auth)/              Sign-in area
       (platform)/          Member area
       admin/               Administration
+      opengraph-image.tsx  Social preview image
+    sitemap.ts, robots.ts  For search engines
   components/
     ui/                    Basic controls. No translations, routes or business rules
     shared/                Page-level pieces built from ui: Container, PageHeader, states
     layout/                Headers, footer, sidebar shell, menus
     brand/                 Logo
+  features/
+    website/               Sections of the public pages
+    contact/               Contact form and its checks
   config/
     routes.ts              Every address in the app
     navigation.ts          Every menu, and the permission names
     divisions.ts           The eight divisions
+    photos.ts              Every photo, with its source and credit
     site.ts                Public address of the site
   i18n/                    Languages, routing, formats, message fallback
   messages/en/             English text, one file per area
@@ -39,7 +45,7 @@ These do not exist yet, because they would be empty:
 
 - `src/features/<name>/`: the components, data access and types of one division (`community`, `bible`, `discipleship`, `media`, `missions`, `churches`, `communication`). The [development guidelines](DEVELOPMENT_GUIDELINES.md#add-a-feature) explain how to add one.
 - `src/hooks/`: React hooks used by more than one feature.
-- `public/`: images and files served as they are. The browser icon is `src/app/icon.svg`, and fonts are managed by `next/font`.
+- `public/`: images and files served as they are. Photos are loaded through `config/photos.ts` instead. The browser icon is `src/app/icon.svg`, and fonts are managed by `next/font`.
 
 ## Which way imports go
 

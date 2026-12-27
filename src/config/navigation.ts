@@ -38,8 +38,46 @@ export type NavItem = {
 };
 
 export const publicNavigation: NavItem[] = [
-  { key: "vision", href: routes.public.vision, status: "available" },
-  { key: "divisions", href: routes.public.divisions, status: "available" },
+  { key: "home", href: routes.public.home, status: "available" },
+  { key: "about", href: routes.public.about, status: "available" },
+  { key: "explore", href: routes.public.explore, status: "available" },
+  { key: "mission", href: routes.public.mission, status: "available" },
+  { key: "contact", href: routes.public.contact, status: "available" },
+];
+
+/** Footer columns. Headings are in the Navigation.footer.groups messages. */
+export const footerNavigation: { key: "platform" | "about" | "together"; items: NavItem[] }[] = [
+  {
+    key: "platform",
+    items: [
+      { key: "explore", href: routes.public.explore, status: "available" },
+      { key: "community", href: routes.public.community, status: "available" },
+      { key: "bibleDiscipleship", href: routes.public.bible, status: "available" },
+      { key: "christianMedia", href: routes.public.media, status: "available" },
+      { key: "preview", href: routes.platform.home, status: "available" },
+    ],
+  },
+  {
+    key: "about",
+    items: [
+      { key: "about", href: routes.public.about, status: "available" },
+      { key: "mission", href: routes.public.mission, status: "available" },
+      { key: "contact", href: routes.public.contact, status: "available" },
+    ],
+  },
+  {
+    key: "together",
+    items: [
+      { key: "churchesOrganizations", href: routes.public.churches, status: "available" },
+      { key: "missionsServing", href: routes.public.missions, status: "available" },
+    ],
+  },
+];
+
+export const legalNavigation: NavItem[] = [
+  { key: "privacy", href: routes.public.privacy, status: "available" },
+  { key: "terms", href: routes.public.terms, status: "available" },
+  { key: "designSystem", href: routes.public.designSystem, status: "available" },
 ];
 
 export const platformNavigation: NavItem[] = [

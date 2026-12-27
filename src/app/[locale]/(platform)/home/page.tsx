@@ -23,7 +23,7 @@ export default function PlatformHomePage() {
         title={t("emptyTitle")}
         description={t("emptyDescription")}
         action={
-          <ButtonLink href={routes.public.divisions} variant="outline">
+          <ButtonLink href={routes.public.explore} variant="outline">
             {t("emptyAction")}
           </ButtonLink>
         }

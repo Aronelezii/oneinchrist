@@ -69,6 +69,7 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 export default function DesignSystemPage() {
   const t = useTranslations("DesignSystem");
   const tCommon = useTranslations("Common");
+  const tScripture = useTranslations("Scripture");
   const format = useFormatter();
 
   return (
@@ -93,7 +94,7 @@ export default function DesignSystemPage() {
               {t(`type.${key}`)}
             </p>
           ))}
-          <p className="font-scripture text-heading-2 font-normal tracking-normal">{tCommon("verse.text")}</p>
+          <p className="font-scripture text-heading-2 font-normal tracking-normal">{tScripture("unity.text")}</p>
         </div>
       </Section>
 

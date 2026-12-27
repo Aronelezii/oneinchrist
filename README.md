@@ -2,7 +2,7 @@
 
 One in Christ brings people closer to Jesus Christ by connecting Christians, churches, ministries and communities around the world.
 
-This repository is the web platform. It is at **Phase 1 of 11: foundation and architecture**. The design system, component library, layouts, navigation and language support are in place. No platform features exist yet: there are no accounts, no database and no backend.
+This repository is the web platform. It is at **Phase 2 of 11: public website**. The foundation (design system, components, layouts, navigation, languages) and the twelve website pages are in place. No platform features exist yet: there are no accounts, no database and no backend.
 
 ## Run it
 
@@ -27,13 +27,20 @@ Open http://localhost:3000. No environment variables are required. To set the pu
 
 | Address | Layout | What it shows |
 |---|---|---|
-| `/` | Public | Vision and the eight planned divisions |
+| `/` | Public | Homepage |
+| `/about`, `/mission` | Public | Why One in Christ exists; mission, vision and values |
+| `/explore` | Public | The eight divisions and how they connect |
+| `/explore/community`, `/bible`, `/media`, `/missions`, `/churches` | Public | One page per division, all below `/explore` |
+| `/contact` | Public | Contact form. **Demo only: it checks the fields and sends nothing** |
+| `/privacy`, `/terms` | Public | Describe the website as it is now. Not reviewed by a lawyer |
 | `/design-system` | Public | Every component, with sample content |
 | `/welcome` | Authentication | Notice that accounts are not open yet |
 | `/home` | Platform | Preview of the app shell |
 | `/admin` | Admin | Preview of the admin shell |
 
 `/admin` is **not protected**, because there is no sign-in yet. It holds no data. See [Architecture](docs/ARCHITECTURE.md#permissions) before adding anything to it.
+
+The division pages are below `/explore` because `/community`, `/bible` and similar addresses are kept for the member platform.
 
 ## Technology
 
@@ -51,7 +58,7 @@ ESLint stays on version 9 because the React plugin inside `eslint-config-next` d
 
 ## Deploy
 
-`render.yaml` describes a Render web service: `npm ci && npm run build`, then `npm start`. Render deploys the branch the service is set to. Set `NEXT_PUBLIC_SITE_URL` to the public address there; it is read at build time.
+`render.yaml` describes a Render web service: `npm ci && npm run build`, then `npm start`. Render deploys the branch the service is set to. Set `NEXT_PUBLIC_SITE_URL` to the public address there; it is read at build time. The server must be able to reach `images.unsplash.com`, where it fetches photos before resizing them.
 
 ## Documentation
 

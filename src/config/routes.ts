@@ -2,8 +2,18 @@
 export const routes = {
   public: {
     home: "/",
-    vision: "/#vision",
-    divisions: "/#divisions",
+    about: "/about",
+    mission: "/mission",
+    explore: "/explore",
+    // Below /explore because /community, /bible and the rest belong to the member platform.
+    community: "/explore/community",
+    bible: "/explore/bible",
+    media: "/explore/media",
+    missions: "/explore/missions",
+    churches: "/explore/churches",
+    contact: "/contact",
+    privacy: "/privacy",
+    terms: "/terms",
     designSystem: "/design-system",
   },
   auth: {
@@ -28,3 +38,6 @@ export const routes = {
     settings: "/admin/settings",
   },
 } as const;
+
+/** Website pages that search engines should find, used by the sitemap. */
+export const indexedRoutes = Object.values(routes.public).filter((href) => href !== routes.public.designSystem);

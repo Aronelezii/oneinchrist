@@ -15,35 +15,45 @@ export function PublicHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b bg-canvas">
-      <Container className="flex min-h-header items-center gap-4">
+      <Container className="flex min-h-header items-center gap-2">
         <Logo className="me-auto" />
-        <nav aria-label={t("Navigation.publicLabel")} className="hidden md:block">
-          <ul className="flex items-center gap-1">
+        <nav aria-label={t("Navigation.publicLabel")} className="hidden lg:block">
+          <ul className="flex items-center">
             {items.map(({ key, href }) => (
               <li key={key}>
                 <NavLink
                   href={href}
-                  className="inline-flex min-h-11 items-center rounded-md px-3 text-body-sm font-medium transition-colors hover:text-primary aria-[current=page]:text-primary"
+                  className="group inline-flex min-h-11 items-center px-3.5 text-body-sm font-medium text-ink transition-colors hover:text-primary aria-[current=page]:text-primary"
                 >
-                  {t(`Navigation.items.${key}`)}
+                  <span className="border-b-2 border-transparent py-1 transition-colors group-aria-[current=page]:border-primary">
+                    {t(`Navigation.items.${key}`)}
+                  </span>
                 </NavLink>
               </li>
             ))}
           </ul>
         </nav>
-        <ButtonLink href={routes.platform.home} size="sm" className="hidden md:inline-flex">
-          {t("Navigation.openPlatform")}
-        </ButtonLink>
+        <div className="ms-3 hidden items-center gap-1 border-s ps-4 lg:flex">
+          <ButtonLink href={routes.auth.welcome} variant="ghost">
+            {t("Navigation.signIn")}
+          </ButtonLink>
+          <ButtonLink href={routes.auth.welcome}>{t("Navigation.join")}</ButtonLink>
+        </div>
         <MenuDrawer
           openLabel={t("Navigation.openMenu")}
           closeLabel={t("Common.close")}
           title={t("Navigation.menuTitle")}
-          className="-me-2 md:hidden"
+          className="-me-2 lg:hidden"
         >
-          <NavList items={items} label={t("Navigation.publicLabel")} />
-          <ButtonLink href={routes.platform.home} className="mx-3">
-            {t("Navigation.openPlatform")}
-          </ButtonLink>
+          <NavList items={items} label={t("Navigation.publicLabel")} size="lg" />
+          <div className="mt-auto grid gap-2.5 px-3">
+            <ButtonLink href={routes.auth.welcome} size="lg">
+              {t("Navigation.join")}
+            </ButtonLink>
+            <ButtonLink href={routes.auth.welcome} size="lg" variant="outline">
+              {t("Navigation.signIn")}
+            </ButtonLink>
+          </div>
         </MenuDrawer>
       </Container>
     </header>

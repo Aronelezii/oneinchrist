@@ -8,7 +8,7 @@ import { extendTailwindMerge } from "tailwind-merge";
 const merge = extendTailwindMerge({
   extend: {
     theme: {
-      text: ["display", "heading-1", "heading-2", "heading-3", "heading-4", "body-lg", "body", "body-sm", "caption"],
+      text: ["display", "title", "heading-1", "heading-2", "heading-3", "heading-4", "body-lg", "body", "body-sm", "caption"],
       shadow: ["raised", "overlay"],
       container: ["page", "content", "reading"],
       spacing: ["header", "sidebar", "bottom-nav"],

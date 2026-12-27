@@ -1,0 +1,20 @@
+{
+  "metaTitle": "Christian Media",
+  "metaDescription": "Sermons, podcasts, videos and Christian resources on One in Christ, chosen to point people to Jesus.",
+  "title": "Hear it.\nWatch it.\nPass it on.",
+  "intro": "Good teaching and true stories, from churches and ministries around the world, in one place that's easy to search and easy to trust.",
+  "purpose": "There is no shortage of things to watch. There is a shortage of time. We want to help people find what builds them up, know who made it, and share it with someone who needs it.",
+  "features": {
+    "sermons": { "title": "Sermons", "body": "Listen again on Monday to what you heard on Sunday, or sit in on a church in another country. Search by passage, topic or preacher." },
+    "podcasts": { "title": "Podcasts", "body": "Conversations about faith, family, work and doubt, for the commute or the washing up." },
+    "videos": { "title": "Videos", "body": "Testimonies, short films, worship and explanations of difficult ideas, including ones made to share with a friend who isn't sure." },
+    "resources": { "title": "Christian resources", "body": "Study guides, articles and material for group leaders and children's workers, ready to use this week." }
+  },
+  "closing": {
+    "title": "Where media leads",
+    "links": {
+      "bible": "Open the passage and read it for yourself.",
+      "churches": "Meet the church behind the sermon."
+    }
+  }
+}

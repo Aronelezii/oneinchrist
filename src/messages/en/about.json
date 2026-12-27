@@ -1,0 +1,56 @@
+{
+  "metaTitle": "About",
+  "metaDescription": "Why One in Christ exists, what we believe it should be, and the future we're working toward.",
+  "title": "A home for the whole family of faith",
+  "intro": "One in Christ is a new Christian platform, being built to help people follow Jesus together: across churches, across borders and in ordinary daily life.",
+  "why": {
+    "title": "Why One in Christ exists",
+    "first": "Someone moves to a new city and doesn't know a single believer there. A small church has a need that another church, ten minutes away, could easily meet. A teenager has questions about Jesus and nobody to ask. A missionary writes home and wonders if anyone is praying.",
+    "second": "They don't need more to scroll through. They need each other.",
+    "third": "We carry the means to reach almost anyone in our pockets, yet much of what is made for that small screen pulls us apart, or keeps us watching instead of living. We believe it can serve something better. It can point to Christ, lead people into real churches and real friendships, and then get out of the way."
+  },
+  "vision": {
+    "title": "The vision",
+    "body": "To bring people closer to Jesus Christ by connecting Christians, churches, ministries and communities around the world."
+  },
+  "mission": {
+    "title": "The mission",
+    "body": "To build one trustworthy place where people can meet other believers, grow through Scripture, find a church, serve others and share the Gospel."
+  },
+  "values": {
+    "title": "What we hold to",
+    "intro": "These values shape what we build, and what we choose not to."
+  },
+  "different": {
+    "title": "What makes it different",
+    "items": {
+      "together": {
+        "title": "The parts belong together",
+        "body": "Bible reading, community, media and serving usually live in separate apps. Here, a passage you read in the morning can become a conversation with your group in the evening."
+      },
+      "church": {
+        "title": "It leads to the local church",
+        "body": "Nothing online replaces gathering, worship and being known by name. We want the platform to lead people there."
+      },
+      "attention": {
+        "title": "It doesn't compete for your attention",
+        "body": "We measure our work by whether people are helped to love God and their neighbor, not by how long they stay on a screen."
+      },
+      "nations": {
+        "title": "It's made for every nation",
+        "body": "Languages and cultures are part of the design from the first day, because they are part of the church."
+      }
+    }
+  },
+  "future": {
+    "title": "The future we're working toward",
+    "first": "Picture a new believer who is never left to figure it out alone. Churches in one city praying for each other by name. A village congregation and a city congregation sharing what each has. The Gospel told in someone's own language, by someone who took the time to listen.",
+    "second": "We are at the very beginning. The platform is still being built, and there is a long way to go. We'd rather tell you that plainly than pretend otherwise.",
+    "action": "Read our mission and vision"
+  },
+  "credits": {
+    "title": "Photo credits",
+    "intro": "The photographs on this website are published on Unsplash. The people in them are not members of One in Christ and do not endorse it.",
+    "item": "{photographer}: {description}"
+  }
+}

@@ -4,7 +4,7 @@
 
 Components run on the server unless they need state, effects or browser events. `cacheComponents` is on, so every page is prerendered and later phases can stream personal content into it with `<Suspense>`.
 
-Client components are limited to: the Base UI wrappers in `components/ui`, `MenuDrawer`, `NavLink`, `error.tsx` and the overlay examples on the design system page. `MenuDrawer` receives its links as children rendered on the server.
+Client components are limited to: the Base UI wrappers in `components/ui`, `MenuDrawer`, `NavLink`, `ContactForm`, `error.tsx` and the overlay examples on the design system page. `MenuDrawer` receives its links as children rendered on the server.
 
 ## Routing
 
@@ -22,9 +22,19 @@ All pages live under `app/[locale]`. Each area has its own layout:
 - Unknown addresses reach `(public)/[...rest]`, which shows the translated not-found page with status 404.
 - Addresses are written once, in `config/routes.ts`.
 
+## Website
+
+- Pages are in `app/[locale]/(public)` and their larger pieces in `features/website`. The contact form is in `features/contact`.
+- `createPageMetadata` in `lib/metadata.ts` sets title, description, canonical address and social preview. Use it on every indexed page: Next.js replaces `openGraph` as a whole, so a page that sets part of it by hand loses the image.
+- `app/[locale]/opengraph-image.tsx` draws the social preview at build time. Image routes cannot read the language from `next/root-params`, so it is passed to `getTranslations`.
+- `app/sitemap.ts` lists `indexedRoutes` from `config/routes.ts`, in every enabled language.
+- Photos are listed in `config/photos.ts` with their credits, and described in `messages/en/photos.json`. They come from Unsplash through the Next.js image optimizer, so visitors never contact Unsplash.
+- The contact form does not send anything. Connecting it means replacing the "done" step with a server action, and updating the form's notice, the privacy policy and a test that guards the demo wording.
+- The privacy policy describes real behavior. Update it, and its date, before adding analytics, cookies or anything that stores data.
+
 ## Navigation
 
-`config/navigation.ts` defines the website, platform and admin menus as typed `NavItem` lists. Sidebar, menu drawer and bottom bar all read from it.
+`config/navigation.ts` defines the website, footer, platform and admin menus as typed `NavItem` lists. Header, footer, sidebar, menu drawer and bottom bar all read from it.
 
 - `status: "planned"` items are shown as "Soon" and are not links, so no menu leads to a missing page. Change it to `"available"` when the page exists.
 - `inBottomBar` puts an item in the bottom bar on small screens.

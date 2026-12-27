@@ -52,6 +52,20 @@
   }
 }
 
+/*
+ * Entrance on scroll, without JavaScript. Browsers that lack scroll-driven
+ * animations, and visitors who prefer less motion, see the finished state.
+ */
+@utility reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,

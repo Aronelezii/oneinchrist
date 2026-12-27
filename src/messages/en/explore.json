@@ -1,0 +1,35 @@
+{
+  "metaTitle": "Explore the platform",
+  "metaDescription": "The eight areas of One in Christ, from community and Scripture to missions and churches, and how they work together.",
+  "title": "Eight parts, one body",
+  "intro": "Each area of One in Christ has its own work to do, and each one is better because of the others. This is what we're building.",
+  "status": "In development. None of these areas are open yet.",
+  "indexLabel": "Areas of the platform",
+  "learnMore": "More about {name}",
+  "items": {
+    "community": "A place to know and be known. Share what God is doing, ask for prayer, encourage someone having a hard week and meet believers you'd never have crossed paths with.",
+    "bible": "Scripture at the center of everything else. Read, search, mark what speaks to you and carry a passage into a conversation or a prayer.",
+    "discipleship": "Help for the long walk. Devotionals, reading plans and courses, along with people to talk to about what you're learning.",
+    "media": "Teaching and stories worth your time. Sermons, podcasts and videos from churches and ministries, gathered where you can find them again.",
+    "missions": "A bridge between needs and willing hands. Find somewhere to serve on Saturday, or a team preparing to go further.",
+    "churches": "A front door for every congregation. People can find a church near them, and churches and ministries can find partners.",
+    "communication": "The thread that runs through all of it. Messages and group conversations will let a small group, a serving team or two old friends stay in touch between the times they meet. Families and younger members will need particular care here, and we're designing with that in mind.",
+    "administration": "The part most people will never see. Clear rules, careful moderation and people who respond when something goes wrong. A place can only be welcoming if it is also safe."
+  },
+  "together": {
+    "title": "How the parts work together",
+    "intro": "An imagined example of what we hope will be possible:",
+    "steps": {
+      "church": { "title": "She finds a church", "body": "Miriam moves to a new city for work. She searches for a church nearby and visits on Sunday.", "area": "Churches & Organizations" },
+      "group": { "title": "She joins a group", "body": "Someone invites her to a midweek group. They keep talking between meetings.", "area": "Community" },
+      "read": { "title": "They read together", "body": "The group works through the Gospel of John, a few verses each morning.", "area": "Bible & Scripture" },
+      "serve": { "title": "They serve together", "body": "A church across town needs help with its food pantry. The group signs up for a Saturday.", "area": "Missions & Serving" }
+    },
+    "closing": "Four areas and one story. None of it would have happened in an app that did only one of those things."
+  },
+  "closing": {
+    "title": "Questions, ideas or concerns?",
+    "body": "We'd like One in Christ to be shaped by the people it's for.",
+    "action": "Go to the contact page"
+  }
+}

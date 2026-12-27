@@ -6,12 +6,13 @@
   "homeLink": "One in Christ, home page",
   "openMenu": "Open menu",
   "menuTitle": "Menu",
-  "openPlatform": "Preview the platform",
   "visitWebsite": "Visit website",
   "items": {
-    "vision": "Our vision",
-    "divisions": "What we're building",
     "home": "Home",
+    "about": "About",
+    "explore": "Explore",
+    "mission": "Our mission",
+    "contact": "Contact",
     "community": "Community",
     "bible": "Bible",
     "grow": "Grow",
@@ -24,12 +25,27 @@
     "people": "People",
     "organizations": "Organizations",
     "moderation": "Moderation",
-    "settings": "Settings"
+    "settings": "Settings",
+    "bibleDiscipleship": "Bible & Discipleship",
+    "christianMedia": "Christian Media",
+    "missionsServing": "Missions & Serving",
+    "churchesOrganizations": "Churches & Organizations",
+    "preview": "Platform preview",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "designSystem": "Design system"
   },
   "footer": {
-    "statement": "One home for Christians, churches and ministries around the world.",
-    "label": "Footer",
-    "designSystem": "Design system",
+    "statement": "Bringing people closer to Jesus Christ by connecting Christians, churches and ministries around the world.",
+    "contactNote": "Contact details will be published here once they're ready.",
+    "groups": {
+      "platform": "Platform",
+      "about": "About",
+      "together": "Churches and missions"
+    },
+    "legalLabel": "Legal",
     "copyright": "© {year} One in Christ"
-  }
+  },
+  "signIn": "Sign in",
+  "join": "Join"
 }

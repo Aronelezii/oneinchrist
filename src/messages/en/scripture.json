@@ -1,0 +1,45 @@
+{
+  "unity": { "text": "That they all may be one.", "reference": "John 17:21, KJV" },
+  "unityFull": {
+    "text": "That they all may be one; as thou, Father, art in me, and I in thee, that they also may be one in us: that the world may believe that thou hast sent me.",
+    "reference": "John 17:21, KJV"
+  },
+  "gospel": {
+    "text": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth.",
+    "reference": "Romans 1:16, KJV"
+  },
+  "bond": {
+    "text": "Endeavouring to keep the unity of the Spirit in the bond of peace.",
+    "reference": "Ephesians 4:3, KJV"
+  },
+  "rooted": {
+    "text": "As ye have therefore received Christ Jesus the Lord, so walk ye in him: rooted and built up in him.",
+    "reference": "Colossians 2:6–7, KJV"
+  },
+  "serve": { "text": "By love serve one another.", "reference": "Galatians 5:13, KJV" },
+  "love": {
+    "text": "By this shall all men know that ye are my disciples, if ye have love one to another.",
+    "reference": "John 13:35, KJV"
+  },
+  "witnesses": {
+    "text": "Ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.",
+    "reference": "Acts 1:8, KJV"
+  },
+  "lamp": { "text": "Thy word is a lamp unto my feet, and a light unto my path.", "reference": "Psalm 119:105, KJV" },
+  "burdens": {
+    "text": "Bear ye one another's burdens, and so fulfil the law of Christ.",
+    "reference": "Galatians 6:2, KJV"
+  },
+  "body": {
+    "text": "For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ.",
+    "reference": "1 Corinthians 12:12, KJV"
+  },
+  "hearing": {
+    "text": "So then faith cometh by hearing, and hearing by the word of God.",
+    "reference": "Romans 10:17, KJV"
+  },
+  "multitude": {
+    "text": "A great multitude, which no man could number, of all nations, and kindreds, and people, and tongues.",
+    "reference": "Revelation 7:9, KJV"
+  }
+}

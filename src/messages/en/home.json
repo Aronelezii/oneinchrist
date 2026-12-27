@@ -1,48 +1,61 @@
 {
-  "title": "Many people, one in Christ",
-  "intro": "One in Christ is a new home for Christians, churches and ministries around the world. We're building it now, one part at a time.",
-  "primaryAction": "See what we're building",
-  "secondaryAction": "Preview the platform",
-  "vision": {
-    "title": "Our vision",
-    "body": "Bring people closer to Jesus Christ by connecting Christians, churches, ministries and communities around the world."
+  "metaTitle": "One in Christ: one faith, one family",
+  "metaDescription": "Connecting people, churches and communities around the world to grow in faith, share the Gospel and serve together.",
+  "hero": {
+    "title": "One Faith.\nOne Family.\nOne in Christ.",
+    "intro": "Connecting people, churches and communities around the world to grow in faith, share the Gospel and serve together.",
+    "primaryAction": "Discover One in Christ",
+    "secondaryAction": "Explore our mission"
+  },
+  "purpose": {
+    "title": "Faith was never meant to be lived alone",
+    "first": "On the night before the cross, Jesus prayed for everyone who would ever believe in him. He asked for one thing above all: that we would be one.",
+    "second": "Yet many believers read, pray and struggle on their own. Churches a few streets apart may never have met. One in Christ exists to bring them closer to Jesus, and so closer to each other.",
+    "action": "Read why we exist"
   },
   "divisions": {
-    "title": "What we're building",
-    "intro": "Eight parts, joined in one place. None of them are open yet.",
+    "title": "One platform, many ways to connect",
+    "intro": "A sermon can lead to a conversation, a conversation to a church, a church to a place to serve. These eight parts are being built to work as one.",
+    "status": "One in Christ is in development. None of these areas are open yet."
+  },
+  "grow": {
+    "title": "Grow in faith, a day at a time",
+    "intro": "Knowing Jesus is a lifelong walk. We want to give people a place to keep walking, whether they opened a Bible for the first time this morning or have read it for fifty years.",
     "items": {
-      "community": {
-        "title": "Christian community",
-        "description": "Meet other believers, share life and encourage one another."
-      },
-      "bible": {
-        "title": "Bible and Scripture",
-        "description": "Read, search and study God's word."
-      },
-      "discipleship": {
-        "title": "Faith and discipleship",
-        "description": "Grow through devotionals, reading plans and courses."
-      },
-      "media": {
-        "title": "Christian media",
-        "description": "Sermons, music, podcasts and video."
-      },
-      "missions": {
-        "title": "Missions and serving",
-        "description": "Find ways to serve, near home and across the world."
-      },
-      "churches": {
-        "title": "Churches and organizations",
-        "description": "Find a church, and give churches and ministries a home online."
-      },
-      "communication": {
-        "title": "Communication and connections",
-        "description": "Stay in touch through messages and groups."
-      },
-      "administration": {
-        "title": "Platform administration",
-        "description": "Care for the platform and keep people safe."
-      }
-    }
+      "reading": { "title": "Bible reading", "description": "Scripture close at hand, with plans to help you keep going." },
+      "devotionals": { "title": "Devotionals", "description": "Short reflections that begin with a passage and end in prayer." },
+      "discipleship": { "title": "Discipleship", "description": "Learning to follow Jesus beside someone further along the road." },
+      "learning": { "title": "Biblical learning", "description": "Courses and studies that open up the story of Scripture." },
+      "growth": { "title": "Spiritual growth", "description": "Room to reflect, remember and see how far God has brought you." }
+    },
+    "action": "Bible and discipleship"
+  },
+  "mission": {
+    "title": "Together in mission",
+    "intro": "No church has every gift, and no church is meant to carry the work alone. When people and churches can find each other, a need in one place can meet willing hands from another.",
+    "items": {
+      "serving": { "title": "Serving opportunities", "description": "Practical needs, matched with people who can help." },
+      "teams": { "title": "Mission teams", "description": "Gather a team, prepare together and stay in touch." },
+      "partnerships": { "title": "Church partnerships", "description": "Churches sharing people, resources and prayer." },
+      "local": { "title": "Local outreach", "description": "Loving the neighborhood you already live in." },
+      "international": { "title": "International missions", "description": "Going, sending and supporting across borders." }
+    },
+    "action": "Missions and serving"
+  },
+  "global": {
+    "title": "A family from every nation",
+    "body": "The church has never belonged to one country, culture or language. One in Christ is being designed for all of them from the start, so that a believer in Tirana can pray with one in Lagos or São Paulo.",
+    "languages": "We begin in English. These languages are next:"
+  },
+  "churches": {
+    "title": "Churches at the heart of it",
+    "body": "One in Christ is not a replacement for the local church. We hope to help people find one, belong to one and serve through one, and to help churches and ministries find each other.",
+    "status": "Registration for churches and ministries isn't open yet.",
+    "action": "Learn more for churches"
+  },
+  "final": {
+    "title": "Be part of something greater",
+    "body": "Discover a place to connect, grow, serve and share the hope of Jesus Christ.",
+    "action": "Explore One in Christ"
   }
 }

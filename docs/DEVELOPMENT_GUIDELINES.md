@@ -44,13 +44,13 @@ Import `Link`, `useRouter`, `usePathname` and `redirect` from `@/i18n/navigation
 
 ## Honest interfaces
 
-Do not show features that do not work, or invented people, numbers and testimonials. Mark previews as previews.
+Quote Scripture word for word, name the translation, and keep quotations in `messages/en/scripture.json`. Do not show features that do not work, or invented people, numbers and testimonials. Mark previews as previews.
 
 ## Add a page
 
 1. Add its address to `config/routes.ts`.
 2. Create `page.tsx` in the route group of its layout.
-3. Add its text to `messages/en/`.
+3. Add its text to `messages/en/`, with `metaTitle` and `metaDescription` (160 characters at most) if it is a website page, and pass them to `createPageMetadata`.
 4. If it belongs in a menu, add it to `config/navigation.ts`, or set the planned item to `"available"`.
 
 ## Add a feature

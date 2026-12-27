@@ -1,0 +1,30 @@
+{
+  "metaTitle": "Missions & Serving",
+  "metaDescription": "Mission opportunities, volunteering, church partnerships and outreach on One in Christ, from your own street to the ends of the earth.",
+  "title": "Love your neighbor, near and far",
+  "intro": "There is work to do on your own street and on the other side of the world. We want to help you find your place in it.",
+  "rings": {
+    "title": "It starts where you are",
+    "body": "Before he ascended, Jesus sent his friends outward: first their own city, then the region around it, then everywhere. We're building this area along the same lines.",
+    "label": "Four circles, each inside the next, from your home and street out to the nations",
+    "items": {
+      "home": "Your street",
+      "city": "Your city",
+      "region": "Your country",
+      "nations": "Every nation"
+    }
+  },
+  "features": {
+    "opportunities": { "title": "Mission opportunities", "body": "Short trips, long commitments and everything between, with honest information about the work, the cost and who is responsible." },
+    "volunteering": { "title": "Volunteering", "body": "A Saturday at a food pantry, an hour of tutoring, a skill someone needs. Search by place, time or what you're good at." },
+    "partnerships": { "title": "Church partnerships", "body": "Churches working side by side for years rather than weeks, each giving and each receiving." },
+    "outreach": { "title": "Local and global outreach", "body": "Tools for planning together, praying for those who go and hearing how it went." }
+  },
+  "closing": {
+    "title": "Where serving leads",
+    "links": {
+      "churches": "Find the churches and ministries already at work.",
+      "community": "Gather people to go with you."
+    }
+  }
+}

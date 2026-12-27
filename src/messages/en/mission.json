@@ -1,0 +1,54 @@
+{
+  "metaTitle": "Our mission and vision",
+  "metaDescription": "Our mission, vision and purpose, and our commitment to the Gospel, Christian unity, discipleship and serving others.",
+  "title": "So that the world may believe",
+  "intro": "Jesus tied the unity of his people to the hope of the world. That is where our mission begins.",
+  "statements": {
+    "mission": {
+      "title": "Our mission",
+      "body": "Build one trustworthy place where people can meet other believers, grow through Scripture, find a church, serve others and share the Gospel."
+    },
+    "vision": {
+      "title": "Our vision",
+      "body": "People everywhere brought closer to Jesus Christ, and Christians, churches, ministries and communities connected around the world."
+    },
+    "purpose": {
+      "title": "Our purpose",
+      "body": "To serve the church, so that fewer people have to walk with God alone and more people hear who he is."
+    }
+  },
+  "commitments": {
+    "title": "What we're committed to",
+    "items": {
+      "gospel": {
+        "title": "The Gospel",
+        "body": "Jesus Christ lived, died for our sins and rose again. That good news is the center of One in Christ. Every part of the platform should make it easier to hear, understand and share."
+      },
+      "unity": {
+        "title": "Christian unity",
+        "body": "Unity is a gift to be kept, not something we invent. We want believers from different churches and traditions to honor one another, speak truthfully and refuse contempt, especially where they disagree."
+      },
+      "discipleship": {
+        "title": "Discipleship",
+        "body": "Following Jesus takes a lifetime and is learned beside other people. We want to support steady habits, wise teachers and friendships that last longer than a course."
+      },
+      "serving": {
+        "title": "Serving others",
+        "body": "Faith becomes visible in a cooked meal, a repaired roof, an hour spent listening. We want to help people find those moments near home and far away."
+      },
+      "love": {
+        "title": "Sharing the love of Christ",
+        "body": "How we speak is part of what we say. We want every conversation here to carry patience, kindness and respect, including with those who don't share our faith."
+      }
+    }
+  },
+  "values": {
+    "title": "Our core values",
+    "action": "What each value means"
+  },
+  "closing": {
+    "title": "See what we're building",
+    "body": "Eight areas, one purpose. Look at how each of them serves this mission.",
+    "action": "Explore the platform"
+  }
+}

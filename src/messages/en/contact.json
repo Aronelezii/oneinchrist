@@ -1,0 +1,40 @@
+{
+  "metaTitle": "Contact",
+  "metaDescription": "Questions, ideas or concerns about One in Christ. See how to get in touch.",
+  "title": "Talk to us",
+  "intro": "We want to hear your questions, your ideas and what your church needs. Messages can't be sent from here just yet, but this is where you'll be able to reach us.",
+  "about": {
+    "title": "What you'll be able to write about",
+    "items": {
+      "questions": "Questions about One in Christ and where it's heading",
+      "churches": "Churches and ministries interested in taking part",
+      "ideas": "Ideas, corrections and concerns"
+    }
+  },
+  "details": {
+    "title": "Other ways to reach us",
+    "body": "There's no public email address, phone number or postal address yet. They'll be listed here when there are."
+  },
+  "form": {
+    "title": "Send a message",
+    "notice": "This form is a preview. It checks what you write, but it doesn't send or save anything yet.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Send message",
+    "errors": {
+      "nameRequired": "Enter your name.",
+      "emailRequired": "Enter your email address.",
+      "emailInvalid": "Enter an email address like name@example.com.",
+      "subjectRequired": "Enter a subject.",
+      "messageRequired": "Write a message.",
+      "messageShort": "Write at least 10 characters, so we know how to help."
+    },
+    "done": {
+      "title": "Your message was not sent",
+      "body": "Everything is filled in correctly, but this form isn't connected yet. Nothing was sent or saved. If you'd like to keep your message, go back and copy it.",
+      "action": "Back to my message"
+    }
+  }
+}

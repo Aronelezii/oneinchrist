@@ -1,0 +1,20 @@
+{
+  "metaTitle": "Community",
+  "metaDescription": "Christian connection, testimonies, prayer and fellowship: what the One in Christ community is being built to be.",
+  "title": "You weren't made to walk alone",
+  "intro": "A place for believers to share life, carry each other's burdens and celebrate what God has done.",
+  "purpose": "Following Jesus has always meant following him with others. The community area is being built for the ordinary moments in between Sundays: the good news you want to tell someone, and the hard news you shouldn't have to carry by yourself.",
+  "features": {
+    "connection": { "title": "Christian connection", "body": "Meet believers from your own city and from places you may never visit. Find people in the same season of life, or in one you've already been through and could help with." },
+    "testimonies": { "title": "Testimonies", "body": "Tell the story of what God has done, in your own words. Someone reading may need to hear that they aren't the only one." },
+    "prayer": { "title": "Prayer", "body": "Ask for prayer and know that someone has actually prayed. You'll choose who can see what you share." },
+    "fellowship": { "title": "Fellowship", "body": "Small groups with room to talk honestly, study together and make plans to meet in person." }
+  },
+  "closing": {
+    "title": "Where community leads",
+    "links": {
+      "bible": "Read Scripture with the people you've met.",
+      "missions": "Turn a group of friends into a team that serves."
+    }
+  }
+}

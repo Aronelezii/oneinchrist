@@ -4,7 +4,7 @@ See every component at `/design-system`. Tokens are defined in `src/styles/token
 
 ## Idea
 
-The symbol is four separate parts that form one circle, and the space they share is a cross. The rest of the interface stays quiet: flat color, plain lines, one sans-serif family, and a serif used only for Scripture.
+The symbol is four separate parts that form one circle, and the space they share is a cross. The rest of the interface stays quiet: flat color, plain lines, one sans-serif family, and a serif used only for Scripture. On the website the same four parts return as photographs in the hero (`SymbolPhotos`) and as the single round corner of each division tile.
 
 ## Color
 
@@ -36,6 +36,7 @@ Hanken Grotesk for everything, Literata (`font-scripture`) for Bible text only.
 | Utility | Size | Use |
 |---|---|---|
 | `text-display` | 40 to 72px | Website hero |
+| `text-title` | 34 to 56px | Website section titles and statements |
 | `text-heading-1` | 30 to 40px | Page title |
 | `text-heading-2` | 24 to 30px | Section |
 | `text-heading-3` | 20px | Group, dialog title |
@@ -53,8 +54,8 @@ Each utility also sets line height; headings set weight and letter spacing. Larg
 - **Radius:** `sm` 6px for badges, `md` 10px for controls, `lg` 14px for cards, `xl` 20px for dialogs.
 - **Shadow:** `raised` for lifted cards, `overlay` for menus and dialogs. Everything else is flat with a line.
 - **Widths:** `max-w-page` 1280px, `max-w-content` 1024px, `max-w-reading` 672px, through `Container`.
-- **Breakpoints:** `sm` 640, `md` 768, `lg` 1024, `xl` 1280, `2xl` 1536. The website menu collapses below `md`; the sidebar becomes a menu and bottom bar below `lg`.
-- **Motion:** short transitions on interaction, and one entrance on the large symbol. All of it stops when the visitor prefers reduced motion.
+- **Breakpoints:** `sm` 640, `md` 768, `lg` 1024, `xl` 1280, `2xl` 1536. The website menu collapses below `lg`; the sidebar becomes a menu and bottom bar below `lg`.
+- **Motion:** short transitions on interaction, one entrance on the large symbol, and `reveal`, which raises a small element into place as it scrolls into view. `reveal` is CSS only; browsers without scroll-driven animations show the element at once. Do not put it on anything visible when the page opens. All of it stops when the visitor prefers reduced motion.
 
 ## Components
 
@@ -77,6 +78,9 @@ Each utility also sets line height; headings set weight and letter spacing. Larg
 | `PageHeader` | `title`, `description`, `actions`; holds the page's `h1` |
 | `EmptyState`, `ErrorState` | `title`, `description`, `icon`, `action`, `headingLevel` |
 | `LoadingState` | `label`; a spinner, or skeletons as children |
+| `ArrowLink` | A text link that leads onward |
+| `Photo` | `id` from `config/photos.ts`, `sizes`, `eager`, `decorative`; set the shape with `className` |
+| `Verse` | `name` from `messages/en/scripture.json` |
 | `ButtonLink` | A link with Button's variants and sizes |
 
 `Field` and `ButtonLink` are additions to the Phase 1 list: an input needs a label, and navigation needs a real link.

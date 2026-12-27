@@ -20,10 +20,17 @@ const tones: Record<NavTone, { link: string; planned: string; badge: string }> =
   },
 };
 
-export type NavListProps = { items: readonly NavItem[]; label: string; tone?: NavTone; className?: string };
+export type NavListProps = {
+  items: readonly NavItem[];
+  label: string;
+  tone?: NavTone;
+  /** "lg" for the website menu, where the links are the whole screen. */
+  size?: "md" | "lg";
+  className?: string;
+};
 
 /** Vertical navigation for sidebars and menus. Planned items are text, not links. */
-export function NavList({ items, label, tone = "light", className }: NavListProps) {
+export function NavList({ items, label, tone = "light", size = "md", className }: NavListProps) {
   const t = useTranslations();
   const styles = tones[tone];
   return (
@@ -32,7 +39,7 @@ export function NavList({ items, label, tone = "light", className }: NavListProp
         {items.map(({ key, href, icon: Icon, status, exact }) => (
           <li key={key}>
             {status === "available" ? (
-              <NavLink href={href} exact={exact} className={cn(itemStyles, styles.link)}>
+              <NavLink href={href} exact={exact} className={cn(itemStyles, size === "lg" && "min-h-14 text-heading-3", styles.link)}>
                 {Icon && <Icon aria-hidden="true" />}
                 {t(`Navigation.items.${key}`)}
               </NavLink>

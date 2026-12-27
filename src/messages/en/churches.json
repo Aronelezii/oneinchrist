@@ -1,0 +1,32 @@
+{
+  "metaTitle": "Churches & Organizations",
+  "metaDescription": "Church discovery, ministry connections and collaboration on One in Christ, for churches and Christian organizations of every size.",
+  "title": "Many churches. One body.",
+  "intro": "We want to help people find a church to belong to, and help churches and ministries find each other.",
+  "action": "See what we're planning",
+  "status": "Registration isn't open yet. When it is, this page will say so.",
+  "purpose": "Whether you meet in a cathedral, a school hall or someone's kitchen, there's a place for you here.",
+  "audiences": {
+    "people": {
+      "title": "If you're looking for a church",
+      "features": {
+        "discovery": { "title": "Church discovery", "body": "Search by place, language and gathering times. See what a church believes and what to expect before you walk in." }
+      }
+    },
+    "churches": {
+      "title": "If you lead a church or ministry",
+      "features": {
+        "ministry": { "title": "Ministry connections", "body": "Find ministries that serve where you serve, and churches with experience you're still gaining." },
+        "organizations": { "title": "Christian organizations", "body": "A home for mission agencies, charities, schools and publishers, with clear information about who runs them." },
+        "collaboration": { "title": "Collaboration", "body": "Plan events, share resources and take on together what none of you could do alone." }
+      }
+    }
+  },
+  "closing": {
+    "title": "Where churches lead",
+    "links": {
+      "missions": "Serve your city alongside other churches.",
+      "media": "Share your teaching beyond your own building."
+    }
+  }
+}

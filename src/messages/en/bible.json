@@ -1,0 +1,40 @@
+{
+  "metaTitle": "Bible & Discipleship",
+  "metaDescription": "Scripture, Bible reading, devotionals and spiritual growth on One in Christ: help for reading God's word and living it.",
+  "title": "Open the Word. Live it together.",
+  "intro": "Everything on One in Christ is meant to lead back to Scripture. This is where you'll read it, and where you'll find help to put it into practice.",
+  "sample": {
+    "title": "Room to read",
+    "body": "We want the Bible to feel like a book again: clear type, quiet pages and nothing competing with the text. This is the opening of John's Gospel, set the way we'd like to set all of it.",
+    "book": "John",
+    "chapter": "1",
+    "source": "John 1:1–5, King James Version",
+    "verses": {
+      "1": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "2": "The same was in the beginning with God.",
+      "3": "All things were made by him; and without him was not any thing made that was made.",
+      "4": "In him was life; and the life was the light of men.",
+      "5": "And the light shineth in darkness; and the darkness comprehended it not."
+    }
+  },
+  "features": {
+    "scripture": { "title": "Scripture", "body": "Read and search the whole Bible, compare passages and keep your notes beside the verses they belong to." },
+    "reading": { "title": "Bible reading", "body": "Plans for a week, a season or a year, with grace for the days you miss. Follow one alone or with a group." }
+  },
+  "growth": {
+    "title": "From reading to following",
+    "intro": "Knowing the Bible and knowing Jesus belong together. Discipleship is where what you read begins to change how you live.",
+    "items": {
+      "devotionals": { "title": "Devotionals", "body": "A passage, a short reflection and a prayer. Enough to begin the day facing the right direction." },
+      "growth": { "title": "Spiritual growth", "body": "Courses, a private journal and space to look back at what God has been teaching you." },
+      "together": { "title": "Someone beside you", "body": "Walk with a mentor or a small group. Faith is caught as much as it is taught." }
+    }
+  },
+  "closing": {
+    "title": "Where Scripture leads",
+    "links": {
+      "community": "Talk about what you're reading with others.",
+      "media": "Hear the passage taught and explained."
+    }
+  }
+}

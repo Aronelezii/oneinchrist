@@ -1,0 +1,84 @@
+{
+  "updated": "Last updated {date}",
+  "contents": "On this page",
+  "privacy": {
+    "metaTitle": "Privacy Policy",
+    "metaDescription": "What information the One in Christ website handles today, and what it doesn't.",
+    "title": "Privacy Policy",
+    "intro": "This policy describes the One in Christ website as it works today: a public information website with no accounts. It will be replaced by a fuller policy before accounts or any member features open.",
+    "sections": {
+      "collect": {
+        "title": "What we collect",
+        "body": "We don't ask for or store personal information on this website. There are no accounts, no analytics, no advertising and no tracking across other websites."
+      },
+      "contact": {
+        "title": "The contact form",
+        "body": "The contact form is a preview. What you type stays in your browser. It isn't sent to us, and it's gone when you leave the page."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "The website may set one cookie, called NEXT_LOCALE. It remembers which language to show, holds only a language code and is removed when you close your browser. We use no other cookies."
+      },
+      "hosting": {
+        "title": "Hosting and server logs",
+        "body": "The website is hosted by Render. Like any web host, it receives technical information when you open a page, such as your IP address, your browser type and the time of the request, and may keep it for a time for security and reliability. Render's own privacy policy explains how it handles this information."
+      },
+      "media": {
+        "title": "Photographs and fonts",
+        "body": "Photographs come from Unsplash, but they're delivered to you through our own server, as are our fonts. Your browser doesn't contact Unsplash or a font service when you visit."
+      },
+      "children": {
+        "title": "Children",
+        "body": "This website doesn't knowingly collect information from anyone, including children. Protections for children and young people will be set out before any member features open."
+      },
+      "changes": {
+        "title": "Changes to this policy",
+        "body": "When the website begins to handle information in a new way, we'll update this page first and change the date at the top."
+      },
+      "questions": {
+        "title": "Questions",
+        "body": "The organization responsible for this website and its contact details will be named here and on the contact page before the platform opens."
+      }
+    }
+  },
+  "terms": {
+    "metaTitle": "Terms of Service",
+    "metaDescription": "The terms for using the One in Christ website while the platform is in development.",
+    "title": "Terms of Service",
+    "intro": "These terms cover this public website while One in Christ is in development. Accounts and member features will have their own terms, published before they open.",
+    "sections": {
+      "website": {
+        "title": "What this website is",
+        "body": "This website introduces One in Christ and describes what we intend to build. The areas it describes aren't open yet. Plans can change, and nothing here is a promise that a particular feature will be offered."
+      },
+      "use": {
+        "title": "Using the website",
+        "body": "You're welcome to read, link to and share these pages. Please don't try to disrupt the website, get around its security or present yourself as speaking for One in Christ."
+      },
+      "content": {
+        "title": "Text, design and photographs",
+        "body": "The text, name and design of One in Christ belong to the project unless we say otherwise. Photographs belong to their photographers, are used under the Unsplash License and are credited on the About page."
+      },
+      "scripture": {
+        "title": "Scripture quotations",
+        "body": "Bible quotations on this website are from the King James Version."
+      },
+      "guidance": {
+        "title": "No professional advice",
+        "body": "What you read here is for general information and encouragement. It doesn't replace medical, legal, financial or mental health care. If you or someone else is in danger, contact your local emergency services."
+      },
+      "links": {
+        "title": "Links to other websites",
+        "body": "Some links lead to websites we don't run. We aren't responsible for what they contain or how they handle your information."
+      },
+      "availability": {
+        "title": "Availability",
+        "body": "We provide this website as it is. We work to keep it accurate and running, but we can't guarantee that it will always be available or free of mistakes. Nothing in these terms limits rights that the law gives you."
+      },
+      "changes": {
+        "title": "Changes to these terms",
+        "body": "We may update these terms as the project grows. The date at the top shows the latest version."
+      }
+    }
+  }
+}

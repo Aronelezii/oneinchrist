@@ -15,7 +15,7 @@ export default function WelcomePage() {
   return (
     <>
       <PageHeader title={t("title")} description={t("description")} />
-      <ButtonLink href={routes.public.home} variant="outline" className="mt-7">
+      <ButtonLink href={routes.public.explore} variant="outline" className="mt-7">
         {t("action")}
       </ButtonLink>
     </>

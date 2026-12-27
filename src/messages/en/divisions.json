@@ -1,0 +1,40 @@
+{
+  "discover": "Discover",
+  "discoverLabel": "Discover {name}",
+  "status": "In development. This area isn't open yet.",
+  "exploreAction": "See all eight areas",
+  "items": {
+    "community": {
+      "title": "Community",
+      "description": "Meet other believers, share life and pray for one another."
+    },
+    "bible": {
+      "title": "Bible & Scripture",
+      "description": "Read, search and study God's word."
+    },
+    "discipleship": {
+      "title": "Faith & Discipleship",
+      "description": "Follow Jesus day by day, with people beside you."
+    },
+    "media": {
+      "title": "Christian Media",
+      "description": "Sermons, podcasts and videos that point to Christ."
+    },
+    "missions": {
+      "title": "Missions & Serving",
+      "description": "Find where you're needed, on your street or across the world."
+    },
+    "churches": {
+      "title": "Churches & Organizations",
+      "description": "Find a church, and help churches and ministries find each other."
+    },
+    "communication": {
+      "title": "Communication & Connections",
+      "description": "Keep in touch with the people you serve and grow with."
+    },
+    "administration": {
+      "title": "Administration",
+      "description": "The quiet work of keeping everyone safe."
+    }
+  }
+}
